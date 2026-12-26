@@ -333,6 +333,8 @@ class Analisis(unittest.TestCase):
         for ofertas in ([oferta(precio=950.0)], [oferta(precio=950.0), oferta("RX 9070", 990.0)]):
             v = analisis.analizar(CONFIG, ofertas, [], [], HOY, h)["veredicto"]
             self.assertEqual((v["tipo"], " ".join(v["motivos"]).count("950 €")), ("esperar", 1))
+        v = analisis.analizar(CONFIG, [oferta(precio=760.0)], [], [], HOY, h)["veredicto"]
+        self.assertEqual((v["tipo"], (v["titular"] + " ".join(v["motivos"])).count("760 €")), ("mirar", 1))
 
     def test_limpia_precios_clavados_y_picos(self):
         s = self.serie(lambda n: 700.0 + n % 5)

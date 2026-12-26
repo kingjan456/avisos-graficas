@@ -204,6 +204,7 @@ def _veredicto(modelos, config):
     principal = modelos[0] if modelos[0]["mejor"] else cerca
     pos, p, tienda = principal["posicion"], cerca["mejor"]["precio"], cerca["mejor"]["tienda"]
     motivos = []
+    dicha = cerca  # la gráfica cuyo precio ya sale arriba, para no repetirlo
 
     if cerca["senal"] == "chollo":
         tipo, titular = "comprar", f"Compra: {cerca['modelo']} a {euros(p)} en {tienda}"
@@ -212,7 +213,7 @@ def _veredicto(modelos, config):
             motivos.append(f"Es más barata que el {pct(1 - cerca['posicion']['mas_baratos'])} de los días del último año.")
     elif any(m["senal"] == "bajada" and m["en_presupuesto"] for m in vivos):
         b = max((m for m in dentro if m["senal"] == "bajada"), key=lambda m: m["bajada_real"])
-        tipo, titular = "mirar", f"Bajada fuerte: {b['modelo']} a {euros(b['mejor']['precio'])}"
+        tipo, titular, dicha = "mirar", f"Bajada fuerte: {b['modelo']} a {euros(b['mejor']['precio'])}", b
         motivos.append(f"Ha bajado un {pct(b['bajada_real'])} frente a lo normal de este último mes, "
                        f"aunque sigue por encima de tu objetivo ({euros(b['objetivo'])}).")
     elif cerca["senal"] == "cerca":
@@ -223,6 +224,7 @@ def _veredicto(modelos, config):
         if pos and pos["mas_baratos"] >= 0.9:
             titular = "Espera si puedes: están en lo más caro del año"
         if pos:
+            dicha = principal
             motivos.append(f"La {principal['modelo']} está a {euros(principal['mejor']['precio'])}. El "
                            f"{pct(pos['mas_baratos'])} de los días del último año estuvo más barata, y lo normal era pagar "
                            f"{euros(round(pos['normal']))}.")
@@ -239,9 +241,10 @@ def _veredicto(modelos, config):
                        "y nadie sabe cuándo parará.")
     elif mes and mes["pct"] <= -0.05:
         motivos.append(f"Los precios van a la baja: la {principal['modelo']} ha caído un {pct(mes['pct'])} en 30 días.")
-    if renta["en_presupuesto"] and tipo == "esperar" and pos and renta is principal:  # su precio ya está dicho arriba
-        motivos.append(f"Si no puedes esperar, la {renta['modelo']} de {renta['mejor']['tienda']} es la que más rinde por euro "
-                       f"sin llegar a {euros(config['tope'])}: un {renta['mejora']} % más potente que la tuya.")
+    if renta["en_presupuesto"] and renta is dicha:
+        cual = f"Si no puedes esperar, la {renta['modelo']} de {renta['mejor']['tienda']}" if tipo == "esperar" else "Además"
+        motivos.append(f"{cual} es la que más rinde por euro sin llegar a {euros(config['tope'])}: "
+                       f"un {renta['mejora']} % más potente que la tuya.")
     elif renta["en_presupuesto"]:
         motivos.append(f"{'Si no puedes esperar, la' if tipo == 'esperar' else 'La'} que más rinde por euro sin llegar a "
                        f"{euros(config['tope'])} es la {renta['modelo']}: {euros(renta['mejor']['precio'])} en "
