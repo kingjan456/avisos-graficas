@@ -18,6 +18,7 @@ from . import correo, historico as h, tiendas
 from .analisis import analizar, buscar_avisos, marcar_avisados
 
 HORAS_ENTRE_TIENDAS = 1.8
+HORAS_VALIDAS = 24  # cuánto sirve el último precio leído de una tienda que ahora bloquea
 
 
 def main():
@@ -61,11 +62,14 @@ def main():
         marcar_avisados(estado, avisos, ahora)
 
     if completo:
-        res = analizar(config, ofertas, precios, chollos, hoy)
+        ultimas = h.leer_json("ultimas.json", {})
+        guardadas = rescatar(informe, ultimas, ahora)
+        res = analizar(config, ofertas + guardadas, precios, chollos, hoy)
         print("Veredicto:", res["veredicto"]["titular"])
         estado["ultimo_completo"] = ahora.isoformat(timespec="minutes")
         if not args.previa:
             _guardar_resumen(res, informe, ahora)
+            h.escribir_json("ultimas.json", recordar(ultimas, ofertas, ahora))
         if toca_correo:
             partes = correo.correo_diario(res, config, chollos, informe, h.leer_json("analisis.json", None))
             if not args.previa:
@@ -86,6 +90,31 @@ def toca_diario(config, estado, ahora, puede_enviar):
         return False
     intento = estado.get("ultimo_intento")
     return not intento or h.horas_desde(intento, ahora) >= 1
+
+
+def recordar(ultimas, ofertas, ahora):
+    """Guarda las 3 más baratas de cada modelo y tienda que sí ha respondido."""
+    nuevas = {}
+    for o in sorted(ofertas, key=lambda o: o["precio"]):
+        if o["stock"] and not o["reacondicionado"]:
+            lista = nuevas.setdefault(o["tienda"], {"fecha": ahora.isoformat(timespec="minutes"), "ofertas": []})["ofertas"]
+            if sum(x["modelo"] == o["modelo"] for x in lista) < 3:
+                lista.append(o)
+    return {**ultimas, **nuevas}
+
+
+def rescatar(informe, ultimas, ahora):
+    """Para las tiendas que ahora no responden, sus últimos precios si son recientes."""
+    salida = []
+    for tienda, i in informe.items():
+        previo = ultimas.get(tienda)
+        if i["ofertas"] or not previo:
+            continue
+        horas = h.horas_desde(previo["fecha"], ahora)
+        if horas <= HORAS_VALIDAS:
+            i["horas"] = max(1, round(horas))
+            salida += [{**o, "horas": i["horas"]} for o in previo["ofertas"]]
+    return salida
 
 
 def _entregar(partes, previa, nombre):

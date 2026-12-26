@@ -79,6 +79,8 @@ def _tabla_modelos(modelos):
             o = m["mejor"]
             cambios = " · ".join(filter(None, (_variacion(m["variacion"][n], n) for n in (1, 7, 30))))
             vendedor = "" if o["vendedor"] == o["tienda"] else f' (vende {escape(o["vendedor"])})'
+            if o.get("horas"):
+                vendedor += f" · visto hace {o['horas']} h"
             precio = (f'<b>{euros(o["precio"])}</b>' + _pequeno(enlace(o["url"], o["tienda"]) + vendedor)
                       + (_pequeno(cambios) if cambios else ""))
         else:
@@ -230,7 +232,8 @@ def correo_diario(res, config, chollos, informe, analisis=None):
     fuentes = []
     for n, i in informe.items():
         if not i["ofertas"]:
-            fuentes.append(f"{escape(n)}: <b>no me ha dejado leer precios</b>")
+            fuentes.append(f"{escape(n)}: <b>no me ha dejado leer precios</b>"
+                           + (f", uso los de hace {i['horas']} h" if i.get("horas") else ""))
             continue
         fallo = f', {len(i["errores"])} páginas con error' if i["errores"] else ""
         fuentes.append(f'{escape(n)}: {i.get("con_stock", i["ofertas"])} {"con stock" if "con_stock" in i else "chollos"}{fallo}')

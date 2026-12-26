@@ -12,7 +12,7 @@ from unittest import mock
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 from avisos import analisis, correo, grafico, tiendas  # noqa: E402
-from avisos.__main__ import toca_diario  # noqa: E402
+from avisos.__main__ import recordar, rescatar, toca_diario  # noqa: E402
 from avisos.modelos import es_reacondicionado, identificar  # noqa: E402
 
 CONFIG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
@@ -122,6 +122,25 @@ class Bloqueos(unittest.TestCase):
         r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
         cuerpo = correo.correo_diario(r, CONFIG, [], {"PcComponentes": {"ofertas": 0, "errores": ["403"]}})[2]
         self.assertIn("PcComponentes: <b>no me ha dejado leer precios</b>", cuerpo)
+
+
+class UltimosPrecios(unittest.TestCase):
+    def test_usa_lo_ultimo_de_una_tienda_bloqueada(self):
+        caras = [oferta(precio=1000.0 + n, tienda="Coolmod") for n in range(5)]
+        ultimas = recordar({}, caras + [oferta(precio=1.0, stock=False)], AHORA - timedelta(hours=5))
+        self.assertEqual([o["precio"] for o in ultimas["Coolmod"]["ofertas"]], [1000.0, 1001.0, 1002.0])
+        informe = {"Coolmod": {"ofertas": 0, "errores": ["403"]}}
+        o = rescatar(informe, ultimas, AHORA)[0]
+        self.assertEqual((o["horas"], informe["Coolmod"]["horas"]), (5, 5))
+        cuerpo = correo.correo_diario(analisis.analizar(CONFIG, [o], [], [], HOY), CONFIG, [], informe)[2]
+        self.assertIn("visto hace 5 h", cuerpo)
+        self.assertIn("uso los de hace 5 h", cuerpo)
+
+    def test_no_usa_precios_viejos_ni_si_la_tienda_responde(self):
+        ultimas = recordar({}, [oferta(tienda="Coolmod")], AHORA - timedelta(hours=30))
+        self.assertEqual(rescatar({"Coolmod": {"ofertas": 0, "errores": []}}, ultimas, AHORA), [])
+        ultimas = recordar({}, [oferta(tienda="Coolmod")], AHORA)
+        self.assertEqual(rescatar({"Coolmod": {"ofertas": 9, "errores": []}}, ultimas, AHORA), [])
 
 
 class Avisos(unittest.TestCase):
