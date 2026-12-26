@@ -4,6 +4,7 @@ import json
 import struct
 import sys
 import unittest
+import urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
@@ -101,6 +102,26 @@ class Lectores(unittest.TestCase):
         datos = html.escape(json.dumps({"name": "ThreadMainListItemNormalizer", "props": {"thread": h}}), quote=False)
         r = tiendas.leer_chollometro(f"<div data-vue3='{datos.replace(chr(39), '&#039;')}'></div>")
         self.assertEqual((r[0]["modelo"], r[0]["precio"], r[0]["caducado"], r[0]["cupon"]), ("RX 9070", 667.0, True, "it's"))
+
+
+class Bloqueos(unittest.TestCase):
+    def test_no_insiste_si_la_tienda_bloquea(self):
+        def leer(_, url):
+            raise urllib.error.HTTPError(url, 403, "Forbidden", None, None)
+        with mock.patch.object(tiendas.Navegador, "leer", leer):
+            filas, errores = tiendas._mirar(tiendas.leer_coolmod, ["https://a", "https://b", "https://c"])
+        self.assertEqual((filas, len(errores)), ([], 1))
+
+    def test_una_pagina_rota_no_para_el_resto(self):
+        def leer(_, url):
+            raise urllib.error.HTTPError(url, 404, "Not Found", None, None)
+        with mock.patch.object(tiendas.Navegador, "leer", leer):
+            self.assertEqual(len(tiendas._mirar(tiendas.leer_coolmod, ["https://a", "https://b"])[1]), 2)
+
+    def test_el_correo_dice_que_tienda_falta(self):
+        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
+        cuerpo = correo.correo_diario(r, CONFIG, [], {"PcComponentes": {"ofertas": 0, "errores": ["403"]}})[2]
+        self.assertIn("PcComponentes: <b>no me ha dejado leer precios</b>", cuerpo)
 
 
 class Avisos(unittest.TestCase):

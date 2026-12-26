@@ -229,6 +229,9 @@ def correo_diario(res, config, chollos, informe, analisis=None):
 
     fuentes = []
     for n, i in informe.items():
+        if not i["ofertas"]:
+            fuentes.append(f"{escape(n)}: <b>no me ha dejado leer precios</b>")
+            continue
         fallo = f', {len(i["errores"])} páginas con error' if i["errores"] else ""
         fuentes.append(f'{escape(n)}: {i.get("con_stock", i["ofertas"])} {"con stock" if "con_stock" in i else "chollos"}{fallo}')
     pie = ("<b>Fuentes de hoy.</b> " + " · ".join(fuentes)

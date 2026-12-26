@@ -205,6 +205,8 @@ def _mirar(lector, urls):
             filas += [x for x in lector(nav.leer(u)) if x]
         except Exception as e:  # una página rota no debe tirar el resto
             errores.append(f"{u}: {type(e).__name__} {e}"[:200])
+            if not filas and getattr(e, "code", None) in (401, 403, 429):
+                break  # la tienda no nos deja entrar: no se insiste con el resto
     return filas, errores
 
 
