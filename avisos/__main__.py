@@ -71,7 +71,7 @@ def main():
             _guardar_resumen(res, informe, ahora)
             h.escribir_json("ultimas.json", recordar(ultimas, ofertas, ahora))
         if toca_correo:
-            partes = correo.correo_diario(res, config, chollos, informe, h.leer_json("analisis.json", None))
+            partes = correo.correo_diario(res, config, chollos, informe, h.leer_analisis(hoy))
             if not args.previa:
                 # Se anota antes de enviar: si Gmail falla, el siguiente intento espera una hora.
                 estado["ultimo_intento"] = ahora.isoformat(timespec="minutes")

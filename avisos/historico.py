@@ -46,6 +46,21 @@ def escribir_json(nombre, valor):
                                 encoding="utf-8", newline="\n")
 
 
+def leer_analisis(hoy):
+    """El análisis que deja Claude cada mañana. Si falta, es viejo o está mal escrito, se ignora."""
+    try:
+        a = leer_json("analisis.json", None)
+    except (ValueError, OSError) as e:
+        print("Análisis ignorado, no se puede leer:", e)
+        return None
+    if not isinstance(a, dict) or a.get("fecha") != hoy:
+        return None
+    parrafos, noticias = a.get("parrafos"), a.get("noticias")
+    return {"fecha": hoy,
+            "parrafos": [p for p in parrafos if isinstance(p, str)] if isinstance(parrafos, list) else [],
+            "noticias": [n for n in noticias if isinstance(n, dict)] if isinstance(noticias, list) else []}
+
+
 def leer_precios():
     filas = _leer_csv(DATOS / "precios.csv")
     for f in filas:

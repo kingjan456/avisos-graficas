@@ -3,6 +3,7 @@ import html
 import json
 import struct
 import sys
+import tempfile
 import unittest
 import urllib.error
 from datetime import datetime, timedelta, timezone
@@ -11,7 +12,7 @@ from unittest import mock
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from avisos import analisis, correo, grafico, tiendas  # noqa: E402
+from avisos import analisis, correo, grafico, historico, tiendas  # noqa: E402
 from avisos.__main__ import recordar, rescatar, toca_diario  # noqa: E402
 from avisos.modelos import es_reacondicionado, identificar  # noqa: E402
 
@@ -141,6 +142,28 @@ class UltimosPrecios(unittest.TestCase):
         self.assertEqual(rescatar({"Coolmod": {"ofertas": 0, "errores": []}}, ultimas, AHORA), [])
         ultimas = recordar({}, [oferta(tienda="Coolmod")], AHORA)
         self.assertEqual(rescatar({"Coolmod": {"ofertas": 9, "errores": []}}, ultimas, AHORA), [])
+
+
+class AnalisisDeClaude(unittest.TestCase):
+    def leer(self, contenido):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(historico, "DATOS", Path(d)):
+            if contenido is not None:
+                (Path(d) / "analisis.json").write_text(contenido, encoding="utf-8")
+            return historico.leer_analisis(HOY)
+
+    def test_uno_malo_no_tumba_el_correo(self):
+        for malo in (None, "", "{roto", "[]", '"texto"', '{"fecha": "2020-01-01", "parrafos": ["x"]}'):
+            with self.subTest(malo):
+                self.assertIsNone(self.leer(malo))
+        raro = self.leer(json.dumps({"fecha": HOY, "parrafos": "suelto", "noticias": ["x", {"titulo": "ok"}]}))
+        self.assertEqual((raro["parrafos"], raro["noticias"]), ([], [{"titulo": "ok"}]))
+        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
+        self.assertIn("ok", correo.correo_diario(r, CONFIG, [], {}, raro)[2])
+
+    def test_uno_bueno_sale(self):
+        a = self.leer(json.dumps({"fecha": HOY, "parrafos": ["Hoy esperaría."], "noticias": []}))
+        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
+        self.assertIn("Hoy esperaría.", correo.correo_diario(r, CONFIG, [], {}, a)[2])
 
 
 class Avisos(unittest.TestCase):
