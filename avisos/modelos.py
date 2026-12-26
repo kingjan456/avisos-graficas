@@ -3,14 +3,14 @@ import re
 
 # Cosas que mencionan una gráfica pero no lo son: ordenadores, portátiles y accesorios.
 _NO_ES_GRAFICA = re.compile(
-    r"\bPCs?\b|ordenador|port[aá]til|laptop|sobremesa|workstation|\bryzen\b|\bcore\s+(?:ultra|i\d)"
+    r"\bPCs?\b|ordenador|ordinateur|port[aá]til|portable|laptop|notebook|sobremesa|workstation|\bryzen\b|\bcore\s+(?:ultra|i\d)"
     r"|\bSSD\b|\bRAM\b|pulgadas|refrigeraci[oó]n\s+(?:por\s+agua|l[ií]quida)|water\s?block"
-    r"|bloque\s+de\s+agua|backplate|soporte|\bcable\b|adaptador|\briser\b|\begpu\b|\bcaja\b"
+    r"|wasserk[uü]hler|bloque\s+de\s+agua|backplate|soporte|\bcable\b|adaptador|\briser\b|\begpu\b|\bcaja\b"
     r"|fuente\s+de\s+alimentaci[oó]n|\bmonitor\b",
     re.I,
 )
 _REACONDICIONADO = re.compile(
-    r"reacondicionad|\breaco\b|como\s+nuev|segunda\s+mano|renewed|refurbished|\busad[oa]\b|\boutlet\b", re.I
+    r"reacondicionad|reconditionn|gebraucht|\breaco\b|como\s+nuev|segunda\s+mano|renewed|refurbished|\busad[oa]\b|\boutlet\b", re.I
 )
 
 # El orden importa: primero los nombres más largos.
@@ -36,7 +36,8 @@ def identificar(nombre):
         return None
     for modelo, patron, memoria in _PATRONES:
         if patron.search(nombre):
-            if memoria and not re.search(rf"(?<!\d){memoria}\s?G", nombre, re.I):
+            # "16GB", "16 Go" o "16384 MB"
+            if memoria and not re.search(rf"(?<!\d)(?:{memoria}\s?G|{memoria}[.,]?384\s?MB)", nombre, re.I):
                 return None  # versión de 8 GB o memoria sin indicar
             return modelo
     return None

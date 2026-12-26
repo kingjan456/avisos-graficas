@@ -1,15 +1,20 @@
 """Guarda y lee los datos: archivos de texto dentro de la carpeta datos/."""
 import csv
 import json
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
+from itertools import groupby
 from pathlib import Path
+from statistics import median
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "datos"
 
 CAMPOS_PRECIOS = ["fecha", "modelo", "tienda", "precio", "nombre", "url"]
 CAMPOS_CHOLLOS = ["id", "fecha", "fin", "modelo", "precio", "comercio", "titulo", "cupon",
-                  "caducado", "reacondicionado", "url"]
+                  "caducado", "reacondicionado", "url", "pais"]
+CAMPOS_HISTORICO = ["fecha", "modelo", "precio"]
+DIAS_CLAVADO = 21
+DIAS_PRODUCTO = 120  # un producto que nadie vende desde hace tanto se olvida
 
 
 def ahora_local(zona):
@@ -58,7 +63,9 @@ def leer_analisis(hoy):
     parrafos, noticias = a.get("parrafos"), a.get("noticias")
     return {"fecha": hoy,
             "parrafos": [p for p in parrafos if isinstance(p, str)] if isinstance(parrafos, list) else [],
-            "noticias": [n for n in noticias if isinstance(n, dict)] if isinstance(noticias, list) else []}
+            "noticias": [n for n in noticias if isinstance(n, dict)] if isinstance(noticias, list) else [],
+            "modelos": {k: v for k, v in (a.get("modelos") or {}).items() if isinstance(v, str)}
+            if isinstance(a.get("modelos"), dict) else {}}
 
 
 def leer_precios():
@@ -88,6 +95,7 @@ def leer_chollos():
         f["precio"] = float(f["precio"])
         f["caducado"] = f["caducado"] == "True"
         f["reacondicionado"] = f["reacondicionado"] == "True"
+        f["pais"] = f.get("pais") or "ES"
     return filas
 
 
@@ -100,6 +108,70 @@ def anotar_chollos(nuevos):
     if filas != antes:
         _escribir_csv(DATOS / "chollos.csv", CAMPOS_CHOLLOS, salida)
     return salida
+
+
+def limpiar(dias):
+    """Quita lo que no puede ser real: picos sueltos y precios clavados tres semanas o más.
+
+    Lo segundo pasa cuando la web sigue leyendo un anuncio muerto. Ejemplo real: la RTX 5070 salió a 559 €
+    del 26/8 al 14/12 de 2026, cuando el mejor chollo publicado en noviembre era de 765 €.
+    """
+    orden, limpio = sorted(dias), {}
+    for i, f in enumerate(orden):
+        normal = median(dias[x] for x in orden[max(0, i - 15):i + 16])
+        if 0.72 * normal <= dias[f] <= 1.4 * normal:
+            limpio[f] = dias[f]
+    for _, tramo in groupby(orden, key=dias.get):
+        tramo = list(tramo)
+        if len(tramo) >= DIAS_CLAVADO:
+            for f in tramo:
+                limpio.pop(f, None)
+    return limpio
+
+
+def leer_historico():
+    """{modelo: {fecha: precio}}: el más barato de cada día en España (gpupricehistory.com, CC BY-NC 4.0)."""
+    salida = {}
+    for f in _leer_csv(DATOS / "historico.csv"):
+        salida.setdefault(f["modelo"], {})[f["fecha"]] = float(f["precio"])
+    return salida
+
+
+def anotar_historico(nuevo):
+    """Añade los días nuevos y conserva los que ya había, por si esa web deja de funcionar."""
+    todo = leer_historico()
+    antes = json.dumps(todo, sort_keys=True)
+    for modelo, dias in nuevo.items():
+        todo.setdefault(modelo, {}).update(dias)
+    if json.dumps(todo, sort_keys=True) != antes:
+        _escribir_csv(DATOS / "historico.csv", CAMPOS_HISTORICO, [
+            {"fecha": f, "modelo": m, "precio": f"{todo[m][f]:g}"} for m in sorted(todo) for f in sorted(todo[m])])
+    return todo
+
+
+def anotar_productos(productos, ofertas, hoy):
+    """Apunta el precio de cada producto en cada tienda, solo cuando cambia. Así se compara la misma gráfica.
+
+    productos: {"tienda|url": {"modelo", "tienda", "nombre", "url", "visto", "precios": [[fecha, precio], ...]}}
+    """
+    for o in ofertas:
+        if not o["stock"] or o["reacondicionado"]:
+            continue
+        p = productos.setdefault(f"{o['tienda']}|{o['url']}", {"precios": []})
+        p.update(modelo=o["modelo"], tienda=o["tienda"], nombre=o["nombre"], url=o["url"], visto=hoy)
+        if p["precios"] and p["precios"][-1][0] == hoy:
+            p["precios"].pop()  # del día se guarda el último precio
+        if not p["precios"] or p["precios"][-1][1] != o["precio"]:
+            p["precios"].append([hoy, o["precio"]])
+    limite = (date.fromisoformat(hoy) - timedelta(days=DIAS_PRODUCTO)).isoformat()
+    return {k: v for k, v in sorted(productos.items()) if v["visto"] >= limite}
+
+
+def escribir_productos(productos):
+    """Una línea por producto, para que los cambios ocupen poco en el repositorio."""
+    DATOS.mkdir(parents=True, exist_ok=True)
+    lineas = ",\n".join(f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}" for k, v in productos.items())
+    (DATOS / "productos.json").write_text("{\n" + lineas + "\n}\n", encoding="utf-8", newline="\n")
 
 
 def horas_desde(iso, ahora=None):

@@ -3,12 +3,13 @@ name: Avisos de gráficas
 on:
   schedule:
     # Cada 15 minutos. El programa decide qué toca: chollos siempre, tiendas cada 2 horas
-    # y el correo diario en la primera ejecución a partir de las 8:00 de Madrid.
+    # y el correo diario a partir de las 8:00 de Madrid, en cuanto está el análisis de Claude.
     - cron: "7,22,37,52 * * * *"
   push:
-    # Al cambiar este archivo se ejecuta una vez, para comprobar que sigue funcionando.
+    # Segundo disparador del correo diario, por si el horario de arriba se retrasa: cuando Claude sube su análisis.
+    # También se ejecuta al cambiar este archivo. Si el mensaje del commit lleva [correo], el correo sale ya.
     branches: [main]
-    paths: [".github/workflows/avisos.yml"]
+    paths: [".github/workflows/avisos.yml", "datos/analisis.json"]
   workflow_dispatch:
     inputs:
       orden:
@@ -36,7 +37,7 @@ jobs:
           GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
           GMAIL_CLAVE: ${{ secrets.GMAIL_CLAVE }}
           DESTINO: ${{ secrets.DESTINO }}
-          ORDEN: ${{ inputs.orden || 'auto' }}
+          ORDEN: ${{ inputs.orden || (contains(github.event.head_commit.message, '[correo]') && 'correo') || 'auto' }}
         run: python3 -m avisos "$ORDEN"
 
       - name: Guardar datos

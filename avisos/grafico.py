@@ -26,8 +26,11 @@ def escala(valores, objetivo):
     return math.floor(menor / paso) * paso, math.ceil(mayor / paso) * paso or paso, paso
 
 
-def linea(puntos, objetivo, ancho=1040, alto=300):
-    """puntos: lista de (posición 0..1, precio). Se dibuja al doble de tamaño para pantallas nítidas."""
+def linea(puntos, objetivo, ancho=1040, alto=300, hueco=1):
+    """puntos: lista de (posición 0..1, precio). Se dibuja al doble de tamaño para pantallas nítidas.
+
+    Si entre dos puntos hay más distancia que `hueco`, no se unen: ahí no hay datos.
+    """
     abajo, arriba, paso = escala([p for _, p in puntos], objetivo)
     if arriba == abajo:
         arriba += paso
@@ -55,8 +58,9 @@ def linea(puntos, objetivo, ancho=1040, alto=300):
         v += paso
 
     pts = [(X(f), Y(p)) for f, p in puntos]
+    tramos = [(pts[i], pts[i + 1]) for i in range(len(pts) - 1) if puntos[i + 1][0] - puntos[i][0] <= hueco]
     base = Y(abajo)
-    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):  # relleno suave bajo la línea
+    for (x0, y0), (x1, y1) in tramos:  # relleno suave bajo la línea
         for x in range(math.ceil(x0), math.ceil(x1)):
             tope = y0 + (y1 - y0) * (x - x0) / (x1 - x0)
             for y in range(math.ceil(tope), round(base)):
@@ -75,7 +79,7 @@ def linea(puntos, objetivo, ancho=1040, alto=300):
         return math.hypot(px - a[0] - t * dx, py - a[1] - t * dy)
 
     cobertura = {}
-    for a, b in zip(pts, pts[1:]):
+    for a, b in tramos:
         for px in range(int(min(a[0], b[0])) - 3, int(max(a[0], b[0])) + 4):
             for py in range(int(min(a[1], b[1])) - 3, int(max(a[1], b[1])) + 4):
                 c = min(1, max(0, 2.5 - distancia(px, py, a, b)))

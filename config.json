@@ -1,10 +1,12 @@
 {
   "grafica_actual": "RX 6750 XT",
   "valor_reventa_actual": null,
+  "tope": 1000,
   "hora_correo": 8,
   "zona_horaria": "Europe/Madrid",
   "aviso": {
     "bajada_real_minima": 0.20,
+    "descuento_sobre_mercado": 0.15,
     "margen_bajada_sobre_objetivo": 1.15,
     "factor_reacondicionado": 0.85,
     "horas_max_chollo": 24,
@@ -14,7 +16,7 @@
   "nota_rendimiento": "Rendimiento a 1440p. Ancla: TechSpot mide la 9070 XT un 96 % por encima de la 6700 XT, y la 6750 XT rinde alrededor de un 6 % más que la 6700 XT. El resto se calcula respecto a la 9070 XT. Son cifras aproximadas: 'fuente' indica cuáles salen de una prueba y cuáles son estimación.",
   "modelos": {
     "RX 9070 XT": {
-      "rendimiento": 1.85, "vram": 16, "objetivo": 750, "minimo_creible": 400,
+      "rendimiento": 1.85, "vram": 16, "objetivo": 800, "minimo_creible": 400,
       "fuente": "TechSpot (+96 % sobre la 6700 XT)"
     },
     "RX 9070": {

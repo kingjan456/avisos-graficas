@@ -17,6 +17,9 @@ from avisos.__main__ import recordar, rescatar, toca_diario  # noqa: E402
 from avisos.modelos import es_reacondicionado, identificar  # noqa: E402
 
 CONFIG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
+# Objetivos fijos: cambiar los de config.json no debe romper las pruebas.
+for _modelo, _objetivo in {"RX 9070 XT": 750, "RX 9070": 675, "RTX 5070": 600, "RTX 5080": 1050}.items():
+    CONFIG["modelos"][_modelo]["objetivo"] = _objetivo
 AHORA = datetime(2026, 12, 26, 12, 0, tzinfo=timezone.utc)
 HOY = "2026-12-26"
 
@@ -61,15 +64,81 @@ class Modelos(unittest.TestCase):
 
 
 class Lectores(unittest.TestCase):
-    def test_pccomponentes(self):
-        def item(n, p, disp, v):
-            return {"item": {"name": n, "url": "https://pcc/" + n, "offers": {
-                "price": p, "availability": "https://schema.org/" + disp, "seller": {"name": v}}}}
+    def test_caseking(self):
+        def item(n, p, disp):
+            return {"item": {"@type": "Product", "name": n, "url": "https://www.caseking.de/en/x.html", "offers": {
+                "@type": "Offer", "price": p, "availability": "https://schema.org/" + disp}}}
         d = {"@type": "ItemList", "itemListElement": [
-            item("RX 9070 XT", 999.99, "InStock", "PcComponentes"), item("RX 9070", 900, "OutOfStock", "MORELE")]}
-        r = tiendas.leer_pccomponentes(f'<script type="application/ld+json">{json.dumps(d)}</script>')
-        self.assertEqual([(o["precio"], o["stock"], o["vendedor"]) for o in r],
-                         [(999.99, True, "PcComponentes"), (900, False, "MORELE")])
+            item("XFX Swift Radeon RX 9070 XT, 16384 MB GDDR6", 1139, "InStock"),
+            item("XFX Radeon RX 9060 XT, 16384 MB GDDR6", 799.9, "OutOfStock"),
+            item("Sapphire Radeon RX 9060 XT, 8192 MB GDDR6", 569, "InStock")]}
+        r = [o for o in tiendas.leer_caseking(f'<script type="application/ld+json">{json.dumps(d)}</script>') if o]
+        self.assertEqual([(o["modelo"], o["precio"], o["stock"]) for o in r],
+                         [("RX 9070 XT", 1139.0, True), ("RX 9060 XT 16GB", 799.9, False)])
+
+    def test_life(self):
+        def ficha(nombre, precio, pie="Añadir al carrito"):
+            return (f'<li class="post-1 product type-product"><a href="https://lifeinformatica.com/tienda/x/" class="l">'
+                    f'<h2 class="woocommerce-loop-product__title">{nombre}</h2></a><span class="price">{precio}</span>{pie}</li>')
+        def imp(p):
+            return f'<span class="woocommerce-Price-amount amount">{p}<span>€</span></span>'
+        r = tiendas.leer_life(ficha("Asrock RX 9070 XT", imp("1119,74")) + ficha("PNY RTX 5080", imp("2199"), "Agotado")
+                              + ficha("PNY RTX 5070", f'<del>{imp("1200")}</del> <ins>{imp("987,5")}</ins>'))
+        self.assertEqual([(o["precio"], o["stock"]) for o in r], [(1119.74, True), (2199.0, False), (987.5, True)])
+
+    def test_ibertronica(self):
+        def prod(nombre, stock, centimos):
+            return ('{"id":"' + "A" * 26 + f'","name":"{nombre}","type":"simple","brand":{{"slug":"Asus"}},"slug":"asus-x","soon":false,'
+                    f'"condition":"new","storehouse":{{"id":"B","stock":{stock},"price":{{"tax":1,"discountTax":{centimos}}}}}}}')
+        r = tiendas.leer_ibertronica("[" + prod("Asus RTX 5070 Prime 12Gb", 4, 112700) + "," + prod("Asus RX 9070 XT 16Gb", 0, 130800) + "]")
+        self.assertEqual([(o["precio"], o["stock"], o["url"]) for o in r],
+                         [(1127.0, True, "https://www.ibertronica.es/asus-x"), (1308.0, False, "https://www.ibertronica.es/asus-x")])
+
+    GEEK_LISTA = ("<article class='product' id='product-1'><h3 class='product-title'><a href='/comparador-precios/x/comprar/' title=''>"
+                  "ASUS Radeon RX 9070 XT PRIME</a></h3><span class='product-price-amount'>999,99 <span>€</span></span></article>")
+
+    @staticmethod
+    def geek_oferta(tienda, precio, total, hay="yes", estado="new"):
+        return (f"<div id='offer-1' data-availablilty='{hay}' data-condition='{estado}' data-price='{precio}'>"
+                f"<div product-merchant>{tienda}</div><div class='product-offer-total'>Con Transporte {total}€</div></div>")
+
+    def test_geeknetic(self):
+        self.assertEqual(tiendas.leer_geeknetic_lista(self.GEEK_LISTA),
+                         [("RX 9070 XT", "ASUS Radeon RX 9070 XT PRIME", "/comparador-precios/x/comprar/", 999.99)])
+        t = (self.geek_oferta("PC Componentes", "999.99", "999,99") + self.geek_oferta("Beep", "1648.54", "1.654,53")
+             + self.geek_oferta("Pixmania", "900", "900,00", estado="used") + self.geek_oferta("Coolmod", "950", "950,00", hay="no"))
+        r = tiendas.leer_geeknetic_ficha(t, "RX 9070 XT", "/comparador-precios/x/comprar/")
+        self.assertEqual([(o["tienda"], o["precio"], o["envio"], o["stock"], o["reacondicionado"]) for o in r], [
+            ("PcComponentes", 999.99, 0, True, False), ("PCBox / Beep", 1648.54, 5.99, True, False),
+            ("Pixmania", 900.0, 0, True, True), ("Coolmod", 950.0, 0, False, False)])
+
+    def test_geeknetic_no_repite_fichas_sin_cambios(self):
+        pedidas = []
+        def leer(_, url):
+            pedidas.append(url)
+            return self.geek_oferta("PC Componentes", "999.99", "999,99") if url.endswith("/comprar/") else self.GEEK_LISTA
+        with mock.patch.object(tiendas.Navegador, "leer", leer):
+            _, _, cache = tiendas.recoger_geeknetic({}, AHORA)
+            self.assertEqual(sum(u.endswith("/comprar/") for u in pedidas), 1)
+            pedidas.clear()
+            ofertas, _, _ = tiendas.recoger_geeknetic(cache, AHORA + timedelta(hours=2))
+            self.assertEqual((sum(u.endswith("/comprar/") for u in pedidas), len(ofertas)), (0, 1))
+            tiendas.recoger_geeknetic(cache, AHORA + timedelta(hours=13))
+            self.assertEqual(sum(u.endswith("/comprar/") for u in pedidas), 1)
+
+    def test_manda_el_precio_de_la_propia_tienda(self):
+        directa = [oferta(tienda="Coolmod", precio=1200.0)]
+        geek = [oferta(tienda="Coolmod", precio=1100.0), oferta(tienda="PcComponentes", precio=999.0)]
+        with mock.patch.object(tiendas, "TIENDAS", {"Coolmod": (None, [], 0)}), \
+                mock.patch.object(tiendas, "_mirar", lambda *a: (directa, [])), \
+                mock.patch.object(tiendas, "recoger_geeknetic", lambda *a: (geek, [], {})):
+            ofertas, informe, _ = tiendas.recoger_precios(CONFIG)
+        self.assertEqual([(o["tienda"], o["precio"]) for o in ofertas], [("PcComponentes", 999.0), ("Coolmod", 1200.0)])
+        self.assertEqual(informe["Geeknetic"]["tiendas"], ["PcComponentes"])
+
+    def test_historico_escapado(self):
+        t = r'[{\"date\":\"2026-01-01T05:02:10.981Z\",\"price\":{\"min\":767,\"average\":847.3}},{\"date\":\"2026-01-01T09:00:00Z\",\"price\":{\"min\":750,\"average\":1}}]'
+        self.assertEqual(tiendas.leer_historico(t), {"2026-01-01": 750.0})
 
     def test_coolmod_agotado(self):
         def tarjeta(p, pie):
@@ -103,6 +172,9 @@ class Lectores(unittest.TestCase):
         datos = html.escape(json.dumps({"name": "ThreadMainListItemNormalizer", "props": {"thread": h}}), quote=False)
         r = tiendas.leer_chollometro(f"<div data-vue3='{datos.replace(chr(39), '&#039;')}'></div>")
         self.assertEqual((r[0]["modelo"], r[0]["precio"], r[0]["caducado"], r[0]["cupon"]), ("RX 9070", 667.0, True, "it's"))
+        pagina = f"<div data-vue3='{datos.replace(chr(39), '&#039;')}'></div>"
+        self.assertEqual([(c["id"], c["pais"]) for c in tiendas.leer_mydealz(pagina)], [("DE-2123596", "DE")])
+        self.assertEqual(tiendas.leer_mydealz(pagina.replace("Amazon", "Coolblue")), [])  # no envía a España
 
 
 class Bloqueos(unittest.TestCase):
@@ -137,6 +209,12 @@ class UltimosPrecios(unittest.TestCase):
         self.assertIn("visto hace 5 h", cuerpo)
         self.assertIn("uso los de hace 5 h", cuerpo)
 
+    def test_si_otra_fuente_da_esa_tienda_no_hace_falta(self):
+        ultimas = recordar({}, [oferta(tienda="Coolmod", precio=1.0)], AHORA)
+        informe = {"Coolmod": {"ofertas": 0, "errores": ["307"]}}
+        self.assertEqual(rescatar(informe, ultimas, AHORA, [oferta(tienda="Coolmod", fuente="Geeknetic")]), [])
+        self.assertEqual(informe["Coolmod"]["via"], "Geeknetic")
+
     def test_no_usa_precios_viejos_ni_si_la_tienda_responde(self):
         ultimas = recordar({}, [oferta(tienda="Coolmod")], AHORA - timedelta(hours=30))
         self.assertEqual(rescatar({"Coolmod": {"ofertas": 0, "errores": []}}, ultimas, AHORA), [])
@@ -155,15 +233,18 @@ class AnalisisDeClaude(unittest.TestCase):
         for malo in (None, "", "{roto", "[]", '"texto"', '{"fecha": "2020-01-01", "parrafos": ["x"]}'):
             with self.subTest(malo):
                 self.assertIsNone(self.leer(malo))
-        raro = self.leer(json.dumps({"fecha": HOY, "parrafos": "suelto", "noticias": ["x", {"titulo": "ok"}]}))
+        raro = self.leer(json.dumps({"fecha": HOY, "parrafos": "suelto", "noticias": ["x", {"titulo": "ok"}], "modelos": ["x"]}))
+        self.assertEqual(raro["modelos"], {})
         self.assertEqual((raro["parrafos"], raro["noticias"]), ([], [{"titulo": "ok"}]))
         r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
         self.assertIn("ok", correo.correo_diario(r, CONFIG, [], {}, raro)[2])
 
     def test_uno_bueno_sale(self):
-        a = self.leer(json.dumps({"fecha": HOY, "parrafos": ["Hoy esperaría."], "noticias": []}))
+        a = self.leer(json.dumps({"fecha": HOY, "parrafos": ["Hoy esperaría."], "noticias": [], "modelos": {"RX 9070 XT": "Justo en tu tope."}}))
         r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
-        self.assertIn("Hoy esperaría.", correo.correo_diario(r, CONFIG, [], {}, a)[2])
+        cuerpo = correo.correo_diario(r, CONFIG, [], {}, a)[2]
+        self.assertIn("Hoy esperaría.", cuerpo)
+        self.assertIn("Justo en tu tope.", cuerpo)
 
 
 class Avisos(unittest.TestCase):
@@ -193,7 +274,22 @@ class Avisos(unittest.TestCase):
         dias = [{"fecha": f"2026-12-{d:02d}", "modelo": "RX 9070 XT", "precio": 1100.0} for d in range(10, 26)]
         self.assertEqual(self.buscar(ofertas=[oferta(precio=850.0)]), [])
         r = self.buscar(ofertas=[oferta(precio=850.0)], precios=dias)
-        self.assertIn("23%", r[0]["motivo"])
+        self.assertIn("23 %", r[0]["motivo"])
+
+    def test_mucho_mas_barata_que_el_resto_del_mercado(self):
+        hoy = {"mercado": {"RX 9070 XT": 1000.0, "RX 9070": 870.0, "RTX 5070": 950.0}}
+        r = self.buscar(chollos=[chollo("RX 9070 XT", 820.0)], estado=hoy)
+        self.assertIn("18 % más barata", r[0]["motivo"])
+        self.assertEqual(self.buscar(chollos=[chollo("RX 9070 XT", 900.0)], estado=hoy), [])   # solo un 10 %
+        self.assertEqual(self.buscar(chollos=[chollo("RTX 5070", 700.0)], estado=hoy), [])     # rinde menos por euro
+        caras = {"mercado": {"RTX 5080": 1900.0}}
+        self.assertEqual(self.buscar(chollos=[chollo("RTX 5080", 1400.0)], estado=caras), [])  # se pasa del tope
+        r = self.buscar(ofertas=[oferta(precio=820.0, tienda="A"), oferta(precio=1000.0, tienda="B")])
+        self.assertEqual([a["tienda"] for a in r], ["A"])
+
+    def test_chollo_de_fuera_avisa_del_envio(self):
+        r = self.buscar(chollos=[chollo(pais="DE")])
+        self.assertIn("comprueba que envía a España", r[0]["motivo"])
 
 
 class Analisis(unittest.TestCase):
@@ -204,10 +300,53 @@ class Analisis(unittest.TestCase):
         self.assertEqual(analisis.analizar(CONFIG, [], [], [], HOY)["veredicto"]["tipo"], "sin_datos")
 
     def test_variacion_y_reventa(self):
-        ayer = [{"fecha": "2026-12-25", "modelo": "RX 9070 XT", "precio": 1050.0}]
+        ayer = [{"fecha": "2026-12-25", "modelo": "RX 9070 XT", "tienda": "Tienda", "precio": 1050.0}]
         m = analisis.analizar({**CONFIG, "valor_reventa_actual": 150}, [oferta(precio=1000.0)], ayer, [], HOY)["modelos"][0]
-        self.assertEqual((m["variacion"][1], m["variacion"][7], m["coste"]), (-50.0, None, 850.0))
+        self.assertEqual((m["cambios"][1]["euros"], m["cambios"][7], m["coste"]), (-50.0, None, 850.0))
         self.assertAlmostEqual(m["euros_por_punto"], 10.0)
+
+    def test_una_tienda_que_falta_no_parece_una_subida(self):
+        ayer = [{"fecha": "2026-12-25", "modelo": "RX 9070 XT", "tienda": t, "precio": p}
+                for t, p in (("PcComponentes", 900.0), ("A", 1000.0), ("B", 1100.0))]
+        hoy = [oferta(tienda="A", precio=1000.0), oferta(tienda="B", precio=1100.0)]
+        c = analisis.analizar(CONFIG, hoy, ayer, [], HOY)["modelos"][0]["cambios"][1]
+        self.assertEqual((c["euros"], c["base"]), (0.0, "tiendas"))
+
+    def serie(self, precio=lambda n: 700.0):
+        dia = datetime(2026, 12, 25)
+        return {(dia - timedelta(days=n)).date().isoformat(): precio(n) for n in range(200)}
+
+    def test_historico_da_cambios_y_posicion_desde_el_primer_dia(self):
+        h = {"RX 9070 XT": self.serie(lambda n: 900.0 - n)}
+        m = analisis.analizar(CONFIG, [oferta(precio=950.0)], [], [], HOY, h)["modelos"][0]
+        self.assertEqual((m["cambios"][30]["euros"], m["cambios"][30]["base"]), (30.0, "histórico"))
+        self.assertIsNone(m["cambios"][1])  # el histórico va un día por detrás: con ayer solo valen datos propios
+        self.assertEqual((m["posicion"]["mas_baratos"], m["posicion"]["dias_en_objetivo"]), (1.0, 50))
+
+    def test_limpia_precios_clavados_y_picos(self):
+        s = self.serie(lambda n: 700.0 + n % 5)
+        for n in range(40, 70):
+            s[list(s)[n]] = 559.0
+        s[list(s)[10]] = 100.0
+        limpio = historico.limpiar(s)
+        self.assertEqual((len(limpio), min(limpio.values())), (200 - 30 - 1, 700.0))
+
+    def test_novedades_de_la_misma_grafica(self):
+        p = historico.anotar_productos({}, [oferta(precio=1000.0, url="https://a"), oferta(precio=1100.0, url="https://b"),
+                                            oferta(precio=1010.0, url="https://c")], "2026-12-25")
+        hoy = [oferta(precio=950.0, url="https://a"), oferta(precio=1102.0, url="https://b"), oferta(precio=900.0, url="https://nueva")]
+        p = historico.anotar_productos(p, hoy, HOY)
+        r = analisis.analizar(CONFIG, hoy, [], [], HOY, {}, p)
+        n = r["novedades"]
+        self.assertEqual((n["comparables"], [(x["antes"], x["ahora"]) for x in n["bajan"]], n["suben"]), (2, [(1000.0, 950.0)], []))
+        self.assertIn("▼ 5 %", correo.correo_diario(r, CONFIG, [], {})[2])
+
+    def test_productos_solo_apunta_cambios(self):
+        p = {}
+        for fecha, precio in (("2026-12-23", 1000.0), ("2026-12-24", 1000.0), ("2026-12-25", 990.0), ("2026-12-25", 1000.0), (HOY, 900.0)):
+            p = historico.anotar_productos(p, [oferta(precio=precio, url="https://a")], fecha)
+        self.assertEqual(next(iter(p.values()))["precios"], [["2026-12-23", 1000.0], [HOY, 900.0]])
+        self.assertEqual(historico.anotar_productos(p, [], "2027-06-01"), {})
 
     def test_euros(self):
         self.assertEqual([analisis.euros(x) for x in (1449.0, 999.99, 0.5)], ["1.449 €", "999,99 €", "0,50 €"])
@@ -222,6 +361,8 @@ class Horario(unittest.TestCase):
         self.assertFalse(toca(8, {}, puede=False))
         self.assertFalse(toca(9, {"ultimo_correo": HOY}))
         self.assertTrue(toca(8, {"ultimo_correo": "2026-12-25"}))
+        for minuto, hay, sale in ((5, False, False), (5, True, True), (45, False, True)):
+            self.assertEqual(toca_diario(CONFIG, {}, AHORA.replace(hour=8, minute=minuto), True, hay), sale)
         fallo = {"ultimo_intento": AHORA.replace(hour=8).isoformat()}
         self.assertFalse(toca_diario(CONFIG, fallo, AHORA.replace(hour=8, minute=30), True))
         self.assertTrue(toca(9, fallo))
@@ -252,6 +393,22 @@ class Correo(unittest.TestCase):
 
     def test_asunto_del_aviso(self):
         self.assertEqual(correo.correo_aviso([self.aviso()])[0], "¡Chollo! RX 9070 a 667 € en Amazon")
+
+    def test_gmail_no_lo_corta(self):
+        """Gmail corta los correos de más de 102 KB. Caso extremo: todo lleno."""
+        largo = "Gráfica con un nombre larguísimo de los que ponen las tiendas " * 3
+        ofertas = [oferta(m, 900.0 + n, tienda=f"Tienda número {n}", nombre=largo, url="https://ejemplo.es/" + "x" * 150, envio=5.0)
+                   for m in CONFIG["modelos"] for n in range(15)]
+        chollos = [chollo(m, 700.0 + n, id=f"{m}{n}", titulo=largo) for m in CONFIG["modelos"] for n in range(5)]
+        h = {m: {(datetime(2026, 12, 25) - timedelta(days=n)).date().isoformat(): 700.0 + n % 9 for n in range(365)} for m in CONFIG["modelos"]}
+        p = historico.anotar_productos({}, [{**o, "precio": o["precio"] * 1.2} for o in ofertas], "2026-12-25")
+        r = analisis.analizar(CONFIG, ofertas, [], chollos, HOY, h, historico.anotar_productos(p, ofertas, HOY))
+        a = {"fecha": HOY, "parrafos": ["palabra " * 80] * 5, "modelos": {m: "palabra " * 30 for m in CONFIG["modelos"]},
+             "noticias": [{"titulo": "t" * 90, "url": "https://ejemplo.es/" + "x" * 150, "resumen": "palabra " * 30}] * 6}
+        informe = {f"Fuente {n}": {"ofertas": 0, "errores": ["x"], "horas": 3} for n in range(15)}
+        _, _, cuerpo, imagenes = correo.correo_diario(r, CONFIG, chollos, informe, a)
+        self.assertLess(len(cuerpo.encode()), 100_000)
+        self.assertEqual(len(imagenes), 3)
 
     def test_enviar_monta_bien_el_mensaje(self):
         entorno = {"GMAIL_USUARIO": "yo@example.com", "GMAIL_CLAVE": "abcd efgh ijkl mnop", "DESTINO": ""}

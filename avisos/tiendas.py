@@ -1,7 +1,13 @@
-"""Descarga y lee los precios de cada tienda.
+"""Descarga y lee los precios de cada fuente.
 
-Cada tienda va en su propio hilo, con una pausa entre páginas para no molestar.
-Si una tienda falla o bloquea, se anota el error y se sigue con las demás.
+Cada fuente va en su propio hilo, con una pausa entre páginas para no molestar.
+Si una falla o bloquea, se anota el error y se sigue con las demás.
+
+Hay cuatro tipos de fuente:
+- Tiendas leídas directamente (TIENDAS).
+- Geeknetic, un comparador que da el precio de otras tiendas, como PcComponentes o PCBox.
+- Chollos publicados por la comunidad: Chollometro, Mydealz (Alemania) y Dealabs (Francia).
+- GPU Price History, con el precio de cada día en España desde 2025.
 """
 import gzip
 import html
@@ -12,7 +18,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urljoin
 
 from .modelos import es_reacondicionado, identificar
@@ -22,7 +28,8 @@ PAUSA = 0.7
 
 
 class Navegador:
-    def __init__(self):
+    def __init__(self, pausa=PAUSA):
+        self._pausa = pausa
         self._abrir = urllib.request.build_opener(
             urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())
         )
@@ -30,7 +37,7 @@ class Navegador:
 
     def leer(self, url):
         if not self._primera:
-            time.sleep(PAUSA)
+            time.sleep(self._pausa)
         self._primera = False
         pedido = urllib.request.Request(
             url,
@@ -62,7 +69,7 @@ def _euros(texto):
     return float(re.sub(r"[^\d,]", "", texto).replace(",", "."))
 
 
-def _oferta(tienda, nombre, precio, stock, url, vendedor=None):
+def _oferta(tienda, nombre, precio, stock, url, vendedor=None, usado=False, fuente=None, envio=0):
     nombre = _texto(nombre)
     modelo = identificar(nombre)
     if not modelo or not precio:
@@ -70,35 +77,44 @@ def _oferta(tienda, nombre, precio, stock, url, vendedor=None):
     return {
         "modelo": modelo,
         "tienda": tienda,
+        "fuente": fuente or tienda,
         "vendedor": vendedor or tienda,
         "nombre": nombre,
         "precio": round(float(precio), 2),
         "stock": bool(stock),
-        "reacondicionado": es_reacondicionado(nombre),
+        "envio": round(float(envio), 2),
+        "reacondicionado": usado or es_reacondicionado(nombre),
         "url": quote(url, safe=":/?&=%#+,;@~"),  # sin tildes, que algunos correos rompen
     }
 
 
 # --- Lectores: reciben el HTML y devuelven ofertas -------------------------------------------
 
-def leer_pccomponentes(t):
-    salida = []
+def _productos_ld(t):
+    """Productos con precio dentro de los datos estructurados (JSON-LD) de la página."""
+    def baja(d):
+        if isinstance(d, list):
+            for x in d:
+                yield from baja(x)
+        elif isinstance(d, dict):
+            if d.get("@type") == "Product" and isinstance(d.get("offers"), dict):
+                yield d
+            else:
+                for v in d.values():
+                    yield from baja(v)
+
     for m in re.finditer(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", t, re.S):
         try:
-            d = json.loads(m.group(1), strict=False)
+            yield from baja(json.loads(m[1], strict=False))
         except ValueError:
             continue
-        if not isinstance(d, dict) or d.get("@type") != "ItemList":
-            continue
-        for e in d.get("itemListElement", []):
-            p = e.get("item") or {}
-            o = p.get("offers") or {}
-            salida.append(_oferta(
-                "PcComponentes", p.get("name", ""), o.get("price"),
-                str(o.get("availability", "")).endswith("InStock"),
-                p.get("url", ""), (o.get("seller") or {}).get("name"),
-            ))
-    return salida
+
+
+def leer_caseking(t):
+    """Tienda alemana con envío a España."""
+    return [_oferta("Caseking", p.get("name", ""), p["offers"].get("price"),
+                    str(p["offers"].get("availability", "")).endswith("InStock"), p.get("url", ""))
+            for p in _productos_ld(t)]
 
 
 def leer_coolmod(t):
@@ -129,21 +145,156 @@ def leer_alternate(t):
     return salida
 
 
-def leer_neobyte(t):
+def _prestashop(tienda):
+    def leer(t):
+        salida = []
+        for b in re.split(r"(?=<(?:article|div)[^>]*js-product-miniature)", t)[1:]:
+            nombre = re.search(r'product-title">\s*<a href="([^"]+)"[^>]*>(.*?)</a>', b, re.S)
+            precio = re.search(r'class="product-price"[^>]*content="([\d.]+)"', b)
+            if not (nombre and precio):
+                continue
+            # Algunas agotadas salen con precio y sin aviso: solo les falta el botón de compra.
+            comprable = 'data-button-action="add-to-cart"' in b and "product-unavailable" not in b
+            salida.append(_oferta(tienda, nombre[2], float(precio[1]), comprable, nombre[1]))
+        return salida
+    return leer
+
+
+leer_neobyte = _prestashop("Neobyte")
+leer_redcomputer = _prestashop("RedComputer")  # ASUS by Macman tiene el mismo catálogo y precios: no se cuenta aparte
+
+
+def leer_life(t):
     salida = []
-    for b in re.findall(r"<article[^>]*js-product-miniature.*?</article>", t, re.S):
-        nombre = re.search(r'product-title">\s*<a href="([^"]+)"[^>]*>(.*?)</a>', b, re.S)
-        precio = re.search(r'class="product-price"[^>]*content="([\d.]+)"', b)
-        if not (nombre and precio):
-            continue
-        # Las agotadas salen con precio y sin ningún aviso: solo les falta el botón de compra.
-        comprable = 'data-button-action="add-to-cart"' in b
-        salida.append(_oferta("Neobyte", nombre[2], float(precio[1]), comprable, nombre[1]))
+    for b in re.findall(r'<li class="post-\d+ product.*?</li>', t, re.S):
+        nombre = re.search(r'loop-product__title">(.*?)</h2>', b, re.S)
+        enlace = re.search(r'<a href="(https://lifeinformatica\.com/tienda/[^"]+)"', b)
+        zona = re.search(r"<ins\b.*?</ins>", b, re.S)  # precio rebajado, si lo hay
+        precio = re.search(r'Price-amount amount">\s*(?:<bdi>)?\s*([\d.]+(?:,\d{1,2})?)', zona[0] if zona else b)
+        if nombre and enlace and precio:
+            texto = _texto(b)
+            stock = "Añadir al carrito" in texto and not re.search(r"agotado|sin stock", texto, re.I)
+            salida.append(_oferta("Life Informática", nombre[1], _euros(precio[1]), stock, enlace[1]))
     return salida
 
 
-def leer_chollometro(t):
-    """Chollos publicados por la comunidad: incluye Amazon, MediaMarkt y otras tiendas."""
+def leer_ibertronica(t):
+    salida = []
+    for b in re.split(r'(?=\{"id":"\w{26}","name":"(?:[^"\\]|\\.)*","type":"simple")', t)[1:]:
+        m = re.match(r'\{"id":"\w+","name":"((?:[^"\\]|\\.)*)".*?"slug":"([^"]+)","soon":(\w+),"condition":"(\w+)"'
+                     r'.*?"storehouse":\{"id":"[^"]*","stock":(\d+).*?"discountTax":(\d+)', b, re.S)
+        if m:
+            stock = int(m[5]) > 0 and m[3] == "false"
+            salida.append(_oferta("Ibertrónica", json.loads(f'"{m[1]}"'), int(m[6]) / 100, stock,
+                                  "https://www.ibertronica.es/" + m[2], usado=m[4] != "new"))
+    return salida
+
+
+# --- Geeknetic: comparador con el precio de muchas tiendas -----------------------------------
+
+_GEEK = "https://www.geeknetic.es"
+GEEKNETIC = [f"{_GEEK}/comparador-precios/tarjetas-graficas/{s}/" for s in (
+    "amd-radeon-rx-9070-xt", "amd-radeon-rx-9070", "nvidia-geforce-rtx-5070-ti", "nvidia-geforce-rtx-5070",
+    "nvidia-geforce-rtx-5080", "amd-radeon-rx-9060-xt", "nvidia-geforce-rtx-5060-ti")]
+# PCBox, Beep y App Informática son la misma empresa, con los mismos precios.
+_NOMBRES = {"PC Componentes": "PcComponentes", "NeoByte": "Neobyte", "PCBox": "PCBox / Beep", "Beep": "PCBox / Beep",
+            "Life Informatica": "Life Informática", "Ibertronica": "Ibertrónica", "Powerplanet": "PowerPlanet"}
+FICHAS_POR_MODELO = 4
+HORAS_FICHA = 12
+
+
+def leer_geeknetic_lista(t):
+    """[(modelo, nombre, ruta de la ficha, precio desde)]"""
+    salida = []
+    for b in re.findall(r"<article class='product'.*?</article>", t, re.S):
+        titulo = re.search(r"product-title'>\s*<a href='([^']+/comprar/)'[^>]*>(.*?)</a>", b, re.S)
+        precio = re.search(r"product-price-amount'>\s*([\d.]+(?:,\d+)?)", b)
+        modelo = titulo and identificar(_texto(titulo[2]))
+        if modelo and precio:
+            salida.append((modelo, _texto(titulo[2]), titulo[1], _euros(precio[1])))
+    return salida
+
+
+def leer_geeknetic_ficha(t, nombre, ruta):
+    salida = []
+    for b in re.split(r"(?=<div id='offer-\d+')", t)[1:]:
+        datos = re.search(r"data-availablilty='(\w*)' data-condition='(\w*)' data-price='([\d.]+)'", b)
+        tienda = re.search(r"product-merchant>(.*?)</div>", b, re.S)
+        total = re.search(r"product-offer-total'>.*?([\d.]+,\d{2})", b, re.S)
+        if datos and tienda:
+            precio, tienda = float(datos[3]), _texto(tienda[1])
+            envio = max(0, _euros(total[1]) - precio) if total else 0
+            salida.append(_oferta(_NOMBRES.get(tienda, tienda), nombre, precio, datos[1] == "yes", _GEEK + ruta,
+                                  usado=datos[2] != "new", fuente="Geeknetic", envio=envio))
+    return [o for o in salida if o]
+
+
+def recoger_geeknetic(cache, ahora):
+    """Mira la lista de cada modelo y abre solo las fichas más baratas que hayan cambiado.
+
+    Devuelve (ofertas, errores, cache nueva). La cache evita pedir otra vez una ficha con el mismo precio.
+    """
+    nav, vistos, ofertas, errores, nueva = Navegador(), {}, [], [], {}
+    for u in GEEKNETIC:
+        try:
+            for modelo, nombre, ruta, precio in leer_geeknetic_lista(nav.leer(u)):
+                vistos.setdefault(modelo, {})[ruta] = (precio, nombre)
+        except Exception as e:
+            errores.append(f"{u}: {type(e).__name__} {e}"[:200])
+            if not vistos and getattr(e, "code", None) in (401, 403, 429):
+                break
+    for fichas in vistos.values():
+        for ruta, (precio, nombre) in sorted(fichas.items(), key=lambda x: x[1])[:FICHAS_POR_MODELO]:
+            previa = cache.get(ruta)
+            if previa and previa["desde"] == precio and (
+                    ahora - datetime.fromisoformat(previa["fecha"])) < timedelta(hours=HORAS_FICHA):
+                nueva[ruta] = previa
+            else:
+                try:
+                    filas = leer_geeknetic_ficha(nav.leer(_GEEK + ruta), nombre, ruta)
+                    nueva[ruta] = {"fecha": ahora.isoformat(timespec="minutes"), "desde": precio, "ofertas": filas}
+                except Exception as e:
+                    errores.append(f"{ruta}: {type(e).__name__} {e}"[:200])
+                    continue
+            ofertas += nueva[ruta]["ofertas"]
+    return ofertas, errores, nueva
+
+
+# --- Histórico de precios en España ----------------------------------------------------------
+
+# Datos de gpupricehistory.com, licencia CC BY-NC 4.0. No están los modelos de 16 GB que esa web mezcla con los de 8.
+HISTORICO = {"RX 9070 XT": "rx-9070-xt", "RX 9070": "rx-9070", "RTX 5070 Ti": "rtx-5070-ti",
+             "RTX 5070": "rtx-5070", "RTX 5080": "rtx-5080"}
+
+
+def leer_historico(t):
+    """{fecha: precio mínimo de ese día}, tal como lo publica la web. Se limpia al usarlo (historico.limpiar)."""
+    dias = {}
+    for f, p in re.findall(r'\{"date":"(\d{4}-\d\d-\d\d)[^"]*","price":\{"min":([\d.]+)', t.replace('\\"', '"')):
+        dias[f] = min(float(p), dias.get(f, float("inf")))
+    return dias
+
+
+def recoger_historico():
+    nav, salida, errores = Navegador(), {}, []
+    for modelo, s in HISTORICO.items():
+        u = f"https://gpupricehistory.com/es/{s}"
+        try:
+            salida[modelo] = leer_historico(nav.leer(u))
+        except Exception as e:
+            errores.append(f"{u}: {type(e).__name__} {e}"[:200])
+            if getattr(e, "code", None) in (401, 403, 429):
+                break
+    return salida, errores
+
+
+# --- Chollos de la comunidad -----------------------------------------------------------------
+
+def leer_chollometro(t, web="https://www.chollometro.com/ofertas/", pais="ES"):
+    """Chollos publicados por la comunidad: incluye Amazon, MediaMarkt y otras tiendas.
+
+    Mydealz y Dealabs usan el mismo sistema. De ellas solo valen Amazon y PcComponentes, que suelen enviar a España.
+    """
     salida = {}
     for m in re.finditer(r"data-vue3='([^']*ThreadMainListItemNormalizer[^']*)'", t):
         try:
@@ -154,83 +305,123 @@ def leer_chollometro(t):
         modelo = identificar(titulo)
         if not modelo or not precio or h.get("type") != "Deal":
             continue
+        comercio = (h.get("merchant") or {}).get("merchantName") or h.get("linkHost") or ""
+        if pais != "ES" and not re.search(r"amazon|pc ?componentes", comercio, re.I):
+            continue
         fin = (h.get("endDate") or {}).get("timestamp")
         salida[h["threadId"]] = {
-            "id": str(h["threadId"]),
+            "id": ("" if pais == "ES" else pais + "-") + str(h["threadId"]),
+            "pais": pais,
             "fecha": datetime.fromtimestamp(h["publishedAt"], timezone.utc).isoformat(timespec="minutes"),
             "fin": datetime.fromtimestamp(fin, timezone.utc).isoformat(timespec="minutes") if fin else "",
             "modelo": modelo,
             "precio": round(float(precio), 2),
-            "comercio": (h.get("merchant") or {}).get("merchantName") or h.get("linkHost") or "",
+            "comercio": comercio,
             "titulo": titulo.strip(),
             "cupon": h.get("voucherCode") or "",
             "caducado": bool(h.get("isExpired")),
             "reacondicionado": es_reacondicionado(titulo),
-            "url": f"https://www.chollometro.com/ofertas/{h['titleSlug']}-{h['threadId']}",
+            "url": f"{web}{h['titleSlug']}-{h['threadId']}",
         }
     return list(salida.values())
 
 
+def leer_mydealz(t):
+    return leer_chollometro(t, "https://www.mydealz.de/deals/", "DE")
+
+
+def leer_dealabs(t):
+    return leer_chollometro(t, "https://www.dealabs.com/bons-plans/", "FR")
+
+
 # --- Qué páginas se miran -------------------------------------------------------------------
 
-_PCC = "https://www.pccomponentes.com/categorias/tarjetas-graficas/"
 _CM = "https://www.coolmod.com/tarjetas-graficas/serie-"
 _ALT = "https://www.alternate.es/listing.xhtml?q="
+_RED = "https://www.redcomputer.es/tarjetas-graficas-"
+_LIFE = "https://lifeinformatica.com/"
+_IBER = "https://www.ibertronica.es/componentes/integracion/tarjetas-graficas?page="
+_CK = "https://www.caseking.de/en/pc-components/graphics-cards/"
 _CH = "https://www.chollometro.com/categorias/"
 
+# nombre: (lector, páginas, segundos entre páginas)
 TIENDAS = {
-    "PcComponentes": (leer_pccomponentes, [_PCC + s for s in (
-        "amd-rx-9070-xt", "amd-rx-9070", "nvidia-rtx-5070-ti", "nvidia-rtx-5070",
-        "nvidia-rtx-5080", "amd-rx-9060-xt", "nvidia-rtx-5060-ti")]),
     "Coolmod": (leer_coolmod, [_CM + s + "/" for s in (
-        "rx-9070-xt", "rx-9070", "rtx-5070-ti", "rtx-5070", "rtx-5080", "rx-9060-xt", "rtx-5060-ti")]),
+        "rx-9070-xt", "rx-9070", "rtx-5070-ti", "rtx-5070", "rtx-5080", "rx-9060-xt", "rtx-5060-ti")], PAUSA),
     "Alternate": (leer_alternate, [_ALT + s for s in (
         "rx+9070+xt", "rx+9070", "rx+9070+gre", "rtx+5070+ti", "rtx+5070", "rtx+5080",
-        "rx+9060+xt+16gb", "rtx+5060+ti+16gb")]),
+        "rx+9060+xt+16gb", "rtx+5060+ti+16gb")], PAUSA),
     "Neobyte": (leer_neobyte, [
         "https://www.neobyte.es/tarjetas-graficas-amd-150",
         "https://www.neobyte.es/tarjetas-graficas-amd-150?page=2",
         "https://www.neobyte.es/tarjetas-graficas-nvidia-149",
-        "https://www.neobyte.es/tarjetas-graficas-nvidia-149?page=2"]),
+        "https://www.neobyte.es/tarjetas-graficas-nvidia-149?page=2"], PAUSA),
+    "RedComputer": (leer_redcomputer, [_RED + s for s in (
+        "amd-130", "amd-130?page=2", "nvidia-rtx-10000020", "nvidia-rtx-10000020?page=2",
+        "nvidia-rtx-10000020?page=3", "nvidia-rtx-10000020?page=4")], PAUSA),
+    "Life Informática": (leer_life, [_LIFE + "amd-radeon-rx-9000-series/"] + [
+        _LIFE + f"tarjetas-graficas-geforce-rtx-serie-50/nvidia-geforce-rtx-{s}/"
+        for s in ("5080", "5070-ti", "5070", "5060-ti")], PAUSA),
+    "Ibertrónica": (leer_ibertronica, [_IBER + str(n) for n in (3, 4, 5, 6)], 10),  # su robots.txt pide 10 s
+    "Caseking": (leer_caseking, [_CK + "amd", _CK + "nvidia", _CK + "nvidia?page=2"], PAUSA),
 }
-CHOLLOS_ULTIMOS = [_CH + "tarjetas-graficas"]
-CHOLLOS_TODOS = CHOLLOS_ULTIMOS + [_CH + s for s in (
-    "radeon-rx-9070-xt", "radeon-rx-9070", "rtx-5070-ti", "rtx-5070")]
+CHOLLOS_ULTIMOS = {"Chollometro": (leer_chollometro, [_CH + "tarjetas-graficas"], PAUSA)}
+CHOLLOS_TODOS = {
+    "Chollometro": (leer_chollometro, [_CH + "tarjetas-graficas"] + [_CH + s for s in (
+        "radeon-rx-9070-xt", "radeon-rx-9070", "rtx-5070-ti", "rtx-5070")], PAUSA),
+    "Mydealz": (leer_mydealz, ["https://www.mydealz.de/gruppe/grafikkarten"], PAUSA),
+    "Dealabs": (leer_dealabs, ["https://www.dealabs.com/groupe/cartes-graphiques"], PAUSA),
+}
 
 
-def _mirar(lector, urls):
-    nav, filas, errores = Navegador(), [], []
+def _mirar(lector, urls, pausa=PAUSA):
+    nav, filas, errores = Navegador(pausa), [], []
     for u in urls:
         try:
             filas += [x for x in lector(nav.leer(u)) if x]
         except Exception as e:  # una página rota no debe tirar el resto
             errores.append(f"{u}: {type(e).__name__} {e}"[:200])
-            if not filas and getattr(e, "code", None) in (401, 403, 429):
+            if not filas and getattr(e, "code", None) in (307, 401, 403, 429):
                 break  # la tienda no nos deja entrar: no se insiste con el resto
     return filas, errores
 
 
-def recoger_precios(config):
-    """Devuelve (ofertas, informe por tienda)."""
-    with ThreadPoolExecutor(len(TIENDAS)) as ex:
+def recoger_precios(config, cache=None, ahora=None):
+    """Devuelve (ofertas, informe por fuente, cache de Geeknetic)."""
+    ahora = ahora or datetime.now(timezone.utc)
+    with ThreadPoolExecutor(len(TIENDAS) + 1) as ex:
+        geek = ex.submit(recoger_geeknetic, cache or {}, ahora)
         tareas = {n: ex.submit(_mirar, *v) for n, v in TIENDAS.items()}
+    creible = lambda o: o["precio"] >= config["modelos"][o["modelo"]]["minimo_creible"]
     ofertas, informe = {}, {}
     for nombre, tarea in tareas.items():
         filas, errores = tarea.result()
-        for o in filas:
-            if o["precio"] >= config["modelos"][o["modelo"]]["minimo_creible"]:
-                ofertas[o["url"]] = o
-        propias = [o for o in ofertas.values() if o["tienda"] == nombre]
-        informe[nombre] = {
-            "paginas": len(TIENDAS[nombre][1]),
-            "ofertas": len(propias),
-            "con_stock": sum(o["stock"] for o in propias),
-            "errores": errores,
-        }
-    return sorted(ofertas.values(), key=lambda o: (o["modelo"], o["precio"])), informe
+        propias = {o["url"]: o for o in filas if creible(o)}
+        ofertas.update(propias)
+        informe[nombre] = _informe(propias.values(), errores)
+    leidas = {o["tienda"] for o in ofertas.values()}
+    filas, errores, cache = geek.result()
+    informe["Geeknetic"] = _informe(filas, errores)
+    # De las tiendas ya leídas directamente manda el dato de la propia tienda.
+    ajenas = {(o["tienda"], o["url"]): o for o in filas if creible(o) and o["tienda"] not in leidas}
+    informe["Geeknetic"]["tiendas"] = sorted({o["tienda"] for o in ajenas.values()})
+    todas = list(ofertas.values()) + list(ajenas.values())
+    return sorted(todas, key=lambda o: (o["modelo"], o["precio"])), informe, cache
+
+
+def _informe(filas, errores):
+    return {"ofertas": len(filas), "con_stock": sum(o["stock"] for o in filas), "errores": errores}
 
 
 def recoger_chollos(config, todos=False):
-    filas, errores = _mirar(leer_chollometro, CHOLLOS_TODOS if todos else CHOLLOS_ULTIMOS)
-    unicos = {c["id"]: c for c in filas if c["precio"] >= config["modelos"][c["modelo"]]["minimo_creible"]}
-    return list(unicos.values()), {"ofertas": len(unicos), "errores": errores}
+    """Devuelve (chollos, informe por web)."""
+    webs = CHOLLOS_TODOS if todos else CHOLLOS_ULTIMOS
+    with ThreadPoolExecutor(len(webs)) as ex:
+        tareas = {n: ex.submit(_mirar, *v) for n, v in webs.items()}
+    unicos, informe = {}, {}
+    for nombre, tarea in tareas.items():
+        filas, errores = tarea.result()
+        propios = {c["id"]: c for c in filas if c["precio"] >= config["modelos"][c["modelo"]]["minimo_creible"]}
+        unicos.update(propios)
+        informe[nombre] = {"ofertas": len(propios), "errores": errores}
+    return list(unicos.values()), informe

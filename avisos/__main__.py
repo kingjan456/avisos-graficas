@@ -15,9 +15,11 @@ import sys
 from pathlib import Path
 
 from . import correo, historico as h, tiendas
-from .analisis import analizar, buscar_avisos, marcar_avisados
+from .analisis import analizar, buscar_avisos, marcar_avisados, mercado
 
 HORAS_ENTRE_TIENDAS = 1.8
+HORAS_ENTRE_HISTORICOS = 6
+MINUTOS_DE_ESPERA = 45  # lo que espera el correo diario al análisis de Claude
 HORAS_VALIDAS = 24  # cuánto sirve el último precio leído de una tienda que ahora bloquea
 
 
@@ -35,18 +37,33 @@ def main():
     estado = h.leer_json("estado.json", {})
     ahora = h.ahora_local(config["zona_horaria"])
     hoy = ahora.date().isoformat()
-    toca_correo = args.orden == "correo" or toca_diario(config, estado, ahora, correo.hay_credenciales())
+    toca_correo = args.orden == "correo" or toca_diario(
+        config, estado, ahora, correo.hay_credenciales(), bool(h.leer_analisis(hoy)))
     completo = (args.orden != "auto" or toca_correo or not estado.get("ultimo_completo")
                 or h.horas_desde(estado["ultimo_completo"], ahora) >= HORAS_ENTRE_TIENDAS)
 
     chollos_nuevos, inf_chollos = tiendas.recoger_chollos(config, todos=completo)
-    ofertas, informe = tiendas.recoger_precios(config) if completo else ([], {})
-    informe["Chollometro"] = inf_chollos
+    ofertas, informe, historico = [], {}, h.leer_historico()
+    if completo:
+        ofertas, informe, cache = tiendas.recoger_precios(config, h.leer_json("geeknetic.json", {}), ahora)
+        if toca_historico(estado, ahora):
+            nuevo, errores = tiendas.recoger_historico()
+            print("Histórico:", {m: len(d) for m, d in nuevo.items()}, *errores)
+            if nuevo and not args.previa:
+                estado["ultimo_historico"] = ahora.isoformat(timespec="minutes")
+                h.anotar_historico(nuevo)
+            for m, d in nuevo.items():
+                historico[m] = {**historico.get(m, {}), **d}
+    historico = {m: h.limpiar(d) for m, d in historico.items()}
+    informe.update(inf_chollos)
     for n, i in informe.items():
         print(f"{n}: {i['ofertas']} ofertas, {len(i['errores'])} errores")
         for e in i["errores"]:
             print("   ", e)
 
+    productos = h.leer_json("productos.json", {})
+    if completo:
+        productos = h.anotar_productos(productos, ofertas, hoy)
     if args.previa:
         precios, chollos = h.leer_precios(), {c["id"]: c for c in h.leer_chollos()}
         precios += [{"fecha": hoy, **o} for o in ofertas if o["stock"] and not o["reacondicionado"]]
@@ -56,20 +73,23 @@ def main():
         chollos = h.anotar_chollos(chollos_nuevos)
         precios = h.anotar_precios(ofertas, hoy) if completo else h.leer_precios()
 
-    avisos = buscar_avisos(config, ofertas, chollos_nuevos, precios, estado, hoy, ahora)
+    avisos = buscar_avisos(config, ofertas, chollos_nuevos, precios, estado, hoy, ahora, historico)
     print(f"Avisos: {len(avisos)}")
     if avisos and _entregar(correo.correo_aviso(avisos), args.previa, "aviso"):
         marcar_avisados(estado, avisos, ahora)
 
     if completo:
         ultimas = h.leer_json("ultimas.json", {})
-        guardadas = rescatar(informe, ultimas, ahora)
-        res = analizar(config, ofertas + guardadas, precios, chollos, hoy)
+        guardadas = rescatar(informe, ultimas, ahora, ofertas)
+        res = analizar(config, ofertas + guardadas, precios, chollos, hoy, historico, productos)
         print("Veredicto:", res["veredicto"]["titular"])
         estado["ultimo_completo"] = ahora.isoformat(timespec="minutes")
+        estado["mercado"] = mercado(res["modelos"])
         if not args.previa:
             _guardar_resumen(res, informe, ahora)
             h.escribir_json("ultimas.json", recordar(ultimas, ofertas, ahora))
+            h.escribir_json("geeknetic.json", cache)
+            h.escribir_productos(productos)
         if toca_correo:
             partes = correo.correo_diario(res, config, chollos, informe, h.leer_analisis(hoy))
             if not args.previa:
@@ -82,9 +102,19 @@ def main():
         h.escribir_json("estado.json", estado)
 
 
-def toca_diario(config, estado, ahora, puede_enviar):
-    """¿Sale ahora el correo de cada mañana? Uno al día, y si falla se reintenta cada hora."""
+def toca_historico(estado, ahora):
+    ultimo = estado.get("ultimo_historico")
+    return not ultimo or h.horas_desde(ultimo, ahora) >= HORAS_ENTRE_HISTORICOS
+
+
+def toca_diario(config, estado, ahora, puede_enviar, hay_analisis=True):
+    """¿Sale ahora el correo de cada mañana? Uno al día, y si falla se reintenta cada hora.
+
+    Espera un rato al análisis de Claude. Si no llega, sale sin él.
+    """
     if not puede_enviar or ahora.hour < config["hora_correo"]:
+        return False
+    if not hay_analisis and ahora.hour == config["hora_correo"] and ahora.minute < MINUTOS_DE_ESPERA:
         return False
     if estado.get("ultimo_correo") == ahora.date().isoformat():
         return False
@@ -93,27 +123,37 @@ def toca_diario(config, estado, ahora, puede_enviar):
 
 
 def recordar(ultimas, ofertas, ahora):
-    """Guarda las 3 más baratas de cada modelo y tienda que sí ha respondido."""
-    nuevas = {}
+    """Guarda las 3 más baratas de cada modelo y tienda, agrupadas por la fuente que sí ha respondido."""
+    nuevas, cuenta = {}, {}
     for o in sorted(ofertas, key=lambda o: o["precio"]):
-        if o["stock"] and not o["reacondicionado"]:
-            lista = nuevas.setdefault(o["tienda"], {"fecha": ahora.isoformat(timespec="minutes"), "ofertas": []})["ofertas"]
-            if sum(x["modelo"] == o["modelo"] for x in lista) < 3:
-                lista.append(o)
-    return {**ultimas, **nuevas}
+        clave = (o["tienda"], o["modelo"])
+        if o["stock"] and not o["reacondicionado"] and cuenta.get(clave, 0) < 3:
+            cuenta[clave] = cuenta.get(clave, 0) + 1
+            fuente = o.get("fuente", o["tienda"])
+            nuevas.setdefault(fuente, {"fecha": ahora.isoformat(timespec="minutes"), "ofertas": []})["ofertas"].append(o)
+    # Lo que ya no se lee desde hace días sobra.
+    vivas = {f: u for f, u in ultimas.items() if h.horas_desde(u["fecha"], ahora) <= HORAS_VALIDAS}
+    return {**vivas, **nuevas}
 
 
-def rescatar(informe, ultimas, ahora):
-    """Para las tiendas que ahora no responden, sus últimos precios si son recientes."""
+def rescatar(informe, ultimas, ahora, ofertas=()):
+    """Para las fuentes que ahora no responden, sus últimos precios si son recientes.
+
+    Si otra fuente ya da hoy los precios de esa tienda, no hace falta.
+    """
+    por_tienda = {o["tienda"]: o.get("fuente", o["tienda"]) for o in ofertas}
     salida = []
-    for tienda, i in informe.items():
-        previo = ultimas.get(tienda)
-        if i["ofertas"] or not previo:
+    for nombre, i in informe.items():
+        if i["ofertas"]:
             continue
-        horas = h.horas_desde(previo["fecha"], ahora)
+        if nombre in por_tienda:
+            i["via"] = por_tienda[nombre]
+            continue
+        previo = ultimas.get(nombre)
+        horas = h.horas_desde(previo["fecha"], ahora) if previo else HORAS_VALIDAS + 1
         if horas <= HORAS_VALIDAS:
             i["horas"] = max(1, round(horas))
-            salida += [{**o, "horas": i["horas"]} for o in previo["ofertas"]]
+            salida += [{**o, "horas": i["horas"]} for o in previo["ofertas"] if o["tienda"] not in por_tienda]
     return salida
 
 
@@ -137,20 +177,27 @@ def _entregar(partes, previa, nombre):
 
 def _guardar_resumen(res, informe, ahora):
     """Lo que lee la tarea de Claude cada mañana para escribir su análisis."""
-    modelos = [{k: v for k, v in m.items() if k != "dias"} | {"ultimos_30_dias": dict(list(m["dias"].items())[-30:])}
-               for m in res["modelos"]]
-    h.escribir_json("resumen.json", {"actualizado": ahora.isoformat(timespec="minutes"),
-                                     "veredicto": res["veredicto"], "modelos": modelos, "fuentes": informe})
+    modelos = []
+    for m in res["modelos"]:
+        r = {k: v for k, v in m.items() if k not in ("dias", "por_tienda")}
+        r["tiendas"] = [{k: o[k] for k in ("tienda", "precio", "nombre")} for o in m["por_tienda"]]
+        r["ultimos_30_dias"] = dict(list(m["dias"].items())[-30:])
+        modelos.append(r)
+    h.escribir_json("resumen.json", {
+        "actualizado": ahora.isoformat(timespec="minutes"), "veredicto": res["veredicto"], "modelos": modelos,
+        "novedades_desde_ayer": res["novedades"], "chollos_recientes": res["chollos"], "fuentes": informe})
 
 
 def probar_tiendas(config):
-    ofertas, informe = tiendas.recoger_precios(config)
-    _, informe["Chollometro"] = tiendas.recoger_chollos(config, todos=True)
+    _, informe, _ = tiendas.recoger_precios(config)
+    informe.update(tiendas.recoger_chollos(config, todos=True)[1])
+    dias, errores = tiendas.recoger_historico()
+    informe["GPU Price History"] = {"ofertas": sum(map(len, dias.values())), "errores": errores}
     malas = 0
     for n, i in informe.items():
         bien = i["ofertas"] > 0
         malas += not bien
-        linea = (f"{'OK' if bien else 'FALLA'}: {i['ofertas']} ofertas, {i.get('con_stock', '-')} con stock, "
+        linea = (f"{'OK' if bien else 'FALLA'}: {i['ofertas']} datos, {i.get('con_stock', '-')} con stock, "
                  f"{len(i['errores'])} errores")
         print(f"{n}: {linea}")
         for e in i["errores"]:
