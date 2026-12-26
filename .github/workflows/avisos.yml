@@ -5,6 +5,10 @@ on:
     # Cada 15 minutos. El programa decide qué toca: chollos siempre, tiendas cada 2 horas
     # y el correo diario en la primera ejecución a partir de las 8:00 de Madrid.
     - cron: "7,22,37,52 * * * *"
+  push:
+    # Al cambiar este archivo se ejecuta una vez, para comprobar que sigue funcionando.
+    branches: [main]
+    paths: [".github/workflows/avisos.yml"]
   workflow_dispatch:
     inputs:
       orden:
