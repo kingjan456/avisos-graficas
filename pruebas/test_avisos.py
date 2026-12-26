@@ -12,7 +12,7 @@ from unittest import mock
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from avisos import analisis, correo, grafico, historico, tiendas  # noqa: E402
+from avisos import analisis, correo, grafico, historico, noticias, tiendas  # noqa: E402
 from avisos.__main__ import recordar, rescatar, toca_diario  # noqa: E402
 from avisos.modelos import es_reacondicionado, identificar  # noqa: E402
 
@@ -323,6 +323,12 @@ class Analisis(unittest.TestCase):
         self.assertIsNone(m["cambios"][1])  # el histórico va un día por detrás: con ayer solo valen datos propios
         self.assertEqual((m["posicion"]["mas_baratos"], m["posicion"]["dias_en_objetivo"]), (1.0, 50))
 
+    def test_el_resumen_no_repite_el_mismo_precio(self):
+        h = {"RX 9070 XT": self.serie()}
+        for ofertas in ([oferta(precio=950.0)], [oferta(precio=950.0), oferta("RX 9070", 990.0)]):
+            v = analisis.analizar(CONFIG, ofertas, [], [], HOY, h)["veredicto"]
+            self.assertEqual((v["tipo"], " ".join(v["motivos"]).count("950 €")), ("esperar", 1))
+
     def test_limpia_precios_clavados_y_picos(self):
         s = self.serie(lambda n: 700.0 + n % 5)
         for n in range(40, 70):
@@ -350,6 +356,48 @@ class Analisis(unittest.TestCase):
 
     def test_euros(self):
         self.assertEqual([analisis.euros(x) for x in (1449.0, 999.99, 0.5)], ["1.449 €", "999,99 €", "0,50 €"])
+
+
+class Noticias(unittest.TestCase):
+    RSS = ("<?xml version='1.0'?><rss><channel><item><title><![CDATA[AMD sube el precio de las Radeon RX 9070]]></title>"
+           "<link>https://m.es/a</link><pubDate>Fri, 25 Dec 2026 16:15:18 +0000</pubDate>"
+           "<description><![CDATA[<p>La memoria GDDR6 &amp; m\u00e1s</p>]]></description></item>"
+           "<item><title>Un juego nuevo</title><link>https://m.es/b</link><pubDate>Fri, 25 Dec 2026 16:15:18 +0000</pubDate></item>"
+           "</channel></rss>")
+    ATOM = ("<feed xmlns='http://www.w3.org/2005/Atom'><entry><title>Grafikkarten werden teurer</title>"
+            "<link href='https://m.de/a'/><updated>2026-12-26T17:31:00+01:00</updated><summary>x</summary></entry></feed>")
+
+    def test_lee_rss_y_atom(self):
+        r = noticias.leer_canal(self.RSS, "M", "es")
+        self.assertEqual([(n["url"], n["fecha"], n["extracto"]) for n in r], [("https://m.es/a", "2026-12-25", "La memoria GDDR6 & más")])
+        self.assertEqual(noticias.leer_canal(self.ATOM, "D", "de")[0]["url"], "https://m.de/a")
+
+    def test_filtro(self):
+        for si in ("AMD Board Partners Reportedly Delay Radeon RX 9000 Price Increase to January", "La RTX 5070 baja de precio"):
+            self.assertTrue(noticias.relevante(si), si)
+        for no in ("Portátil con RTX 5070 en oferta", "Un mod de Skyrim con RTX 5080", "El precio de la luz sube"):
+            self.assertFalse(noticias.relevante(no), no)
+
+    def test_acumula_olvida_lo_viejo_y_aguanta_un_medio_caido(self):
+        def leer(_, url):
+            if url == "https://caido":
+                raise urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
+            return self.RSS
+        previas = [{"fecha": f, "medio": "M", "idioma": "es", "titulo": "t", "url": u, "extracto": ""}
+                   for f, u in (("2026-12-20", "https://m.es/c"), ("2026-12-01", "https://m.es/vieja"))]
+        with mock.patch.object(tiendas.Navegador, "leer", leer), \
+                mock.patch.object(noticias, "CANALES", {"M": ("https://bien", "es"), "N": ("https://caido", "es")}):
+            r, medios = noticias.recoger(previas, AHORA)
+        self.assertEqual([n["url"] for n in r], ["https://m.es/a", "https://m.es/c"])
+        self.assertIsNone(medios["M"])
+        self.assertIn("403", medios["N"])
+
+    def test_titulares_solo_si_claude_no_trae_noticias(self):
+        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
+        t = noticias.leer_canal(self.RSS.replace("AMD sube", "&lt;b&gt;AMD sube"), "M", "es")
+        self.assertIn("https://m.es/a", correo.correo_diario(r, CONFIG, [], {}, None, t)[2])
+        a = {"fecha": HOY, "parrafos": ["x"], "noticias": [{"titulo": "Otra", "url": "https://o.es", "resumen": ""}]}
+        self.assertNotIn("https://m.es/a", correo.correo_diario(r, CONFIG, [], {}, a, t)[2])
 
 
 class Horario(unittest.TestCase):

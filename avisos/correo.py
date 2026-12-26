@@ -274,6 +274,16 @@ def _analisis_claude(a):
     return parrafos, f'<ul style="margin:0;padding:0 0 0 18px">{noticias}</ul>' if noticias else ""
 
 
+def _titulares(noticias):
+    """Para los días sin análisis de Claude: los titulares tal cual, primero los que están en español."""
+    idiomas = {"en": " · en inglés", "de": " · en alemán"}
+    filas = sorted(noticias, key=lambda n: n["idioma"] != "es")[:5]
+    lista = "".join(
+        f'<li style="margin:0 0 8px;font-size:14px;line-height:20px;color:{TINTA}">{enlace(n["url"], n["titulo"])}'
+        + _pequeno(f'{escape(n["medio"])} · {dia_corto(n["fecha"])}{idiomas.get(n["idioma"], "")}') + "</li>" for n in filas)
+    return f'<ul style="margin:0;padding:0 0 0 18px">{lista}</ul>' if lista else ""
+
+
 def _marco(titulo, filas, pie):
     return (f'<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" '
             f'content="width=device-width"><meta name="color-scheme" content="light"><title>{escape(titulo)}</title></head>'
@@ -301,7 +311,7 @@ def _fuentes(informe):
     return " · ".join(partes)
 
 
-def correo_diario(res, config, chollos, informe, analisis=None):
+def correo_diario(res, config, chollos, informe, analisis=None, titulares=()):
     """Devuelve (asunto, texto, html, imágenes)."""
     hoy, v, modelos = res["fecha"], res["veredicto"], res["modelos"]
     principal = modelos[0]
@@ -361,6 +371,7 @@ def correo_diario(res, config, chollos, informe, analisis=None):
         hist += "<tr>" + _celda(f'<b>{escape(m["modelo"])}</b>') + _celda(celda(m["chollo_60d"])) + _celda(celda(m["chollo_anio"])) + "</tr>"
     filas += _seccion("Los mejores chollos que ha habido", _tabla(hist), "Sirven para saber qué precio es bueno de verdad.")
 
+    noticias = noticias or _titulares(titulares)
     if noticias:
         filas += _seccion("Noticias del mercado", noticias)
 

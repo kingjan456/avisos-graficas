@@ -16,6 +16,7 @@ Se ejecuta en GitHub Actions, así que no hace falta tener ningún ordenador enc
 | Coolmod, Alternate, Neobyte, RedComputer, Life Informática, Ibertrónica y Caseking | Precio y stock, leídos en la propia tienda | 2 horas |
 | Geeknetic | Precio en PcComponentes, PCBox, PowerPlanet, Pixmania, Senetic, Electropolis y otras | 2 horas |
 | GPU Price History | El precio más barato de cada día en España, desde 2025 | 6 horas |
+| Diez medios de tecnología (RSS) | Titulares sobre precios de gráficas de los últimos 10 días | 6 horas |
 
 - Si una tienda bloquea la lectura no se insiste: se usa lo que da Geeknetic o su último precio, con un máximo de 24 horas.
 - Cada fuente se lee con pausas y respetando su `robots.txt`.
@@ -70,7 +71,7 @@ La primera orden guarda el correo en `previa/diario.html` sin enviar nada.
 
 ## Análisis escrito (opcional)
 
-Si existe `datos/analisis.json` con la fecha de hoy, se añade al correo. Subirlo a `main` hace salir el correo diario si aún no ha salido. Si no llega antes de las 8:45, el correo sale sin él.
+Si existe `datos/analisis.json` con la fecha de hoy, se añade al correo. Subirlo a `main` hace salir el correo diario si aún no ha salido. Si no llega antes de las 8:45, el correo sale sin él, con los titulares de `datos/noticias.json`.
 
 ```json
 {"fecha": "2026-12-26", "parrafos": ["..."], "modelos": {"RX 9070": "..."}, "noticias": [{"titulo": "...", "url": "https://...", "resumen": "..."}]}

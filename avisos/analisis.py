@@ -225,8 +225,11 @@ def _veredicto(modelos, config):
             motivos.append(f"La {principal['modelo']} está a {euros(principal['mejor']['precio'])}. El "
                            f"{pct(pos['mas_baratos'])} de los días del último año estuvo más barata, y lo normal era pagar "
                            f"{euros(round(pos['normal']))}.")
-        motivos.append(f"La que más se acerca a tu objetivo es la {cerca['modelo']}, a {euros(p)} en {tienda}: "
-                       f"le sobran {euros(round(p - cerca['objetivo'], 2))}.")
+        sobra = euros(round(p - cerca["objetivo"], 2))
+        if pos and cerca is principal:
+            motivos.append(f"Es la que más cerca está de tu objetivo, pero aún tiene que bajar {sobra} para llegar a {euros(cerca['objetivo'])}.")
+        else:
+            motivos.append(f"La que más se acerca a tu objetivo es la {cerca['modelo']}, a {euros(p)} en {tienda}: le sobran {sobra}.")
 
     mes, tres = principal["cambios"].get(30), principal["cambios"].get(90)
     if tipo != "comprar" and mes and mes["pct"] >= 0.05:
@@ -235,7 +238,10 @@ def _veredicto(modelos, config):
                        "y nadie sabe cuándo parará.")
     elif mes and mes["pct"] <= -0.05:
         motivos.append(f"Los precios van a la baja: la {principal['modelo']} ha caído un {pct(mes['pct'])} en 30 días.")
-    if renta["en_presupuesto"]:
+    if renta["en_presupuesto"] and tipo == "esperar" and pos and renta is principal:  # su precio ya está dicho arriba
+        motivos.append(f"Si no puedes esperar, la {renta['modelo']} de {renta['mejor']['tienda']} es la que más rinde por euro "
+                       f"sin llegar a {euros(config['tope'])}: un {renta['mejora']} % más potente que la tuya.")
+    elif renta["en_presupuesto"]:
         motivos.append(f"{'Si no puedes esperar, la' if tipo == 'esperar' else 'La'} que más rinde por euro sin llegar a "
                        f"{euros(config['tope'])} es la {renta['modelo']}: {euros(renta['mejor']['precio'])} en "
                        f"{renta['mejor']['tienda']}, un {renta['mejora']} % más potente que la tuya.")

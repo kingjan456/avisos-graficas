@@ -14,7 +14,7 @@ import os
 import sys
 from pathlib import Path
 
-from . import correo, historico as h, tiendas
+from . import correo, historico as h, noticias, tiendas
 from .analisis import analizar, buscar_avisos, marcar_avisados, mercado
 
 HORAS_ENTRE_TIENDAS = 1.8
@@ -44,9 +44,10 @@ def main():
 
     chollos_nuevos, inf_chollos = tiendas.recoger_chollos(config, todos=completo)
     ofertas, informe, historico = [], {}, h.leer_historico()
+    titulares = h.leer_json("noticias.json", [])
     if completo:
         ofertas, informe, cache = tiendas.recoger_precios(config, h.leer_json("geeknetic.json", {}), ahora)
-        if toca_historico(estado, ahora):
+        if toca_historico(estado, ahora) or not titulares:
             nuevo, errores = tiendas.recoger_historico()
             print("Histórico:", {m: len(d) for m, d in nuevo.items()}, *errores)
             if nuevo and not args.previa:
@@ -54,6 +55,10 @@ def main():
                 h.anotar_historico(nuevo)
             for m, d in nuevo.items():
                 historico[m] = {**historico.get(m, {}), **d}
+            titulares, medios = noticias.recoger(titulares, ahora)
+            print(f"Noticias: {len(titulares)} guardadas,", {m: e for m, e in medios.items() if e} or "todos los medios responden")
+            if not args.previa:
+                h.escribir_json("noticias.json", titulares)
     historico = {m: h.limpiar(d) for m, d in historico.items()}
     informe.update(inf_chollos)
     for n, i in informe.items():
@@ -91,7 +96,7 @@ def main():
             h.escribir_json("geeknetic.json", cache)
             h.escribir_productos(productos)
         if toca_correo:
-            partes = correo.correo_diario(res, config, chollos, informe, h.leer_analisis(hoy))
+            partes = correo.correo_diario(res, config, chollos, informe, h.leer_analisis(hoy), titulares)
             if not args.previa:
                 # Se anota antes de enviar: si Gmail falla, el siguiente intento espera una hora.
                 estado["ultimo_intento"] = ahora.isoformat(timespec="minutes")
@@ -193,7 +198,9 @@ def probar_tiendas(config):
     informe.update(tiendas.recoger_chollos(config, todos=True)[1])
     dias, errores = tiendas.recoger_historico()
     informe["GPU Price History"] = {"ofertas": sum(map(len, dias.values())), "errores": errores}
-    malas = 0
+    medios = noticias.recoger([], h.ahora_local(config["zona_horaria"]))[1]
+    informe["Noticias"] = {"ofertas": sum(not e for e in medios.values()), "errores": [f"{m}: {e}" for m, e in medios.items() if e]}
+    malas, en_github = 0, os.environ.get("GITHUB_ACTIONS")
     for n, i in informe.items():
         bien = i["ofertas"] > 0
         malas += not bien
@@ -202,10 +209,11 @@ def probar_tiendas(config):
         print(f"{n}: {linea}")
         for e in i["errores"]:
             print("       ", e)
-        if os.environ.get("GITHUB_ACTIONS"):  # nota visible en el resumen de la ejecución
-            detalle = f". {i['errores'][0]}" if i["errores"] else ""
-            print(f"::{'warning' if i['errores'] or not bien else 'notice'} title={n}::{linea}{detalle}")
+        if en_github and (i["errores"] or not bien):  # nota visible en el resumen de la ejecución
+            print(f"::warning title={n}::{n}. {linea}. {' | '.join(i['errores'][:3])}")
     print(f"\n{len(informe) - malas} de {len(informe)} fuentes funcionan desde aquí.")
+    if en_github:
+        print("::notice title=Fuentes::" + ", ".join(f"{n} {i['ofertas']}" for n, i in informe.items()))
     return 1 if malas == len(informe) else 0
 
 
