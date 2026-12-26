@@ -7,9 +7,9 @@ on:
     - cron: "7,22,37,52 * * * *"
   push:
     # Segundo disparador del correo diario, por si el horario de arriba se retrasa: cuando Claude sube su análisis.
-    # También se ejecuta al cambiar este archivo. Si el mensaje del commit lleva [correo], el correo sale ya.
+    # También se ejecuta al cambiar este archivo o los objetivos de config.json. Si el mensaje del commit lleva [correo], el correo sale ya.
     branches: [main]
-    paths: [".github/workflows/avisos.yml", "datos/analisis.json"]
+    paths: [".github/workflows/avisos.yml", "datos/analisis.json", "config.json"]
   workflow_dispatch:
     inputs:
       orden:
