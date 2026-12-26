@@ -384,7 +384,8 @@ def correo_diario(res, config, chollos, informe, analisis=None, titulares=()):
     texto = "\n".join([v["titular"], ""] + ["- " + m for m in v["motivos"]] + [""] + [
         f"{m['modelo']}: {euros(m['mejor']['precio'])} en {m['mejor']['tienda']} (objetivo {euros(m['objetivo'])}) {m['mejor']['url']}"
         if m["mejor"] else f"{m['modelo']}: sin stock" for m in modelos])
-    return asunto, texto, _marco(asunto, filas, pie), imagenes
+    cuerpo = _marco(asunto, filas, pie).replace(" €", "&nbsp;€")  # que el símbolo no salte de línea
+    return asunto, texto, cuerpo, imagenes
 
 
 def correo_aviso(avisos):
