@@ -21,12 +21,11 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: avisos
-  cancel-in-progress: false
-
 jobs:
   avisos:
+    concurrency:
+      group: avisos
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -54,5 +53,45 @@ jobs:
           for i in 1 2 3; do
             git pull --rebase && git push && exit 0
             sleep 5
+          done
+          exit 1
+
+  # GitHub no siempre cumple el horario de arriba. Por eso cada pasada pide la siguiente cuando acaba la espera
+  # del entorno «espera» (Settings > Environments > espera > Wait timer: 15). Esa espera no ocupa ninguna máquina.
+  siguiente:
+    needs: avisos
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    environment:
+      name: espera
+      deployment: false
+    steps:
+      - name: Pedir la siguiente pasada
+        env:
+          GH_TOKEN: ${{ github.token }}
+          API: repos/${{ github.repository }}/actions
+        run: |
+          pedir() {
+            # Solo sigue la pasada más nueva. Así nunca hay dos cadenas, y si el horario funciona, esta se aparta.
+            ultima=$(gh api "$API/workflows/avisos.yml/runs?branch=main&per_page=1" --jq '.workflow_runs[0].run_number') || return 1
+            if [ "$ultima" -gt "$GITHUB_RUN_NUMBER" ]; then
+              echo "Ya hay una pasada más nueva: sigue ella."
+              return 0
+            fi
+            # Freno: sin la espera configurada, esto sería un bucle sin pausa.
+            inicio=$(gh api "$API/runs/$GITHUB_RUN_ID" --jq .run_started_at) || return 1
+            pasado=$(( $(date +%s) - $(date -d "$inicio" +%s) ))
+            if [ "$pasado" -lt 600 ] && [ "$GITHUB_EVENT_NAME" != push ]; then
+              echo "::warning title=Falta la espera::Pon un Wait timer de 15 minutos en Settings > Environments > espera."
+              return 0
+            fi
+            gh workflow run avisos.yml -R "$GITHUB_REPOSITORY" --ref main -f orden=auto
+          }
+          for i in 1 2 3; do
+            pedir && exit 0
+            sleep 20
           done
           exit 1

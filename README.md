@@ -20,7 +20,7 @@ Se ejecuta en GitHub Actions, así que no hace falta tener ningún ordenador enc
 
 - Si una tienda bloquea la lectura no se insiste: se usa lo que da Geeknetic o su último precio, con un máximo de 24 horas.
 - Cada fuente se lee con pausas y respetando su `robots.txt`.
-- GitHub puede retrasar o saltarse alguna ejecución cuando tiene mucha carga. El correo diario sale en la siguiente.
+- GitHub puede retrasar o saltarse su horario. Por eso cada pasada pide la siguiente tras 15 minutos de espera, con el entorno `espera` (Settings → Environments → `espera` → Wait timer: 15). Sin esa espera configurada, la cadena no arranca. Para pararlo todo, desactiva «Avisos de gráficas» en la pestaña Actions.
 
 ## Cómo compara los precios
 
