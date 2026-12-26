@@ -84,7 +84,7 @@ jobs:
             # Freno: sin la espera configurada, esto sería un bucle sin pausa.
             inicio=$(gh api "$API/runs/$GITHUB_RUN_ID" --jq .run_started_at) || return 1
             pasado=$(( $(date +%s) - $(date -d "$inicio" +%s) ))
-            if [ "$pasado" -lt 600 ] && [ "$GITHUB_EVENT_NAME" != push ]; then
+            if [ "$pasado" -lt 600 ]; then
               echo "::warning title=Falta la espera::Pon un Wait timer de 15 minutos en Settings > Environments > espera."
               return 0
             fi
