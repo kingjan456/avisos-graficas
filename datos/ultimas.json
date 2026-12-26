@@ -215,7 +215,7 @@
   ]
  },
  "Coolmod": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -472,7 +472,7 @@
   ]
  },
  "Alternate": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -599,24 +599,24 @@
     "tienda": "Alternate",
     "fuente": "Alternate",
     "vendedor": "Alternate",
-    "nombre": "ZOTAC GeForce RTX 5070 AMP WHITE Edition, Tarjeta gráfica",
-    "precio": 963.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/ZOTAC/GeForce-RTX-5070-AMP-WHITE-Edition-Tarjeta-gr%C3%A1fica/html/product/100119368"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Alternate",
-    "fuente": "Alternate",
-    "vendedor": "Alternate",
     "nombre": "ZOTAC Geforce RTX 5070 SOLID OC, Tarjeta gráfica",
     "precio": 973.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.alternate.es/ZOTAC/Geforce-RTX-5070-SOLID-OC-Tarjeta-gr%C3%A1fica/html/product/100117395"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Alternate",
+    "fuente": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ZOTAC GeForce RTX 5070 Twin Edge OC, Tarjeta gráfica",
+    "precio": 983.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ZOTAC/GeForce-RTX-5070-Twin-Edge-OC-Tarjeta-gr%C3%A1fica/html/product/100125413"
    },
    {
     "modelo": "RX 9070",
@@ -765,7 +765,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1034,7 +1034,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1830,18 +1830,6 @@
    },
    {
     "modelo": "RTX 5070 Ti",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 1599.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
     "tienda": "PowerPlanet",
     "fuente": "Geeknetic",
     "vendedor": "PowerPlanet",
@@ -1902,6 +1890,18 @@
    },
    {
     "modelo": "RTX 5070 Ti",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1695.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
@@ -1937,6 +1937,18 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    },
    {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1819.01,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
+   },
+   {
     "modelo": "RTX 5080",
     "tienda": "PcComponentes",
     "fuente": "Geeknetic",
@@ -1947,6 +1959,18 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Electropolis",
+    "fuente": "Geeknetic",
+    "vendedor": "Electropolis",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1901.29,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5080",
@@ -2191,7 +2215,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2436,7 +2460,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2705,7 +2729,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2914,7 +2938,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-26T17:47+01:00",
+  "fecha": "2026-12-26T19:42+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2946,7 +2970,7 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "Sapphire RX 9060 XT Pulse OC 16Gb GDDR6",
-    "precio": 1046.36,
+    "precio": 1046.32,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2989,36 +3013,12 @@
     "url": "https://www.ibertronica.es/zotac-rtx-5060-ti-twin-edge-oc-16gb-gddr7"
    },
    {
-    "modelo": "RTX 5070",
-    "tienda": "Ibertrónica",
-    "fuente": "Ibertrónica",
-    "vendedor": "Ibertrónica",
-    "nombre": "Gigabyte RTX 5070 Eagle OC ICE SFF 12Gb GDDR7",
-    "precio": 1126.97,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.ibertronica.es/gigabyte-rtx-5070-eagle-oc-ice-sff-12gb-gddr7"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Ibertrónica",
-    "fuente": "Ibertrónica",
-    "vendedor": "Ibertrónica",
-    "nombre": "Msi RTX 5070 Ventus 2X OC 12Gb GDDR7",
-    "precio": 1145.05,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.ibertronica.es/msi-rtx-5070-ventus-2x-oc-12gb-gddr7"
-   },
-   {
     "modelo": "RX 9070",
     "tienda": "Ibertrónica",
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "PowerColor RX 9070 16Gb GDDR6",
-    "precio": 1151.05,
+    "precio": 1151.04,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -3035,6 +3035,30 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.ibertronica.es/zotac-rtx-5070-amp-white-12gbb-gddr7"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Ibertrónica",
+    "fuente": "Ibertrónica",
+    "vendedor": "Ibertrónica",
+    "nombre": "Gigabyte RTX 5070 WindForce OC SFF 12Gb GDDR7",
+    "precio": 1179.17,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.ibertronica.es/gigabyte-rtx-5070-windforce-oc-sff-12gb-gddr7"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Ibertrónica",
+    "fuente": "Ibertrónica",
+    "vendedor": "Ibertrónica",
+    "nombre": "PNY RTX 5070 OC 12Gb GDDR7",
+    "precio": 1184.26,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.ibertronica.es/pny-rtx-5070-oc-12gb-gddr7"
    },
    {
     "modelo": "RX 9070",
@@ -3066,7 +3090,7 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "XFX RX 9070 XT Swift Ed. Gaming 16Gb GDDR6",
-    "precio": 1308.4,
+    "precio": 1308.36,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -3090,7 +3114,7 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "PowerColor RX 9070 XT Reaper 16Gb GDDR6",
-    "precio": 1367.52,
+    "precio": 1367.49,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -3102,7 +3126,7 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "Gigabyte RTX 5070 Ti Gaming OC 16Gb GDDR7",
-    "precio": 1768.96,
+    "precio": 2213.42,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,

@@ -917,57 +917,81 @@
    }
   ]
  },
- "/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/": {
-  "fecha": "2026-12-26T17:37+01:00",
-  "desde": 1599.95,
+ "/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/": {
+  "fecha": "2026-12-26T19:42+01:00",
+  "desde": 1581.99,
   "ofertas": [
    {
     "modelo": "RTX 5070 Ti",
     "tienda": "PcComponentes",
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 1599.95,
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1581.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5070 Ti",
     "tienda": "Coolmod",
     "fuente": "Geeknetic",
     "vendedor": "Coolmod",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 1599.95,
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1676.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5070 Ti",
-    "tienda": "Caseking",
+    "tienda": "PowerPlanet",
     "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 1672.2,
-    "stock": false,
+    "vendedor": "PowerPlanet",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1695.95,
+    "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1819.01,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Electropolis",
+    "fuente": "Geeknetic",
+    "vendedor": "Electropolis",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 1901.29,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5070 Ti",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 2353.93,
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
+    "precio": 2241.76,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/"
    }
   ]
  },

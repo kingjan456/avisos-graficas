@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T17:47+01:00",
+ "actualizado": "2026-12-26T19:42+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -155,7 +155,7 @@
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1308.4,
+     "precio": 1308.36,
      "nombre": "XFX RX 9070 XT Swift Ed. Gaming 16Gb GDDR6"
     },
     {
@@ -344,7 +344,7 @@
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1151.05,
+     "precio": 1151.04,
      "nombre": "PowerColor RX 9070 16Gb GDDR6"
     },
     {
@@ -405,7 +405,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 37,
+   "con_stock": 39,
    "chollo_60d": {
     "id": "2047137",
     "fecha": "2026-10-28T12:33+00:00",
@@ -497,11 +497,6 @@
      "nombre": "MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     },
     {
-     "tienda": "PcComponentes",
-     "precio": 1599.95,
-     "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7"
-    },
-    {
      "tienda": "PowerPlanet",
      "precio": 1609.95,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
@@ -522,19 +517,24 @@
      "nombre": "ZOTAC GAMING GeForce RTX 5070 Ti Solid SFF OC, 16384 MB GDDR7"
     },
     {
-     "tienda": "Ibertrónica",
-     "precio": 1768.96,
-     "nombre": "Gigabyte RTX 5070 Ti Gaming OC 16Gb GDDR7"
-    },
-    {
      "tienda": "Electropolis",
      "precio": 1799.54,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     },
     {
+     "tienda": "PcComponentes",
+     "precio": 1819.01,
+     "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4"
+    },
+    {
      "tienda": "Senetic",
      "precio": 1909.3,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
+    },
+    {
+     "tienda": "Ibertrónica",
+     "precio": 2213.42,
+     "nombre": "Gigabyte RTX 5070 Ti Gaming OC 16Gb GDDR7"
     }
    ],
    "ultimos_30_dias": {
@@ -589,7 +589,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 115,
+   "con_stock": 114,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -692,8 +692,8 @@
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1126.97,
-     "nombre": "Gigabyte RTX 5070 Eagle OC ICE SFF 12Gb GDDR7"
+     "precio": 1172.15,
+     "nombre": "Zotac RTX 5070 AMP White 12GbB GDDR7"
     },
     {
      "tienda": "Electropolis",
@@ -1325,7 +1325,7 @@
   },
   "Alternate": {
    "ofertas": 117,
-   "con_stock": 89,
+   "con_stock": 88,
    "errores": []
   },
   "Neobyte": {
@@ -1354,8 +1354,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 186,
-   "con_stock": 167,
+   "ofertas": 188,
+   "con_stock": 170,
    "errores": [],
    "tiendas": [
     "Electropolis",
