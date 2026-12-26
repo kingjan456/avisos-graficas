@@ -10,6 +10,7 @@ tiendas  Solo comprueba qué tiendas responden. No guarda ni envía nada.
 """
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -120,10 +121,14 @@ def probar_tiendas(config):
     for n, i in informe.items():
         bien = i["ofertas"] > 0
         malas += not bien
-        print(f"{'OK   ' if bien else 'FALLA'} {n}: {i['ofertas']} ofertas, {i.get('con_stock', '-')} con stock, "
-              f"{len(i['errores'])} errores")
+        linea = (f"{'OK' if bien else 'FALLA'}: {i['ofertas']} ofertas, {i.get('con_stock', '-')} con stock, "
+                 f"{len(i['errores'])} errores")
+        print(f"{n}: {linea}")
         for e in i["errores"]:
             print("       ", e)
+        if os.environ.get("GITHUB_ACTIONS"):  # nota visible en el resumen de la ejecución
+            detalle = f". {i['errores'][0]}" if i["errores"] else ""
+            print(f"::{'warning' if i['errores'] or not bien else 'notice'} title={n}::{linea}{detalle}")
     print(f"\n{len(informe) - malas} de {len(informe)} fuentes funcionan desde aquí.")
     return 1 if malas == len(informe) else 0
 
