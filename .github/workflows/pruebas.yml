@@ -1,0 +1,25 @@
+name: Pruebas
+
+on:
+  push:
+    paths: ["avisos/**", "pruebas/**", "config.json", ".github/workflows/pruebas.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  codigo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m unittest discover pruebas
+
+  tiendas:
+    name: Tiendas que responden desde GitHub
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m avisos tiendas

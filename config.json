@@ -1,0 +1,49 @@
+{
+  "grafica_actual": "RX 6750 XT",
+  "valor_reventa_actual": null,
+  "hora_correo": 8,
+  "zona_horaria": "Europe/Madrid",
+  "aviso": {
+    "bajada_real_minima": 0.20,
+    "margen_bajada_sobre_objetivo": 1.15,
+    "factor_reacondicionado": 0.85,
+    "horas_max_chollo": 24,
+    "repetir_si_baja": 0.03,
+    "repetir_dias": 7
+  },
+  "nota_rendimiento": "Rendimiento a 1440p. Ancla: TechSpot mide la 9070 XT un 96 % por encima de la 6700 XT, y la 6750 XT rinde alrededor de un 6 % más que la 6700 XT. El resto se calcula respecto a la 9070 XT. Son cifras aproximadas: 'fuente' indica cuáles salen de una prueba y cuáles son estimación.",
+  "modelos": {
+    "RX 9070 XT": {
+      "rendimiento": 1.85, "vram": 16, "objetivo": 750, "minimo_creible": 400,
+      "fuente": "TechSpot (+96 % sobre la 6700 XT)"
+    },
+    "RX 9070": {
+      "rendimiento": 1.66, "vram": 16, "objetivo": 675, "minimo_creible": 350,
+      "fuente": "TechSpot y TechRadar (8-13 % por debajo de la 9070 XT)"
+    },
+    "RTX 5070 Ti": {
+      "rendimiento": 1.94, "vram": 16, "objetivo": 900, "minimo_creible": 450,
+      "fuente": "TechSpot (5 % por encima de la 9070 XT)"
+    },
+    "RTX 5070": {
+      "rendimiento": 1.52, "vram": 12, "objetivo": 600, "minimo_creible": 300,
+      "fuente": "TechSpot y Tom's Hardware (17-19 % por debajo de la 9070 XT)"
+    },
+    "RX 9070 GRE": {
+      "rendimiento": 1.36, "vram": 12, "objetivo": 530, "minimo_creible": 280,
+      "fuente": "TechSpot (hasta 18-19 % por debajo de la 9070)"
+    },
+    "RTX 5080": {
+      "rendimiento": 2.20, "vram": 16, "objetivo": 1050, "minimo_creible": 600,
+      "fuente": "estimación"
+    },
+    "RX 9060 XT 16GB": {
+      "rendimiento": 1.20, "vram": 16, "objetivo": 420, "minimo_creible": 220,
+      "fuente": "estimación"
+    },
+    "RTX 5060 Ti 16GB": {
+      "rendimiento": 1.20, "vram": 16, "objetivo": 420, "minimo_creible": 220,
+      "fuente": "estimación"
+    }
+  }
+}

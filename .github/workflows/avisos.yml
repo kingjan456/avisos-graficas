@@ -1,0 +1,53 @@
+name: Avisos de gráficas
+
+on:
+  schedule:
+    # Cada 15 minutos. El programa decide qué toca: chollos siempre, tiendas cada 2 horas
+    # y el correo diario en la primera ejecución a partir de las 8:00 de Madrid.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+    inputs:
+      orden:
+        description: "Qué hacer"
+        type: choice
+        default: correo
+        options: [correo, auto, precios, tiendas]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avisos
+  cancel-in-progress: false
+
+jobs:
+  avisos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Mirar precios y avisar
+        env:
+          GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
+          GMAIL_CLAVE: ${{ secrets.GMAIL_CLAVE }}
+          DESTINO: ${{ secrets.DESTINO }}
+          ORDEN: ${{ inputs.orden || 'auto' }}
+        run: python3 -m avisos "$ORDEN"
+
+      - name: Guardar datos
+        if: always()
+        run: |
+          git add -A datos 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Datos $(TZ=Europe/Madrid date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
