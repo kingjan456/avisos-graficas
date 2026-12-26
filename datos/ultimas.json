@@ -1,0 +1,902 @@
+{
+ "PcComponentes": {
+  "fecha": "2026-12-26T16:58+01:00",
+  "ofertas": [
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI",
+    "precio": 749.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5-0-displayport-hdmi"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Sapphire PULSE AMD Radeon RX 9060 XT 16GB GDDR6 FSR 4",
+    "precio": 789.98,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pulse-amd-radeon-rx-9060-xt-16gb-gddr6-fsr-4"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Gigabyte AMD Radeon RX 9060 XT GAMING OC 16GB GDDR6 FSR 4",
+    "precio": 799.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-fsr-4"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Sapphire PURE AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 869.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pure-amd-radeon-rx-9070-16gb-gddr6-fsr-4"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "PNY GeForce RTX 5060 Ti Overclocked Dual Fan 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 879.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Gigabyte AMD Radeon RX 9070 GAMING OC 16GB GDDR6 FSR 4",
+    "precio": 929.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Sapphire NITRO+ AMD Radeon RX 9070 Gaming OC 16GB GDDR6 FSR 4",
+    "precio": 929.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-nitro-plus-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "MSI GeForce RTX 5060 Ti VENTUS 2X OC PLUS 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 938.74,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "ASUS PRIME GeForce RTX 5060 Ti OC Edition 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 969.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-prime-geforce-rtx-5060-ti-oc-edition-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta Gráfica Asus Radeon RX 9070 XT PRIME WHITE 16GB GDDR6 PCI Express 5.0",
+    "precio": 999.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-5-0"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6 FSR 4",
+    "precio": 1099.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-xfx-swift-amd-radeon-rx-9070-xt-triple-fan-16gb-gddr6-fsr-4"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Challenger 16GB GDDR6 PCIe 5.0",
+    "precio": 1099.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-pcie-5-0"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "PcComponentes",
+    "vendedor": "NOWBUY",
+    "nombre": "Gainward GeForce RTX 5070 Python III 12GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1353.78,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-gainward-geforce-rtx-5070-python-iii-12gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "PcComponentes",
+    "vendedor": "NOWBUY",
+    "nombre": "Gainward GeForce RTX 5070 Python III OC 12GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1361.31,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-gainward-geforce-rtx-5070-python-iii-oc-12gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "PcComponentes",
+    "vendedor": "VISOTECNIC",
+    "nombre": "Tarjeta Gráfica Lenovo GeForce RTX 5070 12GB GDDR7 Reflex 2 RTX AI DLSS4.5",
+    "precio": 1478.31,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-lenovo-geforce-rtx-5070-12gb-gddr7-reflex-2-rtx-ai-dlss4-5"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Palit GeForce RTX 5070 Ti GamingPro-S OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1599.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5070-ti-gamingpro-s-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta gráfica Palit GeForce RTX 5070 Ti GamingPro-S 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1599.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5070-ti-gamingpro-s-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1740.29,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1899.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta Gráfica Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
+    "precio": 1999.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5080-infinity-3-16gb-gddr7-reflex-2-rtx-ai-dlss4-5"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "PcComponentes",
+    "vendedor": "PcComponentes",
+    "nombre": "MSI GeForce RTX 5080 VENTUS 3X OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1999.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+   }
+  ]
+ },
+ "Coolmod": {
+  "fecha": "2026-12-26T16:58+01:00",
+  "ofertas": [
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Powercolor Reaper AMD Radeon RX 9060 XT 16GB GDDR6",
+    "precio": 809.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/powercolor-reaper-amd-radeon-rx-9060-xt-16gb-gddr6/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Asus Dual Radeon RX 9060 XT 16GB GDDR6",
+    "precio": 849.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/asus-dual-radeon-rx-9060-xt-16gb-gddr6/"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4",
+    "precio": 899.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
+    "precio": 916.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Gigabyte GeForce RTX 5060 Ti Windforce Max OC 16GB GDDR7 DLSS4",
+    "precio": 949.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Zotac Gaming GeForce RTX 5070 TWIN EDGE OC 12GB GDDR7 DLSS4",
+    "precio": 949.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Gigabyte GeForce RTX 5060 Ti EAGLE MAX OC 16GB GDDR7 DLSS4",
+    "precio": 962.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/gigabyte-geforce-rtx-5060-ti-eagle-max-oc-16gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "MSI GeForce RTX 5070 VENTUS 2X OC 12GB GDDR7 DLSS4",
+    "precio": 999.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Asus Dual GeForce RTX 5070 OC 12GB GDDR7 DLSS4",
+    "precio": 999.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
+    "precio": 1059.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "XFX Swift AMD Radeon RX 9070 OC Gaming Edition White 16GB GDDR6",
+    "precio": 1069.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/xfx-swift-amd-radeon-rx-9070-oc-gaming-edition-white-16gb-gddr6/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "XFX Swift AMD Radeon RX 9070 OC Gaming Edition 16GB GDDR6",
+    "precio": 1128.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/xfx-swift-amd-radeon-rx-9070-oc-gaming-edition-16gb-gddr6/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Powercolor Hellhound Spectral AMD Radeon RX 9070 XT White 16GB GDDR6",
+    "precio": 1199.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/powercolor-hellhound-spectral-amd-radeon-rx-9070-xt-white-16gb-gddr6/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "XFX Swift AMD Radeon RX 9070 XT Gaming White 16GB GDDR6",
+    "precio": 1237.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/xfx-swift-amd-radeon-rx-9070-xt-gaming-white-16gb-gddr6/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6",
+    "precio": 1240.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
+    "precio": 1599.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Asus Prime GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4",
+    "precio": 1599.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "INNO3D GeForce RTX 5070 Ti X3 16GB GDDR7 DLSS4",
+    "precio": 1619.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Zotac Gaming GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 DLSS4",
+    "precio": 1999.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "INNO3D GeForce RTX 5080 X3 16GB GDDR7 DLSS4",
+    "precio": 2092.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/inno3d-geforce-rtx-5080-x3-16gb-gddr7/"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "MSI GeForce RTX 5080 VENTUS 3X OC 16GB GDDR7 DLSS4",
+    "precio": 2099.95,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-dlss4/"
+   }
+  ]
+ },
+ "Alternate": {
+  "fecha": "2026-12-26T16:58+01:00",
+  "ofertas": [
+   {
+    "modelo": "RX 9070 GRE",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASRock Radeon RX 9070 GRE Challenger 12GB, Tarjeta gráfica",
+    "precio": 831.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASRock/Radeon-RX-9070-GRE-Challenger-12GB-Tarjeta-gr%C3%A1fica/html/product/100231680"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "PowerColor Radeon RX 9060 XT Reaper 16GB, Tarjeta gráfica",
+    "precio": 856.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/PowerColor/Radeon-RX-9060-XT-Reaper-16GB-Tarjeta-gr%C3%A1fica/html/product/100133841"
+   },
+   {
+    "modelo": "RX 9070 GRE",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "GIGABYTE Radeon RX 9070 GRE GAMING OC, Tarjeta gráfica",
+    "precio": 862.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/GIGABYTE/Radeon-RX-9070-GRE-GAMING-OC-Tarjeta-gr%C3%A1fica/html/product/100204263"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASUS Dual -RX9060XT-16G AMD Radeon RX 9060 XT 16 GB GDDR6, Tarjeta gráfica",
+    "precio": 889.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/Dual-RX9060XT-16G-AMD-Radeon-RX-9060-XT-16-GB-GDDR6-Tarjeta-gr%C3%A1fica/html/product/100148029"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "GIGABYTE Radeon RX 9060 XT GAMING OC 16GB, Tarjeta gráfica",
+    "precio": 892.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/GIGABYTE/Radeon-RX-9060-XT-GAMING-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100130775"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica",
+    "precio": 903.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100124310"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica",
+    "precio": 923.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/PNY/GeForce-RTX-5060-Ti-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100146368"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "PNY GeForce RTX 5060 Ti ARGB OC 16GB, Tarjeta gráfica",
+    "precio": 928.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/PNY/GeForce-RTX-5060-Ti-ARGB-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100183089"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASUS GeForce RTX 5070 DUAL OC, Tarjeta gráfica",
+    "precio": 952.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/GeForce-RTX-5070-DUAL-OC-Tarjeta-gr%C3%A1fica/html/product/100132495"
+   },
+   {
+    "modelo": "RX 9070 GRE",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASUS Radeon RX 9070 GRE PRIME OC, Tarjeta gráfica",
+    "precio": 958.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/Radeon-RX-9070-GRE-PRIME-OC-Tarjeta-gr%C3%A1fica/html/product/100202865"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ZOTAC GeForce RTX 5070 AMP WHITE Edition, Tarjeta gráfica",
+    "precio": 963.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ZOTAC/GeForce-RTX-5070-AMP-WHITE-Edition-Tarjeta-gr%C3%A1fica/html/product/100119368"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ZOTAC Geforce RTX 5070 SOLID OC, Tarjeta gráfica",
+    "precio": 973.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ZOTAC/Geforce-RTX-5070-SOLID-OC-Tarjeta-gr%C3%A1fica/html/product/100117395"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASUS ASUS Radeon RX 9070 PRIME GAMING OC, Tarjeta gráfica",
+    "precio": 1048.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/ASUS-Radeon-RX-9070-PRIME-GAMING-OC-Tarjeta-gr%C3%A1fica/html/product/100108588"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "GIGABYTE Radeon RX 9070 GAMING OC 16G Tarjeta Gráfica - 16GB GDDR6, 256 bits, PCI-E 5.0, 2700 MHz Frecuencia Base, 2 x DisplayPort, 2 x HDMI, GV-R9070GAMING OC-16GD",
+    "precio": 1090.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/GIGABYTE/Radeon-RX-9070-GAMING-OC-16G-Tarjeta-Gr%C3%A1fica-16GB-GDDR6-256-bits-PCI-E-5-0-2700-MHz-Frecuencia-Base-2-x-DisplayPort-2-x-HDMI-GV-R9070GAMING-OC-16GD/html/product/100115038"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASUS Prime -RX9070-O16G-EVO AMD Radeon RX 9070 16 GB GDDR6, Tarjeta gráfica",
+    "precio": 1124.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/Prime-RX9070-O16G-EVO-AMD-Radeon-RX-9070-16-GB-GDDR6-Tarjeta-gr%C3%A1fica/html/product/100148025"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "XFX Radeon RX 9070 XT Swift, Tarjeta gráfica",
+    "precio": 1199.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/XFX/Radeon-RX-9070-XT-Swift-Tarjeta-gr%C3%A1fica/html/product/100117826"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ASUS Prime -RX9070XT-O16G-WHITE AMD Radeon RX 9070 XT 16 GB GDDR6, Tarjeta gráfica",
+    "precio": 1209.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/Prime-RX9070XT-O16G-WHITE-AMD-Radeon-RX-9070-XT-16-GB-GDDR6-Tarjeta-gr%C3%A1fica/html/product/100157227"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "GIGABYTE Radeon RX 9070 XT GAMING OC 16G Tarjeta Gráfica - 16GB GDDR6, 256 bits, PCI-E 5.0, 3060 MHz Frecuencia Base, 2 x DisplayPort, 2 x HDMI, GV-R9070XTGAMING OC-16GD",
+    "precio": 1226.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/GIGABYTE/Radeon-RX-9070-XT-GAMING-OC-16G-Tarjeta-Gr%C3%A1fica-16GB-GDDR6-256-bits-PCI-E-5-0-3060-MHz-Frecuencia-Base-2-x-DisplayPort-2-x-HDMI-GV-R9070XTGAMING-OC-16GD/html/product/100115036"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "PNY GeForce RTX 5070 Ti OC, Tarjeta gráfica",
+    "precio": 1543.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/PNY/GeForce-RTX-5070-Ti-OC-Tarjeta-gr%C3%A1fica/html/product/100115968"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC NVIDIA 16 GB GDDR7, Tarjeta gráfica",
+    "precio": 1583.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-NVIDIA-16-GB-GDDR7-Tarjeta-gr%C3%A1fica/html/product/100111973"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "MSI GAMING GeForce RTX 5070 Ti 16G TRIO OC NVIDIA 16 GB GDDR7, Tarjeta gráfica",
+    "precio": 1891.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/MSI/GAMING-GeForce-RTX-5070-Ti-16G-TRIO-OC-NVIDIA-16-GB-GDDR7-Tarjeta-gr%C3%A1fica/html/product/100127304"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "INNO3D GeForce RTX 5080 X3 OC WHITE, Tarjeta gráfica",
+    "precio": 2097.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Tarjeta-gr%C3%A1fica/html/product/100109388"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Tarjeta gráfica",
+    "precio": 2106.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Tarjeta-gr%C3%A1fica/html/product/100119363"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "INNO3D GeForce RTX 5080 X3 OC, Tarjeta gráfica",
+    "precio": 2166.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5080-X3-OC-Tarjeta-gr%C3%A1fica/html/product/100109393"
+   }
+  ]
+ },
+ "Neobyte": {
+  "fecha": "2026-12-26T16:58+01:00",
+  "ofertas": [
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
+    "precio": 884.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica-28831.html"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "PNY GeForce RTX 5060 Ti OC Dual Fan 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 898.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/pny-geforce-rtx-5060-ti-oc-dual-fan-16gb-gddr7-dlss4-tarjeta-grafica-28566.html"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "ASRock Radeon RX 9060 XT Challenger OC 16GB GDDR6 - Tarjeta gráfica",
+    "precio": 898.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-tarjeta-grafica-32082.html"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "PNY GeForce RTX 5060 Ti Dual Fan 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 898.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/pny-geforce-rtx-5060-ti-dual-fan-16gb-gddr7-dlss4-tarjeta-grafica-28570.html"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Asus Dual RTX 5060 Ti OC 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 898.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/asus-dual-rtx-5060-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-28549.html"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "ASRock Radeon RX 9060 XT Steel Legend OC 16GB GDDR6 - Tarjeta gráfica",
+    "precio": 923.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6-tarjeta-grafica-29031.html"
+   },
+   {
+    "modelo": "RX 9070 GRE",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Asus Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 - Tarjeta gráfica",
+    "precio": 974.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-tarjeta-grafica-45421.html"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Inno3D GeForce RTX 5070 Twin X2 12GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 995.89,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4-tarjeta-grafica-28220.html"
+   },
+   {
+    "modelo": "RX 9070 GRE",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte AMD Radeon RX 9070 GRE Gaming OC 12GB GDDR6 - Tarjeta gráfica",
+    "precio": 996.89,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/gigabyte-amd-radeon-rx-9070-gre-gaming-oc-12gb-gddr6-tarjeta-grafica-37435.html"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Asus Dual RTX 5070 OC Edition 12GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 998.89,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/asus-dual-rtx-5070-oc-edition-12gb-gddr7-dlss4-tarjeta-grafica-28698.html"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 998.89,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-tarjeta-grafica-26542.html"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte Radeon RX 9070 Gaming OC 16GB - Tarjeta gráfica",
+    "precio": 998.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/gigabyte-radeon-rx-9070-gaming-oc-16gb-tarjeta-grafica-26462.html"
+   },
+   {
+    "modelo": "RX 9070 GRE",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Asus Prime RX 9070 GRE OC Edition 12GB GDDR6 - Tarjeta gráfica",
+    "precio": 1017.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/asus-prime-rx-9070-gre-oc-edition-12gb-gddr6-tarjeta-grafica-37950.html"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB - Tarjeta gráfica",
+    "precio": 1198.89,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-tarjeta-grafica-26461.html"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "XFX Mercury AMD Radeon RX 9070 XT OC RGB 16GB GDDR6 - Tarjeta gráfica",
+    "precio": 1199.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/xfx-mercury-amd-radeon-rx-9070-xt-oc-rgb-16gb-gddr6-tarjeta-grafica-49185.html"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte AORUS Radeon RX 9070 XT ELITE 16GB GDDR6 - Tarjeta gráfica",
+    "precio": 1220.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/gigabyte-aorus-radeon-rx-9070-xt-elite-16gb-gddr6-tarjeta-grafica-26456.html"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 1499.89,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "PNY GeForce RTX 5070 Ti Epic-X RGB OC 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 1668.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-epic-x-rgb-oc-16gb-gddr7-dlss4-tarjeta-grafica-26555.html"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "PNY GeForce RTX 5070 Ti 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 1668.99,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-16gb-gddr7-dlss4-tarjeta-grafica-26552.html"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7 - Tarjeta gráfica",
+    "precio": 2044.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/gigabyte-geforce-rtx-5080-windforce-oc-v2-sff-16gb-gddr7-tarjeta-grafica-39776.html"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "PNY GeForce RTX 5080 Epic-X RGB OC 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 2098.89,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/pny-geforce-rtx-5080-epic-x-rgb-oc-16gb-gddr7-dlss4-tarjeta-grafica-26551.html"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Zotac Gaming GeForce RTX 5080 Solid Core OC 16GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 2140.9,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-dlss4-tarjeta-grafica-27925.html"
+   }
+  ]
+ }
+}

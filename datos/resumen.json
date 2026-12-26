@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:43+01:00",
+ "actualizado": "2026-12-26T16:58+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera: hoy no hay nada a buen precio",
@@ -34,7 +34,7 @@
     "precio": 1322.0,
     "stock": true,
     "reacondicionado": true,
-    "url": "https://www.alternate.es/PowerColor/Radeon-RX-9070-XT-Red-Devil-16GB-OC-Reacondicionado-Tarjeta-gráfica/html/product/100235162"
+    "url": "https://www.alternate.es/PowerColor/Radeon-RX-9070-XT-Red-Devil-16GB-OC-Reacondicionado-Tarjeta-gr%C3%A1fica/html/product/100235162"
    },
    "con_stock": 81,
    "chollo_60d": {
@@ -93,7 +93,7 @@
      "precio": 1199.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/XFX/Radeon-RX-9070-XT-Swift-Tarjeta-gráfica/html/product/100117826"
+     "url": "https://www.alternate.es/XFX/Radeon-RX-9070-XT-Swift-Tarjeta-gr%C3%A1fica/html/product/100117826"
     },
     {
      "modelo": "RX 9070 XT",
@@ -193,7 +193,7 @@
      "precio": 1048.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/ASUS/ASUS-Radeon-RX-9070-PRIME-GAMING-OC-Tarjeta-gráfica/html/product/100108588"
+     "url": "https://www.alternate.es/ASUS/ASUS-Radeon-RX-9070-PRIME-GAMING-OC-Tarjeta-gr%C3%A1fica/html/product/100108588"
     },
     {
      "modelo": "RX 9070",
@@ -283,7 +283,7 @@
      "precio": 1543.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/PNY/GeForce-RTX-5070-Ti-OC-Tarjeta-gráfica/html/product/100115968"
+     "url": "https://www.alternate.es/PNY/GeForce-RTX-5070-Ti-OC-Tarjeta-gr%C3%A1fica/html/product/100115968"
     },
     {
      "modelo": "RTX 5070 Ti",
@@ -383,7 +383,7 @@
      "precio": 952.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/ASUS/GeForce-RTX-5070-DUAL-OC-Tarjeta-gráfica/html/product/100132495"
+     "url": "https://www.alternate.es/ASUS/GeForce-RTX-5070-DUAL-OC-Tarjeta-gr%C3%A1fica/html/product/100132495"
     },
     {
      "modelo": "RTX 5070",
@@ -433,7 +433,7 @@
     "precio": 831.0,
     "stock": true,
     "reacondicionado": false,
-    "url": "https://www.alternate.es/ASRock/Radeon-RX-9070-GRE-Challenger-12GB-Tarjeta-gráfica/html/product/100231680"
+    "url": "https://www.alternate.es/ASRock/Radeon-RX-9070-GRE-Challenger-12GB-Tarjeta-gr%C3%A1fica/html/product/100231680"
    },
    "reacondicionada": null,
    "con_stock": 9,
@@ -461,7 +461,7 @@
      "precio": 831.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/ASRock/Radeon-RX-9070-GRE-Challenger-12GB-Tarjeta-gráfica/html/product/100231680"
+     "url": "https://www.alternate.es/ASRock/Radeon-RX-9070-GRE-Challenger-12GB-Tarjeta-gr%C3%A1fica/html/product/100231680"
     },
     {
      "modelo": "RX 9070 GRE",
@@ -571,7 +571,7 @@
      "precio": 2097.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Tarjeta-gráfica/html/product/100109388"
+     "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Tarjeta-gr%C3%A1fica/html/product/100109388"
     }
    ],
    "variacion": {
@@ -661,7 +661,7 @@
      "precio": 856.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/PowerColor/Radeon-RX-9060-XT-Reaper-16GB-Tarjeta-gráfica/html/product/100133841"
+     "url": "https://www.alternate.es/PowerColor/Radeon-RX-9060-XT-Reaper-16GB-Tarjeta-gr%C3%A1fica/html/product/100133841"
     },
     {
      "modelo": "RX 9060 XT 16GB",
@@ -747,7 +747,7 @@
      "precio": 903.0,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gráfica/html/product/100124310"
+     "url": "https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100124310"
     }
    ],
    "variacion": {
