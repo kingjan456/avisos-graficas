@@ -430,7 +430,7 @@
   ]
  },
  "Alternate": {
-  "fecha": "2026-12-26T16:58+01:00",
+  "fecha": "2026-12-26T17:08+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -536,21 +536,21 @@
     "modelo": "RTX 5070",
     "tienda": "Alternate",
     "vendedor": "Alternate",
-    "nombre": "ZOTAC GeForce RTX 5070 AMP WHITE Edition, Tarjeta gráfica",
-    "precio": 963.0,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/ZOTAC/GeForce-RTX-5070-AMP-WHITE-Edition-Tarjeta-gr%C3%A1fica/html/product/100119368"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Alternate",
-    "vendedor": "Alternate",
     "nombre": "ZOTAC Geforce RTX 5070 SOLID OC, Tarjeta gráfica",
     "precio": 973.0,
     "stock": true,
     "reacondicionado": false,
     "url": "https://www.alternate.es/ZOTAC/Geforce-RTX-5070-SOLID-OC-Tarjeta-gr%C3%A1fica/html/product/100117395"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Alternate",
+    "vendedor": "Alternate",
+    "nombre": "ZOTAC GeForce RTX 5070 Twin Edge OC, Tarjeta gráfica",
+    "precio": 983.0,
+    "stock": true,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ZOTAC/GeForce-RTX-5070-Twin-Edge-OC-Tarjeta-gr%C3%A1fica/html/product/100125413"
    },
    {
     "modelo": "RX 9070",
@@ -675,7 +675,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-26T16:58+01:00",
+  "fecha": "2026-12-26T17:08+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",

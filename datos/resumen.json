@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:58+01:00",
+ "actualizado": "2026-12-26T17:08+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera: hoy no hay nada a buen precio",
@@ -24,7 +24,8 @@
     "precio": 999.99,
     "stock": true,
     "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-5-0"
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-5-0",
+    "horas": 1
    },
    "reacondicionada": {
     "modelo": "RX 9070 XT",
@@ -36,7 +37,7 @@
     "reacondicionado": true,
     "url": "https://www.alternate.es/PowerColor/Radeon-RX-9070-XT-Red-Devil-16GB-OC-Reacondicionado-Tarjeta-gr%C3%A1fica/html/product/100235162"
    },
-   "con_stock": 81,
+   "con_stock": 44,
    "chollo_60d": {
     "id": "2049448",
     "fecha": "2026-10-30T09:11+00:00",
@@ -73,7 +74,8 @@
      "precio": 999.99,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-5-0"
+     "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-5-0",
+     "horas": 1
     },
     {
      "modelo": "RX 9070 XT",
@@ -103,7 +105,8 @@
      "precio": 1199.95,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.coolmod.com/powercolor-hellhound-spectral-amd-radeon-rx-9070-xt-white-16gb-gddr6/"
+     "url": "https://www.coolmod.com/powercolor-hellhound-spectral-amd-radeon-rx-9070-xt-white-16gb-gddr6/",
+     "horas": 1
     }
    ],
    "variacion": {
@@ -133,10 +136,11 @@
     "precio": 869.99,
     "stock": true,
     "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pure-amd-radeon-rx-9070-16gb-gddr6-fsr-4"
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pure-amd-radeon-rx-9070-16gb-gddr6-fsr-4",
+    "horas": 1
    },
    "reacondicionada": null,
-   "con_stock": 21,
+   "con_stock": 10,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -173,7 +177,8 @@
      "precio": 869.99,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pure-amd-radeon-rx-9070-16gb-gddr6-fsr-4"
+     "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pure-amd-radeon-rx-9070-16gb-gddr6-fsr-4",
+     "horas": 1
     },
     {
      "modelo": "RX 9070",
@@ -203,7 +208,8 @@
      "precio": 1059.95,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.coolmod.com/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/"
+     "url": "https://www.coolmod.com/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/",
+     "horas": 1
     }
    ],
    "variacion": {
@@ -236,7 +242,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 35,
+   "con_stock": 14,
    "chollo_60d": {
     "id": "2047137",
     "fecha": "2026-10-28T12:33+00:00",
@@ -293,7 +299,8 @@
      "precio": 1599.95,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/"
+     "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/",
+     "horas": 1
     },
     {
      "modelo": "RTX 5070 Ti",
@@ -303,7 +310,8 @@
      "precio": 1599.99,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5070-ti-gamingpro-s-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+     "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5070-ti-gamingpro-s-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4",
+     "horas": 1
     }
    ],
    "variacion": {
@@ -333,10 +341,11 @@
     "precio": 949.95,
     "stock": true,
     "reacondicionado": false,
-    "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-dlss4/"
+    "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-dlss4/",
+    "horas": 1
    },
    "reacondicionada": null,
-   "con_stock": 45,
+   "con_stock": 32,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -373,7 +382,8 @@
      "precio": 949.95,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-dlss4/"
+     "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-dlss4/",
+     "horas": 1
     },
     {
      "modelo": "RTX 5070",
@@ -403,7 +413,8 @@
      "precio": 1353.78,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.pccomponentes.com/tarjeta-grafica-gainward-geforce-rtx-5070-python-iii-12gb-gddr7-reflex-2-rtx-ai-dlss4"
+     "url": "https://www.pccomponentes.com/tarjeta-grafica-gainward-geforce-rtx-5070-python-iii-12gb-gddr7-reflex-2-rtx-ai-dlss4",
+     "horas": 1
     }
    ],
    "variacion": {
@@ -501,10 +512,11 @@
     "precio": 1899.99,
     "stock": true,
     "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4",
+    "horas": 1
    },
    "reacondicionada": null,
-   "con_stock": 64,
+   "con_stock": 23,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -541,7 +553,8 @@
      "precio": 1899.99,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+     "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4",
+     "horas": 1
     },
     {
      "modelo": "RTX 5080",
@@ -551,7 +564,8 @@
      "precio": 1999.95,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-dlss4/"
+     "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-dlss4/",
+     "horas": 1
     },
     {
      "modelo": "RTX 5080",
@@ -601,10 +615,11 @@
     "precio": 749.99,
     "stock": true,
     "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5-0-displayport-hdmi"
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5-0-displayport-hdmi",
+    "horas": 1
    },
    "reacondicionada": null,
-   "con_stock": 46,
+   "con_stock": 19,
    "chollo_60d": {
     "id": "2081341",
     "fecha": "2026-11-20T18:37+00:00",
@@ -641,7 +656,8 @@
      "precio": 749.99,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5-0-displayport-hdmi"
+     "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5-0-displayport-hdmi",
+     "horas": 1
     },
     {
      "modelo": "RX 9060 XT 16GB",
@@ -651,7 +667,8 @@
      "precio": 809.95,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.coolmod.com/powercolor-reaper-amd-radeon-rx-9060-xt-16gb-gddr6/"
+     "url": "https://www.coolmod.com/powercolor-reaper-amd-radeon-rx-9060-xt-16gb-gddr6/",
+     "horas": 1
     },
     {
      "modelo": "RX 9060 XT 16GB",
@@ -701,10 +718,11 @@
     "precio": 879.99,
     "stock": true,
     "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+    "url": "https://www.pccomponentes.com/tarjeta-grafica-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4",
+    "horas": 1
    },
    "reacondicionada": null,
-   "con_stock": 43,
+   "con_stock": 25,
    "chollo_60d": null,
    "chollo_anio": null,
    "senal": "esperar",
@@ -717,7 +735,8 @@
      "precio": 879.99,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.pccomponentes.com/tarjeta-grafica-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4"
+     "url": "https://www.pccomponentes.com/tarjeta-grafica-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4",
+     "horas": 1
     },
     {
      "modelo": "RTX 5060 Ti 16GB",
@@ -737,7 +756,8 @@
      "precio": 899.95,
      "stock": true,
      "reacondicionado": false,
-     "url": "https://www.coolmod.com/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4/"
+     "url": "https://www.coolmod.com/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4/",
+     "horas": 1
     },
     {
      "modelo": "RTX 5060 Ti 16GB",
@@ -767,20 +787,26 @@
  "fuentes": {
   "PcComponentes": {
    "paginas": 7,
-   "ofertas": 135,
-   "con_stock": 135,
-   "errores": []
+   "ofertas": 0,
+   "con_stock": 0,
+   "errores": [
+    "https://www.pccomponentes.com/categorias/tarjetas-graficas/amd-rx-9070-xt: HTTPError HTTP Error 403: Forbidden"
+   ],
+   "horas": 1
   },
   "Coolmod": {
    "paginas": 7,
-   "ofertas": 124,
-   "con_stock": 74,
-   "errores": []
+   "ofertas": 0,
+   "con_stock": 0,
+   "errores": [
+    "https://www.coolmod.com/tarjetas-graficas/serie-rx-9070-xt/: HTTPError HTTP Error 403: Forbidden"
+   ],
+   "horas": 1
   },
   "Alternate": {
    "paginas": 8,
    "ofertas": 117,
-   "con_stock": 89,
+   "con_stock": 88,
    "errores": []
   },
   "Neobyte": {
