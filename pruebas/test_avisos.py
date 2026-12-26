@@ -323,6 +323,11 @@ class Analisis(unittest.TestCase):
         self.assertIsNone(m["cambios"][1])  # el histórico va un día por detrás: con ayer solo valen datos propios
         self.assertEqual((m["posicion"]["mas_baratos"], m["posicion"]["dias_en_objetivo"]), (1.0, 50))
 
+    def test_una_bajada_de_hoy_cuenta_en_todos_los_plazos(self):
+        ayer = [{"fecha": "2026-12-25", "modelo": "RX 9070 XT", "tienda": "Tienda", "precio": p} for p in (1000.0, 1200.0)]
+        c = analisis.analizar(CONFIG, [oferta(precio=880.0)], ayer, [], HOY, {"RX 9070 XT": self.serie(lambda n: 1000.0)})["modelos"][0]["cambios"]
+        self.assertEqual([round(c[n]["pct"], 2) for n in (1, 7, 30, 90)], [-0.12] * 4)
+
     def test_el_resumen_no_repite_el_mismo_precio(self):
         h = {"RX 9070 XT": self.serie()}
         for ofertas in ([oferta(precio=950.0)], [oferta(precio=950.0), oferta("RX 9070", 990.0)]):

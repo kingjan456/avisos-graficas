@@ -43,7 +43,8 @@ def _por_tienda_y_dia(precios, modelo):
     dias = {}
     for f in precios:
         if f["modelo"] == modelo:
-            dias.setdefault(f["fecha"], {})[f.get("tienda", "")] = f["precio"]
+            dia, tienda = dias.setdefault(f["fecha"], {}), f.get("tienda", "")
+            dia[tienda] = min(f["precio"], dia.get(tienda, f["precio"]))
     return dias
 
 
@@ -74,8 +75,8 @@ def cambio(n, hoy, tiendas_hoy, por_dia, externa):
     if n > 1 and ultimo >= _restar(hoy, 3):
         for resta in range(n, n + PERIODOS[n] + 1):
             antes = externa.get(_restar(ultimo, resta))
-            if antes:
-                return resultado(antes, externa[ultimo], "histórico")
+            if antes:  # el histórico va algo por detrás: si hoy hay algo más barato, eso es lo más barato
+                return resultado(antes, min([externa[ultimo], *tiendas_hoy.values()]), "histórico")
     return None
 
 
