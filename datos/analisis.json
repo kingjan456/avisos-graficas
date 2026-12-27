@@ -1,36 +1,21 @@
-{
- "fecha": "2026-12-26",
- "parrafos": [
-  "Yo esperaría. La 9070 XT sigue a 999,99 euros en PcComponentes, en lo más caro del año. Si tu 6750 XT aguanta, compra cuando la veas cerca de tus 800 euros. Si aparece un chollo así, decide rápido: en octubre hubo uno a 722,73 que duró unas dos horas.",
-  "Veo más probable que suban que bajen, aunque sin seguridad. Varios medios dicen que la subida de las Radeon se ha aplazado a enero; AMD no lo ha confirmado. El 20 % que circula es lo que encarecería su memoria, no la tarjeta. Una consultora del sector también prevé memoria algo más cara a principios de 2027.",
-  "Si no puedes esperar, cogería la propia 9070 XT y no pagaría 1.000 euros o más. La RX 9070 más barata te ahorra 130 euros, pero mejora bastante menos la tuya: un 66 % frente a un 85 %. La RX 9070 solo me tentaría con una buena rebaja, cerca de sus 675 euros.",
-  "Cambiaría de idea si AMD confirma la subida y la 9070 XT sigue por debajo de 1.000 euros: ahí compraría si quieres cambiar pronto. También si la subida no llega en enero. La feria CES, del 6 al 9 de enero, no tiene confirmada ninguna gráfica nueva que justifique esperar por ella."
- ],
- "modelos": {
-  "RX 9070 XT": "La mejor compra si no puedes esperar, pero no es una ganga. Con margen, espera a una rebaja de verdad.",
-  "RX 9070": "Interesante solo si baja. Al precio de hoy, yo pondría la diferencia y me llevaría la XT.",
-  "RTX 5070 Ti": "Descartada: se va muy por encima de tu tope y solo rinde un poco más que la 9070 XT.",
-  "RTX 5070": "No la compraría: cuesta más que la RX 9070, rinde menos y tiene menos memoria.",
-  "RX 9070 GRE": "No compensa: por poco más tienes la RX 9070, que es bastante mejor y trae más memoria.",
-  "RTX 5080": "Fuera de juego para ti: cuesta casi el doble que tu tope.",
-  "RX 9060 XT 16GB": "A este precio no merece la pena: mejora poco la tuya y la RX 9070 queda cerca.",
-  "RTX 5060 Ti 16GB": "Muy cara para lo que mejora tu gráfica actual. La dejaría pasar."
- },
- "noticias": [
-  {
-   "titulo": "La subida de las Radeon se aplaza a enero",
-   "url": "https://www.geeknetic.es/Noticia/41300/AMD-retrasa-hasta-enero-la-subida-de-precios-de-las-Radeon-RX-9000.html",
-   "resumen": "Si se cumple, tu 9070 XT podría encarecerse a partir de enero, aunque AMD no lo ha confirmado."
-  },
-  {
-   "titulo": "La memoria de las gráficas seguiría subiendo a principios de 2027",
-   "url": "https://www.igorslab.de/en/trendforce-nand-flash-prices-fall-dram-market-ease-2027/",
-   "resumen": "La consultora TrendForce prevé una ligera subida en el primer trimestre, así que no conviene contar con bajadas pronto."
-  },
-  {
-   "titulo": "AMD anticipa un anuncio sorpresa para la feria CES",
-   "url": "https://www.techspot.com/news/114604-amd-teases-mystery-ces-2027-announcement-zen-6.html",
-   "resumen": "No se sabe qué presentará, así que yo no retrasaría la compra esperando una Radeon nueva."
-  }
- ]
-}
+{"fecha": "2026-12-27",
+"parrafos": [
+"Hoy no compraría. Si tu 6750 XT aguanta, espera a ver la 9070 XT cerca de tus 800 euros; a principios de diciembre llegó a estar a 823. Pasadas las fiestas puede haber rebajas de enero: PcComponentes las hizo este año, aunque aún no he visto nada anunciado para 2027.",
+"Desde ayer no se ha movido nada importante. Sigue la misma duda: varios medios cuentan que las Radeon subirán en enero porque su memoria se encarece. AMD no lo ha confirmado y nadie sabe cuánto subiría la tarjeta. Por eso esperar tiene un riesgo real, aunque comprar ahora es hacerlo muy caro.",
+"Si no puedes esperar, compraría ya la 9070 XT de PcComponentes, sin llegar a 1.000 euros. Entre las opciones que entran en tu tope, es la que más te da por cada euro.",
+"Cambiaría de idea si AMD o las tiendas confirman la subida: entonces no apuraría más, si quieres cambiar pronto. No esperaría una gráfica nueva por la feria de enero: ASUS anuncia algo el día 5, pero no ha dicho qué es."
+],
+"modelos": {
+"RX 9070 XT": "Sigue siendo tu mejor opción. Hoy solo la compraría con prisa; con paciencia, espera una oferta y decide rápido.",
+"RX 9070": "Ojo a las ofertas: el día 19 hubo una cerca de tu objetivo en Amazon, de otro vendedor, y duró muy poco.",
+"RTX 5070 Ti": "Descartada: se sale de tu tope y apenas mejora a la 9070 XT.",
+"RTX 5070": "No la compraría: la RX 9070 más barata cuesta menos, rinde más y tiene más memoria.",
+"RX 9070 GRE": "No compensa hoy: está demasiado cerca de la RX 9070, que es claramente mejor.",
+"RTX 5080": "Fuera de tu alcance; no merece la pena seguirla.",
+"RX 9060 XT 16GB": "Demasiado cara para lo poco que ganarías frente a tu gráfica.",
+"RTX 5060 Ti 16GB": "Rinde parecido a la RX 9060 XT y cuesta más. La dejaría pasar."
+},
+"noticias": [
+{"titulo": "Las Radeon podrían subir de precio en enero", "url": "https://www.guru3d.com/story/amd-radeon-rx-9000-prices-reportedly-set-to-rise-in-january-as-gddr6-costs-climb", "resumen": "Si se cumple, la 9070 XT que te interesa podría encarecerse, aunque AMD no lo ha confirmado."},
+{"titulo": "ASUS promete gráficas nuevas para el 5 de enero", "url": "https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027", "resumen": "No dice de qué marca ni qué son, así que yo no retrasaría tu compra solo por esto."}
+]}
