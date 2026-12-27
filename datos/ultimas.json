@@ -257,7 +257,7 @@
   ]
  },
  "Alternate": {
-  "fecha": "2026-12-27T22:54+01:00",
+  "fecha": "2026-12-28T00:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -550,7 +550,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-27T22:54+01:00",
+  "fecha": "2026-12-28T00:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -819,7 +819,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-27T22:54+01:00",
+  "fecha": "2026-12-28T00:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2252,7 +2252,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-27T22:54+01:00",
+  "fecha": "2026-12-28T00:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2487,17 +2487,17 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7",
-    "precio": 2299.0,
+    "nombre": "GIGABYTE AORUS GeForce RTX 5080 Infinity 16G Graphics Card, 16384 MB GDDR7",
+    "precio": 2399.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-ichill-x3-16384-mb-gddr7/GCI3-323.html"
+    "url": "https://www.caseking.de/en/gigabyte-aorus-geforce-rtx-5080-infinity-16g-graphics-card-16384-mb-gddr7/GCGB-610.html"
    }
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-27T22:54+01:00",
+  "fecha": "2026-12-28T00:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2766,7 +2766,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-27T22:54+01:00",
+  "fecha": "2026-12-28T00:43+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2975,7 +2975,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-27T22:54+01:00",
+  "fecha": "2026-12-28T00:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
