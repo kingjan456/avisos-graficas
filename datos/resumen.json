@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-26T23:24+01:00",
+ "actualizado": "2026-12-27T01:24+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
   "motivos": [
    "La RX 9070 XT está a 999,99 €. El 98 % de los días del último año estuvo más barata, y lo normal era pagar 657 €.",
    "Es la que más cerca está de tu objetivo, pero aún tiene que bajar 199,99 € para llegar a 800 €.",
-   "Esperar tiene un riesgo: la RX 9070 XT ha subido un 16 % en 30 días y un 30 % en 90, y nadie sabe cuándo parará.",
+   "Esperar tiene un riesgo: la RX 9070 XT ha subido un 10 % en 30 días y un 25 % en 90, y nadie sabe cuándo parará.",
    "Si no puedes esperar, la RX 9070 XT de PcComponentes es la que más rinde por euro sin llegar a 1.000 €: un 85 % más potente que la tuya.",
    "Aún salen chollos: la RX 9070 XT estuvo a 722,73 € en PCBox el 30/10. Si sale otro, te aviso al momento."
   ]
@@ -77,27 +77,32 @@
     "minimo": 572.0,
     "fecha_minimo": "2026-01-29",
     "normal": 657.0,
-    "dias_en_objetivo": 263,
+    "dias_en_objetivo": 262,
     "ultima_en_objetivo": "2026-10-08"
    },
    "cambios": {
-    "1": null,
+    "1": {
+     "antes": 999.99,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
     "7": {
-     "antes": 992.0,
-     "euros": 7.0,
-     "pct": 0.007056451612903247,
+     "antes": 1021.0,
+     "euros": -42.0,
+     "pct": -0.04113614103819785,
      "base": "histórico"
     },
     "30": {
-     "antes": 864.0,
-     "euros": 135.0,
-     "pct": 0.15625,
+     "antes": 893.0,
+     "euros": 86.0,
+     "pct": 0.09630459126539748,
      "base": "histórico"
     },
     "90": {
-     "antes": 770.0,
-     "euros": 229.0,
-     "pct": 0.29740259740259734,
+     "antes": 785.0,
+     "euros": 194.0,
+     "pct": 0.24713375796178338,
      "base": "histórico"
     }
    },
@@ -180,7 +185,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-27": 893.0,
     "2026-11-28": 893.0,
     "2026-11-29": 893.0,
     "2026-11-30": 893.0,
@@ -209,7 +213,8 @@
     "2026-12-23": 1049.0,
     "2026-12-24": 992.0,
     "2026-12-25": 999.0,
-    "2026-12-26": 999.99
+    "2026-12-26": 979.0,
+    "2026-12-27": 999.99
    }
   },
   {
@@ -262,31 +267,36 @@
    },
    "posicion": {
     "dias": 314,
-    "mas_baratos": 0.9554140127388535,
+    "mas_baratos": 0.9522292993630573,
     "minimo": 494.0,
     "fecha_minimo": "2026-01-29",
     "normal": 580.0,
-    "dias_en_objetivo": 256,
+    "dias_en_objetivo": 255,
     "ultima_en_objetivo": "2026-10-06"
    },
    "cambios": {
-    "1": null,
+    "1": {
+     "antes": 869.99,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
     "7": {
      "antes": 893.0,
-     "euros": -50.0,
-     "pct": -0.055991041433370636,
+     "euros": -23.01,
+     "pct": -0.025767077267637162,
      "base": "histórico"
     },
     "30": null,
     "90": {
      "antes": 649.0,
-     "euros": 194.0,
-     "pct": 0.2989214175654853,
+     "euros": 220.99,
+     "pct": 0.3405084745762712,
      "base": "histórico"
     }
    },
    "senal": "esperar",
-   "bajada_real": 0.01640474844544937,
+   "bajada_real": 0.02248314606741575,
    "coste": 869.99,
    "euros_por_punto": 13.181666666666667,
    "sobre_objetivo": 0.28887407407407406,
@@ -354,7 +364,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-04": 705.0,
     "2026-11-05": 705.0,
     "2026-11-06": 705.0,
     "2026-11-07": 705.0,
@@ -383,7 +392,8 @@
     "2026-12-23": 893.0,
     "2026-12-24": 843.0,
     "2026-12-25": 843.0,
-    "2026-12-26": 869.99
+    "2026-12-26": 922.0,
+    "2026-12-27": 869.99
    }
   },
   {
@@ -405,7 +415,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 37,
+   "con_stock": 38,
    "chollo_60d": {
     "id": "2047137",
     "fecha": "2026-10-28T12:33+00:00",
@@ -440,21 +450,26 @@
     "minimo": 700.0,
     "fecha_minimo": "2026-01-13",
     "normal": 902.0,
-    "dias_en_objetivo": 164,
+    "dias_en_objetivo": 163,
     "ultima_en_objetivo": "2026-07-28"
    },
    "cambios": {
-    "1": null,
+    "1": {
+     "antes": 1499.89,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
     "7": {
-     "antes": 1417.0,
-     "euros": -18.0,
-     "pct": -0.012702893436838392,
+     "antes": 1399.0,
+     "euros": 0.0,
+     "pct": 0.0,
      "base": "histórico"
     },
     "30": {
-     "antes": 1291.0,
-     "euros": 108.0,
-     "pct": 0.08365608055770712,
+     "antes": 1243.0,
+     "euros": 156.0,
+     "pct": 0.12550281576830247,
      "base": "histórico"
     },
     "90": {
@@ -533,7 +548,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-27": 1243.0,
     "2026-11-28": 1243.0,
     "2026-11-29": 1243.0,
     "2026-11-30": 1243.0,
@@ -562,7 +576,8 @@
     "2026-12-23": 1399.0,
     "2026-12-24": 1399.0,
     "2026-12-25": 1399.0,
-    "2026-12-26": 1499.89
+    "2026-12-26": 1399.0,
+    "2026-12-27": 1499.89
    }
   },
   {
@@ -584,7 +599,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 113,
+   "con_stock": 115,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -614,17 +629,27 @@
     "pais": "ES"
    },
    "posicion": {
-    "dias": 226,
-    "mas_baratos": 0.9823008849557522,
+    "dias": 228,
+    "mas_baratos": 0.9736842105263158,
     "minimo": 474.0,
     "fecha_minimo": "2026-06-04",
     "normal": 569.0,
-    "dias_en_objetivo": 207,
+    "dias_en_objetivo": 206,
     "ultima_en_objetivo": "2026-08-01"
    },
    "cambios": {
-    "1": null,
-    "7": null,
+    "1": {
+     "antes": 924.15,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
+    "7": {
+     "antes": 919.0,
+     "euros": 5.15,
+     "pct": 0.005603917301414629,
+     "base": "histórico"
+    },
     "30": null,
     "90": null
    },
@@ -702,9 +727,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-07-11": 565.0,
-    "2026-07-12": 565.0,
-    "2026-07-13": 565.0,
     "2026-07-14": 569.0,
     "2026-07-15": 589.0,
     "2026-07-16": 589.0,
@@ -724,6 +746,8 @@
     "2026-07-30": 587.0,
     "2026-07-31": 587.0,
     "2026-08-01": 579.0,
+    "2026-12-17": 919.0,
+    "2026-12-18": 929.0,
     "2026-12-19": 919.0,
     "2026-12-20": 919.0,
     "2026-12-21": 919.0,
@@ -731,7 +755,8 @@
     "2026-12-23": 929.0,
     "2026-12-24": 929.0,
     "2026-12-25": 929.0,
-    "2026-12-26": 924.15
+    "2026-12-26": 929.0,
+    "2026-12-27": 924.15
    }
   },
   {
@@ -771,7 +796,12 @@
    },
    "posicion": null,
    "cambios": {
-    "1": null,
+    "1": {
+     "antes": 799.0,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
     "7": null,
     "30": null,
     "90": null
@@ -805,7 +835,8 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-12-26": 799.0
+    "2026-12-26": 799.0,
+    "2026-12-27": 799.0
    }
   },
   {
@@ -827,7 +858,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 79,
+   "con_stock": 80,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -866,11 +897,16 @@
     "ultima_en_objetivo": "2026-06-30"
    },
    "cambios": {
-    "1": null,
+    "1": {
+     "antes": 1899.99,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
     "7": {
-     "antes": 1850.0,
-     "euros": 34.0,
-     "pct": 0.018378378378378413,
+     "antes": 1886.0,
+     "euros": -2.0,
+     "pct": -0.0010604453870625141,
      "base": "histórico"
     },
     "30": {
@@ -960,7 +996,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-27": 1500.0,
     "2026-11-28": 1500.0,
     "2026-11-29": 1500.0,
     "2026-11-30": 1500.0,
@@ -989,7 +1024,8 @@
     "2026-12-23": 1886.0,
     "2026-12-24": 1884.0,
     "2026-12-25": 1884.0,
-    "2026-12-26": 1899.99
+    "2026-12-26": 1884.0,
+    "2026-12-27": 1899.99
    }
   },
   {
@@ -1042,7 +1078,12 @@
    },
    "posicion": null,
    "cambios": {
-    "1": null,
+    "1": {
+     "antes": 749.99,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
     "7": null,
     "30": null,
     "90": null
@@ -1111,7 +1152,8 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-12-26": 749.99
+    "2026-12-26": 749.99,
+    "2026-12-27": 749.99
    }
   },
   {
@@ -1138,7 +1180,12 @@
    "chollo_anio": null,
    "posicion": null,
    "cambios": {
-    "1": null,
+    "1": {
+     "antes": 822.36,
+     "euros": 0.0,
+     "pct": 0.0,
+     "base": "tiendas"
+    },
     "7": null,
     "30": null,
     "90": null
@@ -1217,12 +1264,13 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-12-26": 822.36
+    "2026-12-26": 822.36,
+    "2026-12-27": 822.36
    }
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 0,
+  "comparables": 548,
   "bajan": [],
   "suben": []
  },
@@ -1319,8 +1367,8 @@
    "errores": []
   },
   "Alternate": {
-   "ofertas": 117,
-   "con_stock": 88,
+   "ofertas": 118,
+   "con_stock": 87,
    "errores": []
   },
   "Neobyte": {
@@ -1344,8 +1392,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 68,
-   "con_stock": 58,
+   "ofertas": 73,
+   "con_stock": 63,
    "errores": []
   },
   "Geeknetic": {
