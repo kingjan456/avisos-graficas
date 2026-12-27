@@ -1,219 +1,4 @@
 {
- "PcComponentes": {
-  "fecha": "2026-12-26T16:58+01:00",
-  "ofertas": [
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI",
-    "precio": 749.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5-0-displayport-hdmi"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Sapphire PULSE AMD Radeon RX 9060 XT 16GB GDDR6 FSR 4",
-    "precio": 789.98,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pulse-amd-radeon-rx-9060-xt-16gb-gddr6-fsr-4"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Gigabyte AMD Radeon RX 9060 XT GAMING OC 16GB GDDR6 FSR 4",
-    "precio": 799.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-fsr-4"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Sapphire PURE AMD Radeon RX 9070 16GB GDDR6 FSR 4",
-    "precio": 869.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-pure-amd-radeon-rx-9070-16gb-gddr6-fsr-4"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "PNY GeForce RTX 5060 Ti Overclocked Dual Fan 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 879.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Gigabyte AMD Radeon RX 9070 GAMING OC 16GB GDDR6 FSR 4",
-    "precio": 929.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Sapphire NITRO+ AMD Radeon RX 9070 Gaming OC 16GB GDDR6 FSR 4",
-    "precio": 929.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-sapphire-nitro-plus-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "MSI GeForce RTX 5060 Ti VENTUS 2X OC PLUS 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 938.74,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "ASUS PRIME GeForce RTX 5060 Ti OC Edition 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 969.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-prime-geforce-rtx-5060-ti-oc-edition-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica Asus Radeon RX 9070 XT PRIME WHITE 16GB GDDR6 PCI Express 5.0",
-    "precio": 999.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-5-0"
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6 FSR 4",
-    "precio": 1099.0,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-xfx-swift-amd-radeon-rx-9070-xt-triple-fan-16gb-gddr6-fsr-4"
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Challenger 16GB GDDR6 PCIe 5.0",
-    "precio": 1099.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-pcie-5-0"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "PcComponentes",
-    "vendedor": "NOWBUY",
-    "nombre": "Gainward GeForce RTX 5070 Python III 12GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1353.78,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-gainward-geforce-rtx-5070-python-iii-12gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "PcComponentes",
-    "vendedor": "NOWBUY",
-    "nombre": "Gainward GeForce RTX 5070 Python III OC 12GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1361.31,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-gainward-geforce-rtx-5070-python-iii-oc-12gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "PcComponentes",
-    "vendedor": "VISOTECNIC",
-    "nombre": "Tarjeta Gráfica Lenovo GeForce RTX 5070 12GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 1478.31,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-lenovo-geforce-rtx-5070-12gb-gddr7-reflex-2-rtx-ai-dlss4-5"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Palit GeForce RTX 5070 Ti GamingPro-S OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1599.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5070-ti-gamingpro-s-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta gráfica Palit GeForce RTX 5070 Ti GamingPro-S 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1599.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5070-ti-gamingpro-s-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1740.29,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1899.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 1999.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-palit-geforce-rtx-5080-infinity-3-16gb-gddr7-reflex-2-rtx-ai-dlss4-5"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "PcComponentes",
-    "vendedor": "PcComponentes",
-    "nombre": "MSI GeForce RTX 5080 VENTUS 3X OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1999.99,
-    "stock": true,
-    "reacondicionado": false,
-    "url": "https://www.pccomponentes.com/tarjeta-grafica-msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4"
-   }
-  ]
- },
  "Coolmod": {
   "fecha": "2026-12-27T07:00+01:00",
   "ofertas": [
@@ -472,7 +257,7 @@
   ]
  },
  "Alternate": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-27T17:17+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -765,7 +550,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-27T17:17+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1034,7 +819,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-27T17:17+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2455,7 +2240,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-27T17:17+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2688,7 +2473,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-27T17:17+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2957,7 +2742,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-27T17:17+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -3166,7 +2951,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-27T17:17+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
