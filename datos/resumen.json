@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-27T21:01+01:00",
+ "actualizado": "2026-12-27T22:54+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
   "motivos": [
    "La RX 9070 XT está a 1.072,13 €. El 100 % de los días del último año estuvo más barata, y lo normal era pagar 657 €.",
    "La que más se acerca a tu objetivo es la RX 9070, a 929,99 € en PcComponentes: le sobran 254,99 €.",
-   "Esperar tiene un riesgo: la RX 9070 XT ha subido un 10 % en 30 días y un 25 % en 90, y nadie sabe cuándo parará.",
+   "Esperar tiene un riesgo: la RX 9070 XT ha subido un 17 % en 30 días y un 34 % en 90, y nadie sabe cuándo parará.",
    "Si no puedes esperar, la que más rinde por euro sin llegar a 1.000 € es la RX 9070: 929,99 € en PcComponentes, un 66 % más potente que la tuya.",
    "Aún salen chollos: la RX 9070 XT estuvo a 722,73 € en PCBox el 30/10. Si sale otro, te aviso al momento."
   ]
@@ -89,20 +89,20 @@
     },
     "7": {
      "antes": 1021.0,
-     "euros": -42.0,
-     "pct": -0.04113614103819785,
+     "euros": 28.0,
+     "pct": 0.027424094025465307,
      "base": "histórico"
     },
     "30": {
      "antes": 893.0,
-     "euros": 86.0,
-     "pct": 0.09630459126539748,
+     "euros": 156.0,
+     "pct": 0.17469204927211646,
      "base": "histórico"
     },
     "90": {
      "antes": 785.0,
-     "euros": 194.0,
-     "pct": 0.24713375796178338,
+     "euros": 264.0,
+     "pct": 0.33630573248407636,
      "base": "histórico"
     }
    },
@@ -863,7 +863,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 70,
+   "con_stock": 71,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1376,7 +1376,7 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 87,
+   "con_stock": 88,
    "errores": []
   },
   "Neobyte": {
