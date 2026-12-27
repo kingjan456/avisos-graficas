@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T03:12+01:00",
+ "actualizado": "2026-12-27T05:12+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -599,7 +599,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 104,
+   "con_stock": 105,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -950,14 +950,14 @@
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
+     "tienda": "RedComputer",
+     "precio": 2034.91,
+     "nombre": "Gigabyte GeForce RTX 5080 Windforce OC SFF 16GB GDDR7 DLSS4"
+    },
+    {
      "tienda": "Neobyte",
      "precio": 2044.9,
      "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7 - Tarjeta gráfica"
-    },
-    {
-     "tienda": "RedComputer",
-     "precio": 2044.9,
-     "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7"
     },
     {
      "tienda": "Alternate",
@@ -1370,7 +1370,7 @@
    "via": "Geeknetic"
   },
   "Alternate": {
-   "ofertas": 118,
+   "ofertas": 116,
    "con_stock": 88,
    "errores": []
   },
@@ -1380,8 +1380,8 @@
    "errores": []
   },
   "RedComputer": {
-   "ofertas": 66,
-   "con_stock": 65,
+   "ofertas": 67,
+   "con_stock": 66,
    "errores": []
   },
   "Life Informática": {
