@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-27T17:17+01:00",
+ "actualizado": "2026-12-27T19:12+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
   "motivos": [
    "La RX 9070 XT está a 1.072,13 €. El 100 % de los días del último año estuvo más barata, y lo normal era pagar 657 €.",
-   "La que más se acerca a tu objetivo es la RX 9070, a 849,99 € en PcComponentes: le sobran 174,99 €.",
+   "La que más se acerca a tu objetivo es la RX 9070, a 929,99 € en PcComponentes: le sobran 254,99 €.",
    "Esperar tiene un riesgo: la RX 9070 XT ha subido un 10 % en 30 días y un 25 % en 90, y nadie sabe cuándo parará.",
-   "Si no puedes esperar, la que más rinde por euro sin llegar a 1.000 € es la RX 9070: 849,99 € en PcComponentes, un 66 % más potente que la tuya.",
+   "Si no puedes esperar, la que más rinde por euro sin llegar a 1.000 € es la RX 9070: 929,99 € en PcComponentes, un 66 % más potente que la tuya.",
    "Aún salen chollos: la RX 9070 XT estuvo a 722,73 € en PCBox el 30/10. Si sale otro, te aviso al momento."
   ]
  },
@@ -160,12 +160,12 @@
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1308.36,
+     "precio": 1308.95,
      "nombre": "XFX RX 9070 XT Swift Ed. Gaming 16Gb GDDR6"
     },
     {
      "tienda": "Pixmania",
-     "precio": 1359.21,
+     "precio": 1359.82,
      "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
     },
     {
@@ -223,15 +223,15 @@
     "tienda": "PcComponentes",
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
-    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
-    "precio": 849.99,
+    "nombre": "Sapphire NITRO+ AMD Radeon RX 9070 Gaming OC 16GB GDDR6 FSR 4",
+    "precio": 929.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 38,
+   "con_stock": 39,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -262,7 +262,7 @@
    },
    "posicion": {
     "dias": 314,
-    "mas_baratos": 0.9522292993630573,
+    "mas_baratos": 1.0,
     "minimo": 494.0,
     "fecha_minimo": "2026-01-29",
     "normal": 580.0,
@@ -272,35 +272,40 @@
    "cambios": {
     "1": {
      "antes": 869.99,
-     "euros": -20.0,
-     "pct": -0.022988769985861857,
+     "euros": 60.0,
+     "pct": 0.06896630995758568,
      "base": "tiendas"
     },
     "7": {
      "antes": 893.0,
-     "euros": -43.01,
-     "pct": -0.048163493840985394,
+     "euros": 29.0,
+     "pct": 0.03247480403135494,
      "base": "histórico"
     },
     "30": null,
     "90": {
      "antes": 649.0,
-     "euros": 200.99,
-     "pct": 0.30969183359013863,
+     "euros": 273.0,
+     "pct": 0.4206471494607087,
      "base": "histórico"
     }
    },
    "senal": "esperar",
-   "bajada_real": 0.044955056179775243,
-   "coste": 849.99,
-   "euros_por_punto": 12.878636363636364,
-   "sobre_objetivo": 0.2592444444444444,
+   "bajada_real": -0.044932584269662845,
+   "coste": 929.99,
+   "euros_por_punto": 14.090757575757577,
+   "sobre_objetivo": 0.3777629629629631,
    "en_presupuesto": true,
    "tiendas": [
     {
      "tienda": "PcComponentes",
-     "precio": 849.99,
-     "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4"
+     "precio": 929.99,
+     "nombre": "Sapphire NITRO+ AMD Radeon RX 9070 Gaming OC 16GB GDDR6 FSR 4"
+    },
+    {
+     "tienda": "Informaticabarata.com",
+     "precio": 995.69,
+     "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6"
     },
     {
      "tienda": "Neobyte",
@@ -349,7 +354,7 @@
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1151.04,
+     "precio": 1151.56,
      "nombre": "PowerColor RX 9070 16Gb GDDR6"
     },
     {
@@ -359,8 +364,8 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 1253.17,
-     "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4"
+     "precio": 1376.74,
+     "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6"
     }
    ],
    "ultimos_30_dias": {
@@ -393,7 +398,7 @@
     "2026-12-24": 843.0,
     "2026-12-25": 843.0,
     "2026-12-26": 922.0,
-    "2026-12-27": 849.99
+    "2026-12-27": 929.99
    }
   },
   {
@@ -1371,7 +1376,7 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 88,
+   "con_stock": 87,
    "errores": []
   },
   "Neobyte": {
@@ -1395,13 +1400,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 66,
-   "con_stock": 57,
+   "ofertas": 67,
+   "con_stock": 58,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 183,
-   "con_stock": 164,
+   "ofertas": 188,
+   "con_stock": 169,
    "errores": [],
    "tiendas": [
     "Coolmod",
