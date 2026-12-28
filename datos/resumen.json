@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:46+01:00",
+ "actualizado": "2026-12-29T00:34+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -77,14 +77,14 @@
     "minimo": 572.0,
     "fecha_minimo": "2026-01-29",
     "normal": 657.0,
-    "dias_en_objetivo": 261,
+    "dias_en_objetivo": 260,
     "ultima_en_objetivo": "2026-10-08"
    },
    "cambios": {
     "1": {
-     "antes": 999.99,
-     "euros": 72.14,
-     "pct": 0.07214072140721428,
+     "antes": 1072.13,
+     "euros": 0.0,
+     "pct": 0.0,
      "base": "tiendas"
     },
     "7": {
@@ -180,7 +180,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-29": 893.0,
     "2026-11-30": 893.0,
     "2026-12-01": 939.0,
     "2026-12-02": 939.0,
@@ -209,7 +208,8 @@
     "2026-12-25": 999.0,
     "2026-12-26": 979.0,
     "2026-12-27": 1049.0,
-    "2026-12-28": 1072.13
+    "2026-12-28": 1049.0,
+    "2026-12-29": 1072.13
    }
   },
   {
@@ -262,11 +262,11 @@
    },
    "posicion": {
     "dias": 314,
-    "mas_baratos": 0.9490445859872612,
+    "mas_baratos": 0.945859872611465,
     "minimo": 494.0,
     "fecha_minimo": "2026-01-29",
     "normal": 580.0,
-    "dias_en_objetivo": 254,
+    "dias_en_objetivo": 253,
     "ultima_en_objetivo": "2026-10-06"
    },
    "cambios": {
@@ -291,7 +291,7 @@
     }
    },
    "senal": "esperar",
-   "bajada_real": 0.04656197420078523,
+   "bajada_real": 0.048163493840985394,
    "coste": 849.99,
    "euros_por_punto": 12.878636363636364,
    "sobre_objetivo": 0.2592444444444444,
@@ -364,7 +364,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-06": 705.0,
     "2026-11-07": 705.0,
     "2026-11-08": 785.0,
     "2026-12-02": 879.0,
@@ -393,7 +392,8 @@
     "2026-12-25": 843.0,
     "2026-12-26": 922.0,
     "2026-12-27": 922.0,
-    "2026-12-28": 849.99
+    "2026-12-28": 922.0,
+    "2026-12-29": 849.99
    }
   },
   {
@@ -450,7 +450,7 @@
     "minimo": 700.0,
     "fecha_minimo": "2026-01-13",
     "normal": 902.0,
-    "dias_en_objetivo": 162,
+    "dias_en_objetivo": 161,
     "ultima_en_objetivo": "2026-07-28"
    },
    "cambios": {
@@ -553,7 +553,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-29": 1243.0,
     "2026-11-30": 1243.0,
     "2026-12-01": 1429.0,
     "2026-12-02": 1243.0,
@@ -582,7 +581,8 @@
     "2026-12-25": 1399.0,
     "2026-12-26": 1399.0,
     "2026-12-27": 1403.0,
-    "2026-12-28": 1499.89
+    "2026-12-28": 1492.0,
+    "2026-12-29": 1499.89
    }
   },
   {
@@ -635,11 +635,11 @@
    },
    "posicion": {
     "dias": 229,
-    "mas_baratos": 0.9694323144104804,
+    "mas_baratos": 0.9650655021834061,
     "minimo": 474.0,
     "fecha_minimo": "2026-06-04",
     "normal": 569.0,
-    "dias_en_objetivo": 205,
+    "dias_en_objetivo": 204,
     "ultima_en_objetivo": "2026-08-01"
    },
    "cambios": {
@@ -732,7 +732,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-07-16": 589.0,
     "2026-07-17": 589.0,
     "2026-07-18": 549.0,
     "2026-07-19": 549.0,
@@ -761,7 +760,8 @@
     "2026-12-25": 929.0,
     "2026-12-26": 929.0,
     "2026-12-27": 929.0,
-    "2026-12-28": 924.15
+    "2026-12-28": 929.0,
+    "2026-12-29": 924.15
    }
   },
   {
@@ -842,7 +842,8 @@
    "ultimos_30_dias": {
     "2026-12-26": 799.0,
     "2026-12-27": 799.0,
-    "2026-12-28": 799.0
+    "2026-12-28": 799.0,
+    "2026-12-29": 799.0
    }
   },
   {
@@ -864,7 +865,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 65,
+   "con_stock": 68,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -929,7 +930,7 @@
     }
    },
    "senal": "fuera",
-   "bajada_real": -0.2666599999999999,
+   "bajada_real": -0.13432238805970154,
    "coste": 1899.99,
    "euros_por_punto": 15.83325,
    "sobre_objetivo": 0.8095142857142856,
@@ -966,14 +967,14 @@
      "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7"
     },
     {
+     "tienda": "Alternate",
+     "precio": 2097.0,
+     "nombre": "INNO3D GeForce RTX 5080 X3 OC WHITE, Tarjeta gráfica"
+    },
+    {
      "tienda": "Pixmania",
      "precio": 2101.57,
      "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
-    },
-    {
-     "tienda": "Alternate",
-     "precio": 2106.0,
-     "nombre": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Tarjeta gráfica"
     },
     {
      "tienda": "PCBox / Beep",
@@ -1002,7 +1003,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-29": 1500.0,
     "2026-11-30": 1500.0,
     "2026-12-01": 1500.0,
     "2026-12-02": 1500.0,
@@ -1031,7 +1031,8 @@
     "2026-12-25": 1884.0,
     "2026-12-26": 1884.0,
     "2026-12-27": 1884.0,
-    "2026-12-28": 1899.99
+    "2026-12-28": 1884.0,
+    "2026-12-29": 1899.99
    }
   },
   {
@@ -1160,7 +1161,8 @@
    "ultimos_30_dias": {
     "2026-12-26": 749.99,
     "2026-12-27": 749.99,
-    "2026-12-28": 749.99
+    "2026-12-28": 749.99,
+    "2026-12-29": 749.99
    }
   },
   {
@@ -1182,7 +1184,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 79,
+   "con_stock": 80,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1273,106 +1275,15 @@
    "ultimos_30_dias": {
     "2026-12-26": 822.36,
     "2026-12-27": 822.36,
-    "2026-12-28": 822.36
+    "2026-12-28": 822.36,
+    "2026-12-29": 822.36
    }
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 578,
-  "bajan": [
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
-    "nombre": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4",
-    "url": "https://www.coolmod.com/pny-geforce-rtx-5070-ti-oc-16gb-gddr7/",
-    "antes": 1942.95,
-    "ahora": 1659.95,
-    "pct": -0.14565480326307934
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "PcComponentes",
-    "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6",
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/",
-    "antes": 1265.96,
-    "ahora": 1100.99,
-    "pct": -0.13031217416032104
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Neobyte",
-    "nombre": "Zotac Gaming GeForce RTX 5080 Solid OC White Edition 16GB GDDR7 DLSS4 - Tarjeta gráfica",
-    "url": "https://www.neobyte.es/zotac-gaming-geforce-rtx-5080-solid-oc-white-edition-16gb-gddr7-dlss4-tarjeta-grafica-27922.html",
-    "antes": 2398.99,
-    "ahora": 2099.0,
-    "pct": -0.12504845789269642
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Coolmod",
-    "nombre": "Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7 DLSS4",
-    "url": "https://www.coolmod.com/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/",
-    "antes": 1133.95,
-    "ahora": 1007.95,
-    "pct": -0.11111601040610256
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Coolmod",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/",
-    "antes": 1133.95,
-    "ahora": 1007.95,
-    "pct": -0.11111601040610256
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "RedComputer",
-    "nombre": "Gigabyte GeForce RTX 5070 Eagle OC 12GB GDDR7 DLSS4",
-    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-eagle-oc-12gb-gddr7-dlss4-19036.html",
-    "antes": 1136.9,
-    "ahora": 1032.9,
-    "pct": -0.09147682293957252
-   }
-  ],
-  "suben": [
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "Coolmod",
-    "nombre": "Powercolor Hellhound Spectral AMD Radeon RX 9070 XT White 16GB GDDR6",
-    "url": "https://www.coolmod.com/powercolor-hellhound-spectral-amd-radeon-rx-9070-xt-white-16gb-gddr6/",
-    "antes": 1199.95,
-    "ahora": 1555.95,
-    "pct": 0.29667902829284554
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "RedComputer",
-    "nombre": "MSI GeForce RTX 5070 Ti Gaming Trio OC 16GB GDDR7 DLSS4",
-    "url": "https://www.redcomputer.es/msi-geforce-rtx-5070-ti-gaming-trio-oc-16gb-gddr7-dlss4-20521.html",
-    "antes": 1655.9,
-    "ahora": 2109.9,
-    "pct": 0.27417114560057976
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Life Informática",
-    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
-    "url": "https://lifeinformatica.com/tienda/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-tarjeta-grafica-nvidia/",
-    "antes": 1028.64,
-    "ahora": 1158.5,
-    "pct": 0.12624436148701187
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "RedComputer",
-    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4",
-    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-19037.html",
-    "antes": 1016.9,
-    "ahora": 1144.9,
-    "pct": 0.12587275051627506
-   }
-  ]
+  "comparables": 485,
+  "bajan": [],
+  "suben": []
  },
  "chollos_recientes": [
   {
@@ -1471,7 +1382,7 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 82,
+   "con_stock": 83,
    "errores": []
   },
   "Neobyte": {
@@ -1495,8 +1406,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 70,
-   "con_stock": 60,
+   "ofertas": 73,
+   "con_stock": 63,
    "errores": []
   },
   "Geeknetic": {

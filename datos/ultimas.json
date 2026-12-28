@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-28T22:46+01:00",
+  "fecha": "2026-12-29T00:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -247,6 +247,18 @@
     "tienda": "Alternate",
     "fuente": "Alternate",
     "vendedor": "Alternate",
+    "nombre": "INNO3D GeForce RTX 5080 X3 OC WHITE, Tarjeta gráfica",
+    "precio": 2097.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Tarjeta-gr%C3%A1fica/html/product/100109388"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Alternate",
+    "fuente": "Alternate",
+    "vendedor": "Alternate",
     "nombre": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Tarjeta gráfica",
     "precio": 2106.0,
     "stock": true,
@@ -265,23 +277,11 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5080-X3-OC-Tarjeta-gr%C3%A1fica/html/product/100109393"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Alternate",
-    "fuente": "Alternate",
-    "vendedor": "Alternate",
-    "nombre": "MSI GeForce RTX 5080 VENTUS 3X OC BLACK, Tarjeta gráfica",
-    "precio": 2205.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/MSI/GeForce-RTX-5080-VENTUS-3X-OC-BLACK-Tarjeta-gr%C3%A1fica/html/product/100213925"
    }
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-28T22:46+01:00",
+  "fecha": "2026-12-29T00:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -550,7 +550,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-28T22:46+01:00",
+  "fecha": "2026-12-29T00:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1959,7 +1959,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-28T22:46+01:00",
+  "fecha": "2026-12-29T00:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2194,12 +2194,12 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7",
-    "precio": 2299.0,
+    "nombre": "Gigabyte GeForce RTX 5080 Gaming OC 16G, 16384 MB GDDR7",
+    "precio": 2199.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-ichill-x3-16384-mb-gddr7/GCI3-323.html"
+    "url": "https://www.caseking.de/en/gigabyte-geforce-rtx-5080-gaming-oc-16g-16384-mb-gddr7/GCGB-549.html"
    },
    {
     "modelo": "RTX 5080",
@@ -2216,7 +2216,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-28T22:46+01:00",
+  "fecha": "2026-12-29T00:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2485,7 +2485,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-28T22:46+01:00",
+  "fecha": "2026-12-29T00:34+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2694,7 +2694,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-28T22:46+01:00",
+  "fecha": "2026-12-29T00:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
