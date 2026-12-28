@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:30+01:00",
+ "actualizado": "2026-12-28T15:20+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -415,7 +415,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 39,
+   "con_stock": 40,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -498,7 +498,7 @@
     },
     {
      "tienda": "RedComputer",
-     "precio": 1567.91,
+     "precio": 1597.9,
      "nombre": "MSI GeForce RTX 5070 Ti Ventus 3X OC 16GB GDDR7 DLSS4"
     },
     {
@@ -509,7 +509,7 @@
     {
      "tienda": "Coolmod",
      "precio": 1599.95,
-     "nombre": "MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
+     "nombre": "Asus Prime GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "PowerPlanet",
@@ -864,7 +864,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 76,
+   "con_stock": 75,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -956,14 +956,14 @@
      "nombre": "Zotac Gaming GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 DLSS4"
     },
     {
-     "tienda": "RedComputer",
-     "precio": 2034.91,
-     "nombre": "Gigabyte GeForce RTX 5080 Windforce OC SFF 16GB GDDR7 DLSS4"
-    },
-    {
      "tienda": "Neobyte",
      "precio": 2044.9,
      "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7 - Tarjeta gráfica"
+    },
+    {
+     "tienda": "RedComputer",
+     "precio": 2044.9,
+     "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7"
     },
     {
      "tienda": "Alternate",
@@ -1177,7 +1177,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 84,
+   "con_stock": 85,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1283,6 +1283,15 @@
     "antes": 1133.95,
     "ahora": 1007.95,
     "pct": -0.11111601040610256
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "RedComputer",
+    "nombre": "Gigabyte GeForce RTX 5070 Eagle OC 12GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-eagle-oc-12gb-gddr7-dlss4-19036.html",
+    "antes": 1136.9,
+    "ahora": 1032.9,
+    "pct": -0.09147682293957252
    }
   ],
   "suben": [
@@ -1294,15 +1303,6 @@
     "antes": 1199.95,
     "ahora": 1555.95,
     "pct": 0.29667902829284554
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "RedComputer",
-    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4",
-    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-19037.html",
-    "antes": 1016.9,
-    "ahora": 1144.9,
-    "pct": 0.12587275051627506
    },
    {
     "modelo": "RTX 5070 Ti",
@@ -1404,7 +1404,7 @@
  "fuentes": {
   "Coolmod": {
    "ofertas": 123,
-   "con_stock": 74,
+   "con_stock": 75,
    "errores": []
   },
   "Alternate": {
@@ -1419,7 +1419,7 @@
   },
   "RedComputer": {
    "ofertas": 67,
-   "con_stock": 65,
+   "con_stock": 64,
    "errores": []
   },
   "Life Informática": {
@@ -1433,8 +1433,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 70,
-   "con_stock": 61,
+   "ofertas": 71,
+   "con_stock": 62,
    "errores": []
   },
   "Geeknetic": {

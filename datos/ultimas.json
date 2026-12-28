@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -550,7 +550,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1719,7 +1719,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1976,7 +1976,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2103,12 +2103,12 @@
     "tienda": "RedComputer",
     "fuente": "RedComputer",
     "vendedor": "RedComputer",
-    "nombre": "Asus Dual GeForce RTX 5070 OC Edition 12GB GDDR7 DLSS4",
-    "precio": 998.89,
+    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4",
+    "precio": 997.9,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.redcomputer.es/asus-dual-geforce-rtx-5070-oc-edition-12gb-gddr7-dlss4-20334.html"
+    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-19037.html"
    },
    {
     "modelo": "RX 9070 GRE",
@@ -2176,7 +2176,7 @@
     "fuente": "RedComputer",
     "vendedor": "RedComputer",
     "nombre": "MSI GeForce RTX 5070 Ti Ventus 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1567.91,
+    "precio": 1597.9,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2211,18 +2211,6 @@
     "tienda": "RedComputer",
     "fuente": "RedComputer",
     "vendedor": "RedComputer",
-    "nombre": "Gigabyte GeForce RTX 5080 Windforce OC SFF 16GB GDDR7 DLSS4",
-    "precio": 2034.91,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5080-windforce-oc-sff-16gb-gddr7-dlss4-19017.html"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "RedComputer",
-    "fuente": "RedComputer",
-    "vendedor": "RedComputer",
     "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7",
     "precio": 2044.9,
     "stock": true,
@@ -2241,11 +2229,23 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5080-gaming-oc-16gb-gddr7-dlss4-19013.html"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "RedComputer",
+    "fuente": "RedComputer",
+    "vendedor": "RedComputer",
+    "nombre": "Zotac Gaming GeForce RTX 5080 Solid Core OC 16GB GDDR7 DLSS4",
+    "precio": 2140.9,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.redcomputer.es/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-dlss4-19978.html"
    }
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2454,7 +2454,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2651,7 +2651,7 @@
   ]
  },
  "Coolmod": {
-  "fecha": "2026-12-28T13:30+01:00",
+  "fecha": "2026-12-28T15:20+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2838,24 +2838,24 @@
     "tienda": "Coolmod",
     "fuente": "Coolmod",
     "vendedor": "Coolmod",
-    "nombre": "MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1599.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
-    "fuente": "Coolmod",
-    "vendedor": "Coolmod",
     "nombre": "Asus Prime GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4",
     "precio": 1599.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.coolmod.com/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Coolmod",
+    "fuente": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
+    "precio": 1599.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/"
    },
    {
     "modelo": "RTX 5070 Ti",
