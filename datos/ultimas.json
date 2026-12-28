@@ -257,7 +257,7 @@
   ]
  },
  "Alternate": {
-  "fecha": "2026-12-28T02:32+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -550,7 +550,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-28T02:32+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -819,7 +819,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-28T02:32+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1182,18 +1182,6 @@
     "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
    },
    {
-    "modelo": "RX 9070",
-    "tienda": "PCBox / Beep",
-    "fuente": "Geeknetic",
-    "vendedor": "PCBox / Beep",
-    "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-    "precio": 1043.4,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
     "modelo": "RTX 5060 Ti 16GB",
     "tienda": "Electropolis",
     "fuente": "Geeknetic",
@@ -1355,7 +1343,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica Sapphire Pulse AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 1092.15,
+    "precio": 1092.66,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1499,7 +1487,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1179.33,
+    "precio": 1179.84,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2119,18 +2107,6 @@
    },
    {
     "modelo": "RTX 5080",
-    "tienda": "PCBox / Beep",
-    "fuente": "Geeknetic",
-    "vendedor": "PCBox / Beep",
-    "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2169.89,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
     "tienda": "PowerPlanet",
     "fuente": "Geeknetic",
     "vendedor": "PowerPlanet",
@@ -2252,7 +2228,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-28T02:32+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2379,12 +2355,12 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "Palit GeForce RTX 5070 Infinity 3 OC, 12288 MB GDDR7",
+    "nombre": "Zotac Gaming GeForce RTX 5070 Twin Edge OC, 12288 MB GDDR7",
     "precio": 999.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.caseking.de/en/palit-geforce-rtx-5070-infinity-3-oc-12288-mb-gddr7/GCPI-142.html"
+    "url": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12288-mb-gddr7/GCZT-301.html"
    },
    {
     "modelo": "RX 9070",
@@ -2451,18 +2427,6 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "INNO3D GeForce RTX 5080 X3 OC, 16384 MB GDDR7",
-    "precio": 1949.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-x3-oc-16384-mb-gddr7/GCI3-289.html"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Caseking",
-    "fuente": "Caseking",
-    "vendedor": "Caseking",
     "nombre": "Gainward GeForce RTX 5080 Phoenix GS, 16384 MB GDDR7",
     "precio": 2199.0,
     "stock": true,
@@ -2481,11 +2445,23 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-ichill-x3-16384-mb-gddr7/GCI3-323.html"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Caseking",
+    "fuente": "Caseking",
+    "vendedor": "Caseking",
+    "nombre": "GIGABYTE AORUS GeForce RTX 5080 Infinity 16G Graphics Card, 16384 MB GDDR7",
+    "precio": 2399.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.caseking.de/en/gigabyte-aorus-geforce-rtx-5080-infinity-16g-graphics-card-16384-mb-gddr7/GCGB-610.html"
    }
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-28T02:32+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2754,7 +2730,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-28T02:32+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2963,7 +2939,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-28T02:32+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -3054,18 +3030,6 @@
     "tienda": "Ibertrónica",
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
-    "nombre": "Zotac RTX 5070 AMP White 12GbB GDDR7",
-    "precio": 1172.15,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.ibertronica.es/zotac-rtx-5070-amp-white-12gbb-gddr7"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Ibertrónica",
-    "fuente": "Ibertrónica",
-    "vendedor": "Ibertrónica",
     "nombre": "Gigabyte RTX 5070 WindForce OC SFF 12Gb GDDR7",
     "precio": 1179.17,
     "stock": true,
@@ -3084,6 +3048,18 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.ibertronica.es/pny-rtx-5070-oc-12gb-gddr7"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Ibertrónica",
+    "fuente": "Ibertrónica",
+    "vendedor": "Ibertrónica",
+    "nombre": "PNY RTX 5070 12Gb GDDR7",
+    "precio": 1184.26,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.ibertronica.es/pny-rtx-5070-12gb-gddr7"
    },
    {
     "modelo": "RX 9070",

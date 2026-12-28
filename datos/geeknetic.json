@@ -294,7 +294,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 1099.99,
   "ofertas": [
    {
@@ -336,7 +336,7 @@
   ]
  },
  "/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 929.99,
   "ofertas": [
    {
@@ -402,7 +402,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 929.99,
   "ofertas": [
    {
@@ -426,18 +426,6 @@
     "precio": 998.99,
     "stock": true,
     "envio": 5.9,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PCBox / Beep",
-    "fuente": "Geeknetic",
-    "vendedor": "PCBox / Beep",
-    "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-    "precio": 1043.4,
-    "stock": true,
-    "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/"
    },
@@ -774,7 +762,7 @@
   ]
  },
  "/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 1543.0,
   "ofertas": [
    {
@@ -906,7 +894,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 1581.99,
   "ofertas": [
    {
@@ -1344,7 +1332,7 @@
   ]
  },
  "/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 1899.99,
   "ofertas": [
    {
@@ -1536,7 +1524,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 1947.99,
   "ofertas": [
    {
@@ -1595,18 +1583,6 @@
     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
     "precio": 2169.0,
     "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "PCBox / Beep",
-    "fuente": "Geeknetic",
-    "vendedor": "PCBox / Beep",
-    "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2169.89,
-    "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
@@ -1674,7 +1650,7 @@
   ]
  },
  "/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 1999.99,
   "ofertas": [
    {
@@ -1716,7 +1692,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 749.99,
   "ofertas": [
    {
@@ -1751,18 +1727,6 @@
     "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI",
     "precio": 786.8,
     "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PCBox / Beep",
-    "fuente": "Geeknetic",
-    "vendedor": "PCBox / Beep",
-    "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI",
-    "precio": 895.69,
-    "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/"
@@ -1818,7 +1782,7 @@
   ]
  },
  "/comparador-precios/90yv0lf1-m0na00/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 781.99,
   "ofertas": [
    {
@@ -1908,7 +1872,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 789.98,
   "ofertas": [
    {
@@ -1977,7 +1941,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica Sapphire Pulse AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 1092.15,
+    "precio": 1092.66,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1986,7 +1950,7 @@
   ]
  },
  "/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/": {
-  "fecha": "2026-12-27T15:27+01:00",
+  "fecha": "2026-12-28T04:26+01:00",
   "desde": 799.99,
   "ofertas": [
    {
@@ -2067,7 +2031,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1179.33,
+    "precio": 1179.84,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
