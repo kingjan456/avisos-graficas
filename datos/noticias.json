@@ -19,7 +19,7 @@
   "fecha": "2026-12-28",
   "medio": "Tom's Hardware",
   "idioma": "en",
-  "titulo": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions",
+  "titulo": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
   "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
   "extracto": "Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards."
  },
@@ -46,6 +46,30 @@
   "titulo": "Moore Threads Lushan: Gaming-Grafikkarte soll 50-fache Raytracing-Leistung haben",
   "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Moore-Threads-Lushan-Gaming-GPU-Hardware-Raytracing-1563352/",
   "extracto": "Moore Threads stellt in dieser Woche seine neue Gaming-GPU Lushan vor und verspricht die 50-fache Raytracing-Leistung. Verglichen wird allerdings mit der MTT S80, einer GPU ohne Raytracing-Kerne. Preis, Speicher und Marktstart sind offen."
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "Tom's Hardware",
+  "idioma": "en",
+  "titulo": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
+  "url": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
+  "extracto": "Cooler Master scales its fourth-generation MWE Gold up to 1000W, keeping GPU Shield and the compact 140 mm chassis while adding Cybenetics Platinum certification at a sensible price."
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "Wccftech",
+  "idioma": "en",
+  "titulo": "Prominent Leaker Says Intel’s Xe4 “Druid” Consumer Gaming Cards Planned For 2027 Won’t Likely See A Launch",
+  "url": "https://wccftech.com/intel-xe4-druid-consumer-gaming-cards-wont-likely-see-a-launch/",
+  "extracto": "It looks like not only Intel is skipping the Celestial dGPU series for the consumer market, but also the upcoming Druid series. Intel May Not Launch Xe4 Druid Gaming GPUs After All as Leaker Says \"The Gaming dGPU Market Sucks\" Earlier this year, Intel outlined the annual GPU development cadence,…"
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "PC Games Hardware",
+  "idioma": "de",
+  "titulo": "Geforce RTX 5090: Preise in Südkorea erreichen fünfstellige Beträge",
+  "url": "https://www.pcgameshardware.de/Geforce-RTX-5090-Grafikkarte-281029/News/Preis-Suedkorea-China-Schmuggel-1563388/",
+  "extracto": "Die Preise für Nvidias Geforce RTX 5090 steigen in Südkorea auf neue Höchststände. Eine mögliche Erklärung dafür findet sich ausgerechnet in China."
  },
  {
   "fecha": "2026-12-27",
