@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T20:46+01:00",
+ "actualizado": "2026-12-28T22:46+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -42,7 +42,7 @@
     "reacondicionado": true,
     "url": "https://www.alternate.es/PowerColor/Radeon-RX-9070-XT-Red-Devil-16GB-OC-Reacondicionado-Tarjeta-gr%C3%A1fica/html/product/100235162"
    },
-   "con_stock": 103,
+   "con_stock": 102,
    "chollo_60d": {
     "id": "2049448",
     "fecha": "2026-10-30T09:11+00:00",
@@ -415,7 +415,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 32,
+   "con_stock": 33,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -604,7 +604,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 104,
+   "con_stock": 105,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -864,7 +864,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 66,
+   "con_stock": 65,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -966,14 +966,14 @@
      "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7"
     },
     {
-     "tienda": "Alternate",
-     "precio": 2097.0,
-     "nombre": "INNO3D GeForce RTX 5080 X3 OC WHITE, Tarjeta gráfica"
-    },
-    {
      "tienda": "Pixmania",
      "precio": 2101.57,
      "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
+    },
+    {
+     "tienda": "Alternate",
+     "precio": 2106.0,
+     "nombre": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Tarjeta gráfica"
     },
     {
      "tienda": "PCBox / Beep",
@@ -1471,7 +1471,7 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 83,
+   "con_stock": 82,
    "errores": []
   },
   "Neobyte": {
@@ -1495,8 +1495,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 68,
-   "con_stock": 59,
+   "ofertas": 70,
+   "con_stock": 60,
    "errores": []
   },
   "Geeknetic": {
