@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-28T04:26+01:00",
+ "actualizado": "2026-12-28T06:15+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
   "motivos": [
    "La RX 9070 XT está a 1.072,13 €. El 100 % de los días del último año estuvo más barata, y lo normal era pagar 657 €.",
    "La que más se acerca a tu objetivo es la RX 9070, a 929,99 € en PcComponentes: le sobran 254,99 €.",
-   "Esperar tiene un riesgo: la RX 9070 XT ha subido un 17 % en 30 días y un 34 % en 90, y nadie sabe cuándo parará.",
+   "Esperar tiene un riesgo: la RX 9070 XT ha subido un 17 % en 30 días y un 33 % en 90, y nadie sabe cuándo parará.",
    "Si no puedes esperar, la que más rinde por euro sin llegar a 1.000 € es la RX 9070: 929,99 € en PcComponentes, un 66 % más potente que la tuya.",
    "Aún salen chollos: la RX 9070 XT estuvo a 722,73 € en PCBox el 30/10. Si sale otro, te aviso al momento."
   ]
@@ -100,9 +100,9 @@
      "base": "histórico"
     },
     "90": {
-     "antes": 785.0,
-     "euros": 264.0,
-     "pct": 0.33630573248407636,
+     "antes": 790.0,
+     "euros": 259.0,
+     "pct": 0.32784810126582276,
      "base": "histórico"
     }
    },
@@ -284,9 +284,9 @@
     },
     "30": null,
     "90": {
-     "antes": 649.0,
-     "euros": 273.0,
-     "pct": 0.4206471494607087,
+     "antes": 659.0,
+     "euros": 263.0,
+     "pct": 0.3990895295902883,
      "base": "histórico"
     }
    },
@@ -462,20 +462,20 @@
     },
     "7": {
      "antes": 1399.0,
-     "euros": 4.0,
-     "pct": 0.002859185132237263,
+     "euros": 93.0,
+     "pct": 0.06647605432451753,
      "base": "histórico"
     },
     "30": {
      "antes": 1243.0,
-     "euros": 160.0,
-     "pct": 0.12872083668543843,
+     "euros": 249.0,
+     "pct": 0.20032180209171369,
      "base": "histórico"
     },
     "90": {
      "antes": 1129.0,
-     "euros": 274.0,
-     "pct": 0.24269264836138182,
+     "euros": 363.0,
+     "pct": 0.32152347209920284,
      "base": "histórico"
     }
    },
@@ -599,7 +599,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 104,
+   "con_stock": 103,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -629,8 +629,8 @@
     "pais": "ES"
    },
    "posicion": {
-    "dias": 228,
-    "mas_baratos": 0.9692982456140351,
+    "dias": 229,
+    "mas_baratos": 0.9694323144104804,
     "minimo": 474.0,
     "fecha_minimo": "2026-06-04",
     "normal": 569.0,
@@ -727,7 +727,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-07-15": 589.0,
     "2026-07-16": 589.0,
     "2026-07-17": 589.0,
     "2026-07-18": 549.0,
@@ -745,6 +744,7 @@
     "2026-07-30": 587.0,
     "2026-07-31": 587.0,
     "2026-08-01": 579.0,
+    "2026-12-16": 919.0,
     "2026-12-17": 919.0,
     "2026-12-18": 929.0,
     "2026-12-19": 919.0,
@@ -825,12 +825,12 @@
     },
     {
      "tienda": "Neobyte",
-     "precio": 974.9,
+     "precio": 975.9,
      "nombre": "Asus Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 - Tarjeta gráfica"
     },
     {
      "tienda": "RedComputer",
-     "precio": 974.9,
+     "precio": 975.9,
      "nombre": "Asus Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6"
     }
    ],
@@ -859,7 +859,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 69,
+   "con_stock": 70,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1268,7 +1268,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 497,
+  "comparables": 498,
   "bajan": [],
   "suben": []
  },
