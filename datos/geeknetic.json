@@ -335,6 +335,84 @@
    }
   ]
  },
+ "/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/": {
+  "fecha": "2026-12-28T18:57+01:00",
+  "desde": 849.99,
+  "ofertas": [
+   {
+    "modelo": "RX 9070",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 849.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Caseking",
+    "fuente": "Geeknetic",
+    "vendedor": "Caseking",
+    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 924.6,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Coolmod",
+    "fuente": "Geeknetic",
+    "vendedor": "Coolmod",
+    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 1008.95,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 1133.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Senetic",
+    "fuente": "Geeknetic",
+    "vendedor": "Senetic",
+    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 1253.17,
+    "stock": true,
+    "envio": 10.7,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Pixmania",
+    "fuente": "Geeknetic",
+    "vendedor": "Pixmania",
+    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 1500.2,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
+   }
+  ]
+ },
  "/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/": {
   "fecha": "2026-12-28T17:08+01:00",
   "desde": 929.99,
@@ -566,108 +644,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-pulse-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
-   }
-  ]
- },
- "/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-28T08:02+01:00",
-  "desde": 995.69,
-  "ofertas": [
-   {
-    "modelo": "RX 9070",
-    "tienda": "Informaticabarata.com",
-    "fuente": "Geeknetic",
-    "vendedor": "Informaticabarata.com",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 995.69,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Alternate",
-    "fuente": "Geeknetic",
-    "vendedor": "Alternate",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1048.0,
-    "stock": true,
-    "envio": 11.99,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PowerPlanet",
-    "fuente": "Geeknetic",
-    "vendedor": "PowerPlanet",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1130.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Caseking",
-    "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1131.2,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1204.95,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Senetic",
-    "fuente": "Geeknetic",
-    "vendedor": "Senetic",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1376.74,
-    "stock": true,
-    "envio": 10.7,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1501.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Pixmania",
-    "fuente": "Geeknetic",
-    "vendedor": "Pixmania",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1577.47,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
    }
   ]
  },
