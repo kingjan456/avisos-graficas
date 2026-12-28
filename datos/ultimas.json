@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-28T09:51+01:00",
+  "fecha": "2026-12-28T11:41+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -163,18 +163,6 @@
     "tienda": "Alternate",
     "fuente": "Alternate",
     "vendedor": "Alternate",
-    "nombre": "GIGABYTE Radeon RX 9070 GAMING OC 16G Tarjeta Gráfica - 16GB GDDR6, 256 bits, PCI-E 5.0, 2700 MHz Frecuencia Base, 2 x DisplayPort, 2 x HDMI, GV-R9070GAMING OC-16GD",
-    "precio": 1090.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/GIGABYTE/Radeon-RX-9070-GAMING-OC-16G-Tarjeta-Gr%C3%A1fica-16GB-GDDR6-256-bits-PCI-E-5-0-2700-MHz-Frecuencia-Base-2-x-DisplayPort-2-x-HDMI-GV-R9070GAMING-OC-16GD/html/product/100115038"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Alternate",
-    "fuente": "Alternate",
-    "vendedor": "Alternate",
     "nombre": "ASUS Prime -RX9070-O16G-EVO AMD Radeon RX 9070 16 GB GDDR6, Tarjeta gráfica",
     "precio": 1124.0,
     "stock": true,
@@ -293,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-28T09:51+01:00",
+  "fecha": "2026-12-28T11:41+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -416,18 +404,6 @@
     "url": "https://www.neobyte.es/asus-dual-rtx-5070-oc-edition-12gb-gddr7-dlss4-tarjeta-grafica-28698.html"
    },
    {
-    "modelo": "RTX 5070",
-    "tienda": "Neobyte",
-    "fuente": "Neobyte",
-    "vendedor": "Neobyte",
-    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4 - Tarjeta gráfica",
-    "precio": 998.89,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.neobyte.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-tarjeta-grafica-26542.html"
-   },
-   {
     "modelo": "RX 9070",
     "tienda": "Neobyte",
     "fuente": "Neobyte",
@@ -450,6 +426,18 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.neobyte.es/asus-prime-rx-9070-gre-oc-edition-12gb-gddr6-tarjeta-grafica-37950.html"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "fuente": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "PNY GeForce RTX 5070 Epic-X OC RGB 12GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "precio": 1098.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/pny-geforce-rtx-5070-epic-x-oc-rgb-12gb-gddr7-dlss4-tarjeta-grafica-26576.html"
    },
    {
     "modelo": "RX 9070 XT",
@@ -562,7 +550,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-28T09:51+01:00",
+  "fecha": "2026-12-28T11:41+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1742,6 +1730,18 @@
    },
    {
     "modelo": "RTX 5080",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "Palit GeForce RTX 5080 GamingPro V1 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1949.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/palit-geforce-rtx-5080-gamingpro-v1-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5080",
     "tienda": "Informaticabarata.com",
     "fuente": "Geeknetic",
     "vendedor": "Informaticabarata.com",
@@ -1789,18 +1789,6 @@
     "url": "https://www.geeknetic.es/comparador-precios/palit-geforce-rtx-5080-infinity-3-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
    },
    {
-    "modelo": "RTX 5080",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "Gainward GeForce RTX 5080 Python III 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 1999.99,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
-   },
-   {
     "modelo": "RTX 5070 Ti",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
@@ -1841,18 +1829,6 @@
     "tienda": "PowerPlanet",
     "fuente": "Geeknetic",
     "vendedor": "PowerPlanet",
-    "nombre": "Gainward GeForce RTX 5080 Python III 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 2166.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "PowerPlanet",
-    "fuente": "Geeknetic",
-    "vendedor": "PowerPlanet",
     "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
     "precio": 2172.95,
     "stock": true,
@@ -1871,6 +1847,18 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
+    "precio": 2318.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/palit-geforce-rtx-5080-infinity-3-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
    },
    {
     "modelo": "RTX 5080",
@@ -1946,18 +1934,6 @@
    },
    {
     "modelo": "RTX 5080",
-    "tienda": "Electropolis",
-    "fuente": "Geeknetic",
-    "vendedor": "Electropolis",
-    "nombre": "Gainward GeForce RTX 5080 Python III 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 2728.61,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
     "tienda": "Senetic",
     "fuente": "Geeknetic",
     "vendedor": "Senetic",
@@ -1971,7 +1947,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-28T09:51+01:00",
+  "fecha": "2026-12-28T11:41+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2218,17 +2194,17 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7",
-    "precio": 2299.0,
+    "nombre": "GIGABYTE AORUS GeForce RTX 5080 Infinity 16G Graphics Card, 16384 MB GDDR7",
+    "precio": 2399.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-ichill-x3-16384-mb-gddr7/GCI3-323.html"
+    "url": "https://www.caseking.de/en/gigabyte-aorus-geforce-rtx-5080-infinity-16g-graphics-card-16384-mb-gddr7/GCGB-610.html"
    }
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-28T09:51+01:00",
+  "fecha": "2026-12-28T11:41+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2487,17 +2463,17 @@
     "tienda": "RedComputer",
     "fuente": "RedComputer",
     "vendedor": "RedComputer",
-    "nombre": "Gigabyte GeForce RTX 5080 Aero OC SFF 16GB GDDR7 DLSS4",
-    "precio": 2070.9,
+    "nombre": "Gigabyte GeForce RTX 5080 Gaming OC 16GB GDDR7 DLSS4",
+    "precio": 2125.9,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5080-aero-oc-sff-16gb-gddr7-dlss4-19016.html"
+    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5080-gaming-oc-16gb-gddr7-dlss4-19013.html"
    }
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-28T09:51+01:00",
+  "fecha": "2026-12-28T11:41+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2565,7 +2541,7 @@
     "fuente": "Life Informática",
     "vendedor": "Life Informática",
     "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
-    "precio": 1028.64,
+    "precio": 1044.54,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2706,7 +2682,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-28T09:51+01:00",
+  "fecha": "2026-12-28T11:41+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",

@@ -1625,45 +1625,21 @@
    }
   ]
  },
- "/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/": {
-  "fecha": "2026-12-28T04:26+01:00",
-  "desde": 1999.99,
+ "/comparador-precios/palit-geforce-rtx-5080-gamingpro-v1-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/": {
+  "fecha": "2026-12-28T11:41+01:00",
+  "desde": 1949.99,
   "ofertas": [
    {
     "modelo": "RTX 5080",
     "tienda": "PcComponentes",
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
-    "nombre": "Gainward GeForce RTX 5080 Python III 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 1999.99,
+    "nombre": "Palit GeForce RTX 5080 GamingPro V1 16GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "precio": 1949.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "PowerPlanet",
-    "fuente": "Geeknetic",
-    "vendedor": "PowerPlanet",
-    "nombre": "Gainward GeForce RTX 5080 Python III 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 2166.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Electropolis",
-    "fuente": "Geeknetic",
-    "vendedor": "Electropolis",
-    "nombre": "Gainward GeForce RTX 5080 Python III 16GB GDDR7 Reflex 2 RTX AI DLSS4.5",
-    "precio": 2728.61,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/gainward-geforce-rtx-5080-python-iii-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/palit-geforce-rtx-5080-gamingpro-v1-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    }
   ]
  },

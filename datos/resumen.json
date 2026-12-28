@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T09:51+01:00",
+ "actualizado": "2026-12-28T11:41+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -231,7 +231,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 38,
+   "con_stock": 37,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -859,7 +859,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 70,
+   "con_stock": 66,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -972,8 +972,8 @@
     },
     {
      "tienda": "PowerPlanet",
-     "precio": 2166.95,
-     "nombre": "Gainward GeForce RTX 5080 Python III 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
+     "precio": 2172.95,
+     "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
      "tienda": "Life Informática",
@@ -1270,7 +1270,26 @@
  "novedades_desde_ayer": {
   "comparables": 499,
   "bajan": [],
-  "suben": []
+  "suben": [
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "url": "https://www.neobyte.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-tarjeta-grafica-26542.html",
+    "antes": 998.89,
+    "ahora": 1198.99,
+    "pct": 0.20032235781717708
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "RedComputer",
+    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-19037.html",
+    "antes": 1016.9,
+    "ahora": 1144.9,
+    "pct": 0.12587275051627506
+   }
+  ]
  },
  "chollos_recientes": [
   {
@@ -1369,17 +1388,17 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 87,
+   "con_stock": 86,
    "errores": []
   },
   "Neobyte": {
-   "ofertas": 53,
+   "ofertas": 52,
    "con_stock": 47,
    "errores": []
   },
   "RedComputer": {
    "ofertas": 67,
-   "con_stock": 66,
+   "con_stock": 65,
    "errores": []
   },
   "Life Informática": {
@@ -1393,13 +1412,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 71,
-   "con_stock": 62,
+   "ofertas": 70,
+   "con_stock": 61,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 182,
-   "con_stock": 163,
+   "ofertas": 180,
+   "con_stock": 161,
    "errores": [],
    "tiendas": [
     "Coolmod",
