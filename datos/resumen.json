@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T08:02+01:00",
+ "actualizado": "2026-12-28T09:51+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -778,7 +778,7 @@
     "url": "https://www.caseking.de/en/sapphire-pulse-radeon-rx-9070-gre-gaming-oc-graphics-card-12288-mb-gddr6/GCSP-281.html"
    },
    "reacondicionada": null,
-   "con_stock": 14,
+   "con_stock": 15,
    "chollo_60d": null,
    "chollo_anio": {
     "id": "2044300",
@@ -941,6 +941,11 @@
      "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
     },
     {
+     "tienda": "Caseking",
+     "precio": 1949.0,
+     "nombre": "INNO3D GeForce RTX 5080 X3 OC, 16384 MB GDDR7"
+    },
+    {
      "tienda": "Coolmod",
      "precio": 1999.95,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
@@ -974,11 +979,6 @@
      "tienda": "Life Informática",
      "precio": 2199.0,
      "nombre": "PNY GeForce RTX 5080 ARGB OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
-    },
-    {
-     "tienda": "Caseking",
-     "precio": 2199.0,
-     "nombre": "Gainward GeForce RTX 5080 Phoenix GS, 16384 MB GDDR7"
     },
     {
      "tienda": "Electropolis",
@@ -1172,7 +1172,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 79,
+   "con_stock": 80,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1369,7 +1369,7 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 88,
+   "con_stock": 87,
    "errores": []
   },
   "Neobyte": {
@@ -1393,8 +1393,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 68,
-   "con_stock": 59,
+   "ofertas": 71,
+   "con_stock": 62,
    "errores": []
   },
   "Geeknetic": {
