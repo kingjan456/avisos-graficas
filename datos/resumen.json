@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:15+01:00",
+ "actualizado": "2026-12-28T08:02+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -415,7 +415,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 31,
+   "con_stock": 32,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -599,7 +599,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 103,
+   "con_stock": 104,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -1268,7 +1268,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 498,
+  "comparables": 499,
   "bajan": [],
   "suben": []
  },
@@ -1393,13 +1393,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 66,
-   "con_stock": 57,
+   "ofertas": 68,
+   "con_stock": 59,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 185,
-   "con_stock": 166,
+   "ofertas": 182,
+   "con_stock": 163,
    "errores": [],
    "tiendas": [
     "Coolmod",
