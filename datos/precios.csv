@@ -190,7 +190,7 @@ fecha,modelo,tienda,precio,nombre,url
 2026-12-27,RX 9070 XT,Senetic,1422.88,Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/
 2026-12-28,RTX 5060 Ti 16GB,Alternate,903.0,"ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica",https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100124310
 2026-12-28,RTX 5060 Ti 16GB,Caseking,879.0,"Gigabyte GeForce RTX 5060 Ti Windforce OC 16G, 16384 MB GDDR7",https://www.caseking.de/en/gigabyte-geforce-rtx-5060-ti-windforce-oc-16g-16384-mb-gddr7/GCGB-572.html
-2026-12-28,RTX 5060 Ti 16GB,Coolmod,1002.94,Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-gaming-geforce-rtx-5060-ti-twin-edge-oc-16gb-gddr7-dlss4/comprar/
+2026-12-28,RTX 5060 Ti 16GB,Coolmod,899.95,Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4,https://www.coolmod.com/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4/
 2026-12-28,RTX 5060 Ti 16GB,Electropolis,1045.29,Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-gaming-geforce-rtx-5060-ti-twin-edge-oc-16gb-gddr7-dlss4/comprar/
 2026-12-28,RTX 5060 Ti 16GB,Ibertrónica,1046.2,Asus Dual RTX 5060 TI OC Ed 16Gb GDDR7,https://www.ibertronica.es/asus-dual-rtx-5060-ti-oc-ed-16gb-gddr7
 2026-12-28,RTX 5060 Ti 16GB,Informaticabarata.com,822.36,INNO3D GeForce RTX 5060 Ti TWIN X2 OC 16GB GDDR7 Reflex 2 RTX AI DLSS4,https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/
@@ -218,6 +218,7 @@ fecha,modelo,tienda,precio,nombre,url
 2026-12-28,RTX 5070 Ti,Caseking,1699.0,"ZOTAC GAMING GeForce RTX 5070 Ti Solid SFF OC, 16384 MB GDDR7",https://www.caseking.de/en/zotac-gaming-geforce-rtx-5070-ti-solid-sff-oc-16384-mb-gddr7/GCZT-282.html
 2026-12-28,RTX 5070 Ti,Coolmod,1599.95,Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/
 2026-12-28,RTX 5070 Ti,Electropolis,1799.54,Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/
+2026-12-28,RTX 5070 Ti,Ibertrónica,1818.78,Msi RTX 5070 Ti Ventus 3X OC 16Gb GDDR7,https://www.ibertronica.es/msi-rtx-5070-ti-ventus-3x-oc-16gb-gddr7
 2026-12-28,RTX 5070 Ti,Life Informática,1630.36,Palit GeForce RTX5070 TI GamingPro-S 16GB GD7 | Gráfica,https://lifeinformatica.com/tienda/palit-geforce-rtx5070-ti-gamingpro-s-16gb-gd7-grafica/
 2026-12-28,RTX 5070 Ti,Neobyte,1499.89,PNY GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4 - Tarjeta gráfica,https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html
 2026-12-28,RTX 5070 Ti,PCBox / Beep,1599.57,PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia,https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc-triple-fan-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/
@@ -241,7 +242,7 @@ fecha,modelo,tienda,precio,nombre,url
 2026-12-28,RTX 5080,Senetic,2470.65,ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4,https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/
 2026-12-28,RX 9060 XT 16GB,Alternate,856.0,"PowerColor Radeon RX 9060 XT Reaper 16GB, Tarjeta gráfica",https://www.alternate.es/PowerColor/Radeon-RX-9060-XT-Reaper-16GB-Tarjeta-gr%C3%A1fica/html/product/100133841
 2026-12-28,RX 9060 XT 16GB,Caseking,799.0,"Sapphire Pure Radeon RX 9060 XT Gaming OC Graphics Card, 16384 MB GDDR6",https://www.caseking.de/en/sapphire-pure-radeon-rx-9060-xt-gaming-oc-graphics-card-16384-mb-gddr6/GCSP-271.html
-2026-12-28,RX 9060 XT 16GB,Coolmod,934.95,Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/
+2026-12-28,RX 9060 XT 16GB,Coolmod,809.95,Powercolor Reaper AMD Radeon RX 9060 XT 16GB GDDR6,https://www.coolmod.com/powercolor-reaper-amd-radeon-rx-9060-xt-16gb-gddr6/
 2026-12-28,RX 9060 XT 16GB,Ibertrónica,988.65,Asus Dual RX 9060 XT 16Gb GDDR6,https://www.ibertronica.es/asus-dual-rx-9060-xt-16gb-gddr6
 2026-12-28,RX 9060 XT 16GB,Informaticabarata.com,783.14,Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/
 2026-12-28,RX 9060 XT 16GB,Neobyte,884.9,Gigabyte Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica,https://www.neobyte.es/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica-28831.html
@@ -270,7 +271,7 @@ fecha,modelo,tienda,precio,nombre,url
 2026-12-28,RX 9070 GRE,RedComputer,974.9,Asus Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6,https://www.redcomputer.es/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-33747.html
 2026-12-28,RX 9070 XT,Alternate,1199.0,"XFX Radeon RX 9070 XT Swift, Tarjeta gráfica",https://www.alternate.es/XFX/Radeon-RX-9070-XT-Swift-Tarjeta-gr%C3%A1fica/html/product/100117826
 2026-12-28,RX 9070 XT,Caseking,1139.0,"ASrock Radeon RX 9070 XT Steel Legend graphics card, 16384 MB GDDR6",https://www.caseking.de/en/asrock-radeon-rx-9070-xt-steel-legend-graphics-card-16384-mb-gddr6/GCAR-031.html
-2026-12-28,RX 9070 XT,Coolmod,1257.95,Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/
+2026-12-28,RX 9070 XT,Coolmod,1237.95,XFX Swift AMD Radeon RX 9070 XT Gaming White 16GB GDDR6,https://www.coolmod.com/xfx-swift-amd-radeon-rx-9070-xt-gaming-white-16gb-gddr6/
 2026-12-28,RX 9070 XT,Electropolis,1374.48,Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/
 2026-12-28,RX 9070 XT,Ibertrónica,1308.95,XFX RX 9070 XT Swift Ed. Gaming 16Gb GDDR6,https://www.ibertronica.es/xfx-rx-9070-xt-swift-ed-gaming-16gb-gddr6
 2026-12-28,RX 9070 XT,Informaticabarata.com,1072.13,Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6,https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/

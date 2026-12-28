@@ -1,5 +1,53 @@
 [
  {
+  "fecha": "2026-12-28",
+  "medio": "HardZone",
+  "idioma": "es",
+  "titulo": "Las nuevas tarjetas gráficas tendrán que esperar: ASUS rectifica su anuncio para el CES 2027",
+  "url": "https://hardzone.es/noticias/tarjetas-graficas/asus-rectifica-anuncio-tarjetas-graficas-ces-2027/",
+  "extracto": "El pasado 14 de diciembre , ASUS publicó un comunicado en el que afirmaba que durante el CES 2027 , que dará comienzo la próxima semana en Las Vegas, presentaría «… tarjetas gráficas de nueva generación…» un anuncio que a muchos nos hizo levantar una ceja ya que, sobre el papel, ninguno de los tres…"
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "TechPowerUp",
+  "idioma": "en",
+  "titulo": "(PR) ASRock Defines Tomorrow with Next-Generation Motherboards and Innovative PC Solutions at CES 2027",
+  "url": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027",
+  "extracto": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, will present its latest innovations at CES 2027. This year, ASRock will highlight its new generation of motherboards, featuring the upcoming Intel Z990…"
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "Tom's Hardware",
+  "idioma": "en",
+  "titulo": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions",
+  "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+  "extracto": "Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards."
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "Wccftech",
+  "idioma": "en",
+  "titulo": "NVIDIA GeForce RTX 5090 Prices Explode To ~$12,000 In South Korea As Chinese Smugglers Strip Coolers & Flood Shenzhen With Bare PCBs",
+  "url": "https://wccftech.com/nvidia-geforce-rtx-5090-prices-explode-12000-south-korea-smugglers/",
+  "extracto": "Stack enough financial incentives and even the strictest of export control regimes fail. Consider the latest anecdote out of Shenzhen, where South Korea-sourced NVIDIA GeForce RTX 5090 cards have been spotted in the wild, replete with a '3-year warranty' label in Korean. While there is no certainty…"
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "PC Games Hardware",
+  "idioma": "de",
+  "titulo": "CES 2027: Asus streicht Hinweis auf Grafikkarten der nächsten Generation",
+  "url": "https://www.pcgameshardware.de/CES-Consumer-Electronics-Show-Event-123240/News/CES-2027-Asus-ROG-neue-Grafikkarten-Nvidia-RTX-1563366/",
+  "extracto": "Mit seiner Ankündigung zur CES 2027 hatte Asus Hoffnungen auf eine neue Grafikkarten-Generation geweckt. Mittlerweile hat der Hersteller die entsprechende Pressemitteilung überarbeitet."
+ },
+ {
+  "fecha": "2026-12-28",
+  "medio": "PC Games Hardware",
+  "idioma": "de",
+  "titulo": "Moore Threads Lushan: Gaming-Grafikkarte soll 50-fache Raytracing-Leistung haben",
+  "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Moore-Threads-Lushan-Gaming-GPU-Hardware-Raytracing-1563352/",
+  "extracto": "Moore Threads stellt in dieser Woche seine neue Gaming-GPU Lushan vor und verspricht die 50-fache Raytracing-Leistung. Verglichen wird allerdings mit der MTT S80, einer GPU ohne Raytracing-Kerne. Preis, Speicher und Marktstart sind offen."
+ },
+ {
   "fecha": "2026-12-27",
   "medio": "TechPowerUp",
   "idioma": "en",
