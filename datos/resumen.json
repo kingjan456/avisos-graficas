@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T00:43+01:00",
+ "actualizado": "2026-12-28T02:32+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -420,7 +420,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 32,
+   "con_stock": 31,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -604,7 +604,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 106,
+   "con_stock": 103,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -864,7 +864,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 72,
+   "con_stock": 70,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1182,7 +1182,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 80,
+   "con_stock": 78,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1278,7 +1278,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 495,
+  "comparables": 497,
   "bajan": [],
   "suben": []
  },
@@ -1403,8 +1403,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 71,
-   "con_stock": 62,
+   "ofertas": 63,
+   "con_stock": 54,
    "errores": []
   },
   "Geeknetic": {
