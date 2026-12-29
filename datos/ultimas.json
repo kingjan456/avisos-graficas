@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-29T11:41+01:00",
+  "fecha": "2026-12-29T13:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-29T11:41+01:00",
+  "fecha": "2026-12-29T13:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -550,7 +550,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-29T11:41+01:00",
+  "fecha": "2026-12-29T13:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1911,7 +1911,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-29T11:41+01:00",
+  "fecha": "2026-12-29T13:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2134,18 +2134,6 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "INNO3D GeForce RTX 5080 X3 OC, 16384 MB GDDR7",
-    "precio": 1949.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-x3-oc-16384-mb-gddr7/GCI3-289.html"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Caseking",
-    "fuente": "Caseking",
-    "vendedor": "Caseking",
     "nombre": "Gigabyte GeForce RTX 5080 Gaming OC 16G, 16384 MB GDDR7",
     "precio": 2199.0,
     "stock": true,
@@ -2164,11 +2152,23 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-ichill-x3-16384-mb-gddr7/GCI3-323.html"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "Caseking",
+    "fuente": "Caseking",
+    "vendedor": "Caseking",
+    "nombre": "GIGABYTE AORUS GeForce RTX 5080 Infinity 16G Graphics Card, 16384 MB GDDR7",
+    "precio": 2399.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.caseking.de/en/gigabyte-aorus-geforce-rtx-5080-infinity-16g-graphics-card-16384-mb-gddr7/GCGB-610.html"
    }
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-29T11:41+01:00",
+  "fecha": "2026-12-29T13:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2367,6 +2367,18 @@
     "tienda": "RedComputer",
     "fuente": "RedComputer",
     "vendedor": "RedComputer",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC ICE SFF 16GB GDDR7 DLSS4",
+    "precio": 1557.9,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-19025.html"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "RedComputer",
+    "fuente": "RedComputer",
+    "vendedor": "RedComputer",
     "nombre": "MSI GeForce RTX 5070 Ti Ventus 3X OC 16GB GDDR7 DLSS4",
     "precio": 1597.9,
     "stock": true,
@@ -2385,18 +2397,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.redcomputer.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-19048.html"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "RedComputer",
-    "fuente": "RedComputer",
-    "vendedor": "RedComputer",
-    "nombre": "Inno3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
-    "precio": 1668.9,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.redcomputer.es/inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4-20119.html"
    },
    {
     "modelo": "RTX 5080",
@@ -2437,7 +2437,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-29T11:41+01:00",
+  "fecha": "2026-12-29T13:34+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2646,7 +2646,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-29T11:41+01:00",
+  "fecha": "2026-12-29T13:34+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",

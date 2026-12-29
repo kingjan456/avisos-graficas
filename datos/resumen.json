@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:41+01:00",
+ "actualizado": "2026-12-29T13:34+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -498,8 +498,8 @@
     },
     {
      "tienda": "RedComputer",
-     "precio": 1597.9,
-     "nombre": "MSI GeForce RTX 5070 Ti Ventus 3X OC 16GB GDDR7 DLSS4"
+     "precio": 1557.9,
+     "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC ICE SFF 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "PCBox / Beep",
@@ -865,7 +865,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 63,
+   "con_stock": 62,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -947,11 +947,6 @@
      "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
     },
     {
-     "tienda": "Caseking",
-     "precio": 1949.0,
-     "nombre": "INNO3D GeForce RTX 5080 X3 OC, 16384 MB GDDR7"
-    },
-    {
      "tienda": "Coolmod",
      "precio": 1999.95,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
@@ -985,6 +980,11 @@
      "tienda": "Life Informática",
      "precio": 2199.0,
      "nombre": "PNY GeForce RTX 5080 ARGB OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
+    },
+    {
+     "tienda": "Caseking",
+     "precio": 2199.0,
+     "nombre": "Gigabyte GeForce RTX 5080 Gaming OC 16G, 16384 MB GDDR7"
     },
     {
      "tienda": "Electropolis",
@@ -1309,15 +1309,6 @@
    },
    {
     "modelo": "RTX 5070",
-    "tienda": "RedComputer",
-    "nombre": "Gigabyte GeForce RTX 5070 Eagle OC 12GB GDDR7 DLSS4",
-    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-eagle-oc-12gb-gddr7-dlss4-19036.html",
-    "antes": 1032.9,
-    "ahora": 1144.9,
-    "pct": 0.10843256849646625
-   },
-   {
-    "modelo": "RTX 5070",
     "tienda": "Coolmod",
     "nombre": "Zotac Gaming GeForce RTX 5070 SOLID OC 12GB GDDR7 DLSS4",
     "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-solid-oc-12gb-gddr7-dlss4/",
@@ -1448,8 +1439,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 71,
-   "con_stock": 61,
+   "ofertas": 70,
+   "con_stock": 60,
    "errores": []
   },
   "Geeknetic": {
