@@ -1,5 +1,21 @@
 [
  {
+  "fecha": "2026-12-29",
+  "medio": "Wccftech",
+  "idioma": "en",
+  "titulo": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72 in Kimi K3.1 Pro",
+  "url": "https://wccftech.com/moore-threads-mtt-c256-super-node-mtt-s6000-gpu-faster-vs-nvidia-blackwell-kimi-k3/",
+  "extracto": "Moore Threads has launched its next-generation MTT S6000 GPU alongside various supercluster solutions to supercharge Chinese AI prowess. MTT S6000 Delivers Massive Leap Over MTT S5000 With 3x AI Compute Uplift; Moore Threads Challenges NVIDIA As China's Premier GPU Maker The MTT S6000 GPU is the…"
+ },
+ {
+  "fecha": "2026-12-29",
+  "medio": "Wccftech",
+  "idioma": "en",
+  "titulo": "Moore Threads Launches China’s Fastest Gaming GPU, MTT S180: 96 GB Memory, 7x Faster Than RTX 5080 In Local AI, & Rocks MTAGR Upscaling With Frame-Gen That…",
+  "url": "https://wccftech.com/moore-threads-launches-chinas-fastest-gaming-gpu-mtt-s180-96-gb-memory-7x-faster-than-rtx-5090/",
+  "extracto": "Moore Threads has finally introduced its next-gen Gaming GPU, the MTT S180, which tackles AI and Gaming workloads with 96 GB of memory. China's Fastest Gaming GPU Arrives In The Form of MTT S180, Features Huge Memory, Faster AI Performance & Enhanced Upscaling+Frame-Gen At MDC 2026, Moore Threads…"
+ },
+ {
   "fecha": "2026-12-28",
   "medio": "HardZone",
   "idioma": "es",
