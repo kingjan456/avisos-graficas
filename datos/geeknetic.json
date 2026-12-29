@@ -293,8 +293,8 @@
    }
   ]
  },
- "/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-28T17:08+01:00",
+ "/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/": {
+  "fecha": "2026-12-29T02:28+01:00",
   "desde": 1099.99,
   "ofertas": [
    {
@@ -302,36 +302,84 @@
     "tienda": "PcComponentes",
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6",
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
     "precio": 1099.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Neobyte",
+    "fuente": "Geeknetic",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1220.9,
+    "stock": true,
+    "envio": 5.9,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
    },
    {
     "modelo": "RX 9070 XT",
     "tienda": "Informaticabarata.com",
     "fuente": "Geeknetic",
     "vendedor": "Informaticabarata.com",
-    "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6",
-    "precio": 1209.86,
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1285.18,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
    },
    {
     "modelo": "RX 9070 XT",
     "tienda": "Coolmod",
     "fuente": "Geeknetic",
     "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6",
-    "precio": 1257.95,
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1288.95,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Caseking",
+    "fuente": "Geeknetic",
+    "vendedor": "Caseking",
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1317.2,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1324.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Pixmania",
+    "fuente": "Geeknetic",
+    "vendedor": "Pixmania",
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1552.09,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
    }
   ]
  },
@@ -737,39 +785,9 @@
    }
   ]
  },
- "/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/": {
-  "fecha": "2026-12-28T17:08+01:00",
-  "desde": 1543.0,
-  "ofertas": [
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Alternate",
-    "fuente": "Geeknetic",
-    "vendedor": "Alternate",
-    "nombre": "PNY GeForce RTX 5070 Ti OC",
-    "precio": 1543.0,
-    "stock": true,
-    "envio": 11.99,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Pixmania",
-    "fuente": "Geeknetic",
-    "vendedor": "Pixmania",
-    "nombre": "PNY GeForce RTX 5070 Ti OC",
-    "precio": 1614.99,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
-   }
-  ]
- },
  "/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-28T20:46+01:00",
-  "desde": 1568.99,
+  "fecha": "2026-12-29T02:28+01:00",
+  "desde": 1514.8,
   "ofertas": [
    {
     "modelo": "RTX 5070 Ti",
@@ -777,9 +795,9 @@
     "fuente": "Geeknetic",
     "vendedor": "Caseking",
     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1416.4,
-    "stock": false,
-    "envio": 0.0,
+    "precio": 1514.8,
+    "stock": true,
+    "envio": 5.2,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    },
@@ -837,9 +855,9 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1707.01,
+    "precio": 1756.88,
     "stock": true,
-    "envio": 4.99,
+    "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    },
@@ -861,11 +879,41 @@
     "fuente": "Geeknetic",
     "vendedor": "Senetic",
     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1903.5,
+    "precio": 1910.17,
     "stock": true,
     "envio": 10.7,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
+   }
+  ]
+ },
+ "/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/": {
+  "fecha": "2026-12-28T17:08+01:00",
+  "desde": 1543.0,
+  "ofertas": [
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Alternate",
+    "fuente": "Geeknetic",
+    "vendedor": "Alternate",
+    "nombre": "PNY GeForce RTX 5070 Ti OC",
+    "precio": 1543.0,
+    "stock": true,
+    "envio": 11.99,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Pixmania",
+    "fuente": "Geeknetic",
+    "vendedor": "Pixmania",
+    "nombre": "PNY GeForce RTX 5070 Ti OC",
+    "precio": 1614.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T00:34+01:00",
+ "actualizado": "2026-12-29T02:28+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -42,7 +42,7 @@
     "reacondicionado": true,
     "url": "https://www.alternate.es/PowerColor/Radeon-RX-9070-XT-Red-Devil-16GB-OC-Reacondicionado-Tarjeta-gr%C3%A1fica/html/product/100235162"
    },
-   "con_stock": 102,
+   "con_stock": 103,
    "chollo_60d": {
     "id": "2049448",
     "fecha": "2026-10-30T09:11+00:00",
@@ -155,8 +155,8 @@
     },
     {
      "tienda": "Coolmod",
-     "precio": 1257.95,
-     "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6"
+     "precio": 1263.95,
+     "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
     },
     {
      "tienda": "Ibertrónica",
@@ -175,8 +175,8 @@
     },
     {
      "tienda": "Pixmania",
-     "precio": 1621.99,
-     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
+     "precio": 1552.09,
+     "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD"
     }
    ],
    "ultimos_30_dias": {
@@ -548,7 +548,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 1903.5,
+     "precio": 1910.17,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     }
    ],
@@ -865,7 +865,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 68,
+   "con_stock": 67,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1184,7 +1184,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 80,
+   "con_stock": 78,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1281,7 +1281,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 485,
+  "comparables": 486,
   "bajan": [],
   "suben": []
  },
@@ -1406,13 +1406,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 73,
-   "con_stock": 63,
+   "ofertas": 70,
+   "con_stock": 60,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 186,
-   "con_stock": 167,
+   "ofertas": 190,
+   "con_stock": 170,
    "errores": [],
    "tiendas": [
     "Coolmod",
