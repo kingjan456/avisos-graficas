@@ -294,7 +294,7 @@
   ]
  },
  "/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/": {
-  "fecha": "2026-12-29T02:28+01:00",
+  "fecha": "2026-12-29T15:23+01:00",
   "desde": 1099.99,
   "ofertas": [
    {
@@ -327,7 +327,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Informaticabarata.com",
     "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
-    "precio": 1285.18,
+    "precio": 1287.33,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -363,7 +363,7 @@
     "fuente": "Geeknetic",
     "vendedor": "PowerPlanet",
     "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
-    "precio": 1324.95,
+    "precio": 1356.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -605,105 +605,57 @@
    }
   ]
  },
- "/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-29T11:41+01:00",
-  "desde": 995.69,
+ "/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/": {
+  "fecha": "2026-12-29T15:23+01:00",
+  "desde": 999.99,
   "ofertas": [
    {
     "modelo": "RX 9070",
-    "tienda": "Informaticabarata.com",
+    "tienda": "PcComponentes",
     "fuente": "Geeknetic",
-    "vendedor": "Informaticabarata.com",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 995.69,
+    "vendedor": "PcComponentes",
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
+    "precio": 999.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Alternate",
-    "fuente": "Geeknetic",
-    "vendedor": "Alternate",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1048.0,
-    "stock": true,
-    "envio": 11.99,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PowerPlanet",
-    "fuente": "Geeknetic",
-    "vendedor": "PowerPlanet",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1130.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Caseking",
-    "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1131.2,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/"
    },
    {
     "modelo": "RX 9070",
     "tienda": "Coolmod",
     "fuente": "Geeknetic",
     "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1204.95,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Senetic",
-    "fuente": "Geeknetic",
-    "vendedor": "Senetic",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1376.74,
-    "stock": true,
-    "envio": 10.65,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1501.0,
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
+    "precio": 1069.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
+    "precio": 1075.94,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/"
    },
    {
     "modelo": "RX 9070",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
-    "nombre": "Tarjeta Gráfica Asus Prime AMD Radeon RX 9070 OC 16GB GDDR6",
-    "precio": 1577.47,
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
+    "precio": 1275.27,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-prime-amd-radeon-rx-9070-oc-16gb-gddr6/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/"
    }
   ]
  },
@@ -798,7 +750,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-29T02:28+01:00",
+  "fecha": "2026-12-29T15:23+01:00",
   "desde": 1514.8,
   "ofertas": [
    {
@@ -822,18 +774,6 @@
     "precio": 1568.99,
     "stock": true,
     "envio": 5.9,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Alternate",
-    "fuente": "Geeknetic",
-    "vendedor": "Alternate",
-    "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1583.0,
-    "stock": true,
-    "envio": 11.99,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    },
@@ -879,7 +819,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Electropolis",
     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1799.54,
+    "precio": 1834.43,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -893,39 +833,9 @@
     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
     "precio": 1910.17,
     "stock": true,
-    "envio": 10.7,
+    "envio": 10.65,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
-   }
-  ]
- },
- "/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
-  "desde": 1543.0,
-  "ofertas": [
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Alternate",
-    "fuente": "Geeknetic",
-    "vendedor": "Alternate",
-    "nombre": "PNY GeForce RTX 5070 Ti OC",
-    "precio": 1543.0,
-    "stock": true,
-    "envio": 11.99,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Pixmania",
-    "fuente": "Geeknetic",
-    "vendedor": "Pixmania",
-    "nombre": "PNY GeForce RTX 5070 Ti OC",
-    "precio": 1614.99,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
    }
   ]
  },
@@ -971,93 +881,57 @@
    }
   ]
  },
- "/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/": {
-  "fecha": "2026-12-29T09:52+01:00",
-  "desde": 924.15,
+ "/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/": {
+  "fecha": "2026-12-29T15:23+01:00",
+  "desde": 1599.95,
   "ofertas": [
    {
-    "modelo": "RTX 5070",
-    "tienda": "Informaticabarata.com",
-    "fuente": "Geeknetic",
-    "vendedor": "Informaticabarata.com",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "precio": 924.15,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Caseking",
-    "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "precio": 978.7,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Neobyte",
-    "fuente": "Geeknetic",
-    "vendedor": "Neobyte",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "precio": 998.89,
-    "stock": true,
-    "envio": 5.9,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
-   },
-   {
-    "modelo": "RTX 5070",
+    "modelo": "RTX 5070 Ti",
     "tienda": "Coolmod",
     "fuente": "Geeknetic",
     "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "precio": 1007.95,
+    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1599.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
    },
    {
-    "modelo": "RTX 5070",
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Caseking",
+    "fuente": "Geeknetic",
+    "vendedor": "Caseking",
+    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1672.2,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
     "tienda": "PowerPlanet",
     "fuente": "Geeknetic",
     "vendedor": "PowerPlanet",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "precio": 1045.95,
-    "stock": true,
-    "envio": 2.95,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Pixmania",
-    "fuente": "Geeknetic",
-    "vendedor": "Pixmania",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "precio": 1202.46,
+    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1928.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
    },
    {
-    "modelo": "RTX 5070",
-    "tienda": "Senetic",
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Pixmania",
     "fuente": "Geeknetic",
-    "vendedor": "Senetic",
-    "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7",
-    "precio": 1507.13,
+    "vendedor": "Pixmania",
+    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 2353.93,
     "stock": true,
-    "envio": 10.7,
+    "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
    }
   ]
  },
@@ -1304,6 +1178,96 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12-gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
+   }
+  ]
+ },
+ "/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/": {
+  "fecha": "2026-12-29T15:23+01:00",
+  "desde": 942.04,
+  "ofertas": [
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Caseking",
+    "fuente": "Geeknetic",
+    "vendedor": "Caseking",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 688.5,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Informaticabarata.com",
+    "fuente": "Geeknetic",
+    "vendedor": "Informaticabarata.com",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 942.04,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "fuente": "Geeknetic",
+    "vendedor": "Neobyte",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 995.89,
+    "stock": true,
+    "envio": 5.9,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 1081.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Coolmod",
+    "fuente": "Geeknetic",
+    "vendedor": "Coolmod",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 1098.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Electropolis",
+    "fuente": "Geeknetic",
+    "vendedor": "Electropolis",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 1213.36,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Pixmania",
+    "fuente": "Geeknetic",
+    "vendedor": "Pixmania",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 1300.05,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
    }
   ]
  },
@@ -1835,6 +1799,72 @@
    }
   ]
  },
+ "/comparador-precios/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-gddr6-fsr-4/comprar/": {
+  "fecha": "2026-12-29T15:23+01:00",
+  "desde": 787.95,
+  "ofertas": [
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "XFX SWIFT AMD Radeon RX 9060 XT OC Triple Fan 16GB GDDR6 FSR 4",
+    "precio": 787.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "XFX SWIFT AMD Radeon RX 9060 XT OC Triple Fan 16GB GDDR6 FSR 4",
+    "precio": 799.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Electropolis",
+    "fuente": "Geeknetic",
+    "vendedor": "Electropolis",
+    "nombre": "XFX SWIFT AMD Radeon RX 9060 XT OC Triple Fan 16GB GDDR6 FSR 4",
+    "precio": 937.67,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Pixmania",
+    "fuente": "Geeknetic",
+    "vendedor": "Pixmania",
+    "nombre": "XFX SWIFT AMD Radeon RX 9060 XT OC Triple Fan 16GB GDDR6 FSR 4",
+    "precio": 949.75,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Coolmod",
+    "fuente": "Geeknetic",
+    "vendedor": "Coolmod",
+    "nombre": "XFX SWIFT AMD Radeon RX 9060 XT OC Triple Fan 16GB GDDR6 FSR 4",
+    "precio": 1274.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9060-xt-oc-triple-fan-16gb-gddr6-fsr-4/comprar/"
+   }
+  ]
+ },
  "/comparador-precios/tarjeta-grafica-sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/": {
   "fecha": "2026-12-29T06:14+01:00",
   "desde": 789.98,
@@ -1910,96 +1940,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
-   }
-  ]
- },
- "/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
-  "desde": 799.99,
-  "ofertas": [
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Caseking",
-    "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 639.3,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 799.99,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PowerPlanet",
-    "fuente": "Geeknetic",
-    "vendedor": "PowerPlanet",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1001.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Informaticabarata.com",
-    "fuente": "Geeknetic",
-    "vendedor": "Informaticabarata.com",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1012.6,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Alternate",
-    "fuente": "Geeknetic",
-    "vendedor": "Alternate",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1065.0,
-    "stock": true,
-    "envio": 11.99,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1128.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Pixmania",
-    "fuente": "Geeknetic",
-    "vendedor": "Pixmania",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1177.76,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
    }
   ]
  },
