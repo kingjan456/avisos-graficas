@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T08:02+01:00",
+ "actualizado": "2026-12-29T09:52+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -139,14 +139,14 @@
      "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
     },
     {
+     "tienda": "RedComputer",
+     "precio": 1178.9,
+     "nombre": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6"
+    },
+    {
      "tienda": "Neobyte",
      "precio": 1198.89,
      "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB - Tarjeta gráfica"
-    },
-    {
-     "tienda": "RedComputer",
-     "precio": 1198.89,
-     "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6"
     },
     {
      "tienda": "Alternate",
@@ -175,8 +175,8 @@
     },
     {
      "tienda": "Pixmania",
-     "precio": 1552.09,
-     "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD"
+     "precio": 1532.57,
+     "nombre": "ASRock Radeon RX 9070 XT Steel Legend Dark 16GB GDDR6 - Tarjeta gráfica"
     }
    ],
    "ultimos_30_dias": {
@@ -410,7 +410,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 37,
+   "con_stock": 38,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -599,7 +599,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 108,
+   "con_stock": 107,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -706,19 +706,19 @@
      "nombre": "Zotac GAMING GeForce RTX 5070 Twin Edge OC 12 GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
-     "tienda": "Pixmania",
-     "precio": 1144.21,
-     "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7"
-    },
-    {
      "tienda": "Ibertrónica",
      "precio": 1157.34,
      "nombre": "Gigabyte RTX 5070 WindForce OC SFF 12Gb GDDR7"
     },
     {
-     "tienda": "Electropolis",
-     "precio": 1166.7,
+     "tienda": "Pixmania",
+     "precio": 1202.46,
      "nombre": "Tarjeta Gráfica Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7"
+    },
+    {
+     "tienda": "Electropolis",
+     "precio": 1209.73,
+     "nombre": "Zotac GAMING GeForce RTX 5070 Twin Edge OC 12 GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
      "tienda": "Senetic",
@@ -1217,14 +1217,14 @@
      "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4"
     },
     {
-     "tienda": "Life Informática",
-     "precio": 899.0,
-     "nombre": "Asus GeForce RTX 5060 Ti Dual OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
-    },
-    {
      "tienda": "Alternate",
      "precio": 903.0,
      "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica"
+    },
+    {
+     "tienda": "Life Informática",
+     "precio": 903.04,
+     "nombre": "Asus GeForce RTX 5060 Ti Dual OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
     },
     {
      "tienda": "PowerPlanet",
@@ -1272,7 +1272,26 @@
  ],
  "novedades_desde_ayer": {
   "comparables": 563,
-  "bajan": [],
+  "bajan": [
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Coolmod",
+    "nombre": "PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc-triple-fan-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/",
+    "antes": 1942.95,
+    "ahora": 1659.95,
+    "pct": -0.14565480326307934
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "RedComputer",
+    "nombre": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6",
+    "url": "https://www.redcomputer.es/asus-prime-radeon-rx-9070-xt-oc-edition-16gb-gddr6-19963.html",
+    "antes": 1258.9,
+    "ahora": 1178.9,
+    "pct": -0.06354754150448803
+   }
+  ],
   "suben": [
    {
     "modelo": "RTX 5070",
@@ -1411,8 +1430,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 189,
-   "con_stock": 169,
+   "ofertas": 186,
+   "con_stock": 166,
    "errores": [],
    "tiendas": [
     "Coolmod",
