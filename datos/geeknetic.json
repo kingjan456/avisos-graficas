@@ -384,7 +384,7 @@
   ]
  },
  "/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T19:01+01:00",
   "desde": 929.99,
   "ofertas": [
    {
@@ -450,7 +450,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T19:01+01:00",
   "desde": 929.99,
   "ofertas": [
    {
@@ -474,6 +474,18 @@
     "precio": 998.99,
     "stock": true,
     "envio": 5.9,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "PCBox / Beep",
+    "fuente": "Geeknetic",
+    "vendedor": "PCBox / Beep",
+    "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
+    "precio": 1043.4,
+    "stock": true,
+    "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/"
    },
@@ -839,99 +851,135 @@
    }
   ]
  },
- "/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/": {
-  "fecha": "2026-12-29T11:41+01:00",
-  "desde": 1599.95,
+ "/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/": {
+  "fecha": "2026-12-29T19:01+01:00",
+  "desde": 1543.0,
   "ofertas": [
    {
     "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
+    "tienda": "Alternate",
     "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 1599.95,
+    "vendedor": "Alternate",
+    "nombre": "PNY GeForce RTX 5070 Ti OC",
+    "precio": 1543.0,
     "stock": true,
-    "envio": 0.0,
+    "envio": 11.99,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Caseking",
-    "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 1672.2,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "ASUS PRIME GeForce RTX 5070 Ti OC 16GB GDDR7",
-    "precio": 1947.93,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7/comprar/"
-   }
-  ]
- },
- "/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/": {
-  "fecha": "2026-12-29T15:23+01:00",
-  "desde": 1599.95,
-  "ofertas": [
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
-    "precio": 1599.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Caseking",
-    "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
-    "precio": 1672.2,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "PowerPlanet",
-    "fuente": "Geeknetic",
-    "vendedor": "PowerPlanet",
-    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
-    "precio": 1928.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
    },
    {
     "modelo": "RTX 5070 Ti",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
-    "nombre": "Asus GeForce RTX 5070 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
-    "precio": 2353.93,
+    "nombre": "PNY GeForce RTX 5070 Ti OC",
+    "precio": 1614.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asus-geforce-rtx-5070-ti-prime-oc-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
+   }
+  ]
+ },
+ "/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/": {
+  "fecha": "2026-12-29T19:01+01:00",
+  "desde": 1557.9,
+  "ofertas": [
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Neobyte",
+    "fuente": "Geeknetic",
+    "vendedor": "Neobyte",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1557.9,
+    "stock": true,
+    "envio": 5.9,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "PowerPlanet",
+    "fuente": "Geeknetic",
+    "vendedor": "PowerPlanet",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1601.96,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Informaticabarata.com",
+    "fuente": "Geeknetic",
+    "vendedor": "Informaticabarata.com",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1721.97,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1749.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Caseking",
+    "fuente": "Geeknetic",
+    "vendedor": "Caseking",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1769.7,
+    "stock": true,
+    "envio": 5.2,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Pixmania",
+    "fuente": "Geeknetic",
+    "vendedor": "Pixmania",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 1794.19,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Senetic",
+    "fuente": "Geeknetic",
+    "vendedor": "Senetic",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 2055.79,
+    "stock": true,
+    "envio": 12.71,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Coolmod",
+    "fuente": "Geeknetic",
+    "vendedor": "Coolmod",
+    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
+    "precio": 2274.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
    }
   ]
  },
@@ -1272,7 +1320,7 @@
   ]
  },
  "/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T19:01+01:00",
   "desde": 1899.99,
   "ofertas": [
    {
@@ -1365,7 +1413,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Electropolis",
     "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 2436.97,
+    "precio": 2408.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1377,9 +1425,9 @@
     "fuente": "Geeknetic",
     "vendedor": "Senetic",
     "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 2470.65,
+    "precio": 2422.21,
     "stock": true,
-    "envio": 10.7,
+    "envio": 10.65,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
@@ -1389,7 +1437,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 2477.05,
+    "precio": 2839.06,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1464,8 +1512,8 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
-  "desde": 1947.99,
+  "fecha": "2026-12-29T19:01+01:00",
+  "desde": 1937.99,
   "ofertas": [
    {
     "modelo": "RTX 5080",
@@ -1473,7 +1521,7 @@
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 1947.99,
+    "precio": 1937.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1493,18 +1541,6 @@
    },
    {
     "modelo": "RTX 5080",
-    "tienda": "Alternate",
-    "fuente": "Geeknetic",
-    "vendedor": "Alternate",
-    "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2066.0,
-    "stock": true,
-    "envio": 11.99,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
     "tienda": "Neobyte",
     "fuente": "Geeknetic",
     "vendedor": "Neobyte",
@@ -1512,6 +1548,18 @@
     "precio": 2099.0,
     "stock": true,
     "envio": 5.9,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
+    "precio": 2106.95,
+    "stock": true,
+    "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
    },
@@ -1529,24 +1577,24 @@
    },
    {
     "modelo": "RTX 5080",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2117.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
     "tienda": "Caseking",
     "fuente": "Geeknetic",
     "vendedor": "Caseking",
     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
     "precio": 2169.0,
     "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "PCBox / Beep",
+    "fuente": "Geeknetic",
+    "vendedor": "PCBox / Beep",
+    "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
+    "precio": 2169.89,
+    "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
@@ -1569,7 +1617,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Electropolis",
     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2436.97,
+    "precio": 2408.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1581,7 +1629,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2514.07,
+    "precio": 2521.97,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1593,9 +1641,9 @@
     "fuente": "Geeknetic",
     "vendedor": "Senetic",
     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2626.8,
+    "precio": 2625.25,
     "stock": true,
-    "envio": 10.7,
+    "envio": 10.65,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
    }
@@ -1620,7 +1668,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T19:01+01:00",
   "desde": 749.99,
   "ofertas": [
    {
@@ -1673,6 +1721,18 @@
    },
    {
     "modelo": "RX 9060 XT 16GB",
+    "tienda": "PCBox / Beep",
+    "fuente": "Geeknetic",
+    "vendedor": "PCBox / Beep",
+    "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI",
+    "precio": 896.44,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
     "tienda": "Neobyte",
     "fuente": "Geeknetic",
     "vendedor": "Neobyte",
@@ -1701,7 +1761,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI",
-    "precio": 1207.48,
+    "precio": 1220.94,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1710,7 +1770,7 @@
   ]
  },
  "/comparador-precios/90yv0lf1-m0na00/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T19:01+01:00",
   "desde": 781.99,
   "ofertas": [
    {
@@ -1791,7 +1851,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition",
-    "precio": 1332.13,
+    "precio": 1332.1,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1866,7 +1926,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T19:01+01:00",
   "desde": 789.98,
   "ofertas": [
    {
@@ -1935,7 +1995,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica Sapphire Pulse AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 1090.7,
+    "precio": 1090.2,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,

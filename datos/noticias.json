@@ -16,6 +16,62 @@
   "extracto": "Moore Threads has finally introduced its next-gen Gaming GPU, the MTT S180, which tackles AI and Gaming workloads with 96 GB of memory. China's Fastest Gaming GPU Arrives In The Form of MTT S180, Features Huge Memory, Faster AI Performance & Enhanced Upscaling+Frame-Gen At MDC 2026, Moore Threads…"
  },
  {
+  "fecha": "2026-12-29",
+  "medio": "El Chapuzas Informático",
+  "idioma": "es",
+  "titulo": "NVIDIA está vendiendo las RTX 5070 con la GPU de las RTX 5080: mejores temperaturas, mayor capacidad de overclocking y ¿núcleos CUDA desbloqueables?",
+  "url": "https://elchapuzasinformatico.com/2026/12/nvidia-rtx-5070-gpu-gb203-temperaturas-overclocking-shaders-desbloqueables/",
+  "extracto": "Cuando compramos una tarjeta gráfica esperamos que esta cuente con las especificaciones anunciadas por el fabricante, pero ¿y si por el mismo precio nos llevamos una GPU de gama superior con ciertas limitaciones? Esto es precisamente lo que está ocurriendo con las NVIDIA RTX 5070, y es que los de…"
+ },
+ {
+  "fecha": "2026-12-29",
+  "medio": "El Chapuzas Informático",
+  "idioma": "es",
+  "titulo": "ASRock presenta 12 placas base Z990 para Intel Nova Lake-S: cinco modelos Taichi y una nueva distribución de los SSD M.2 para alejarlos del calor de la GPU",
+  "url": "https://elchapuzasinformatico.com/2026/12/asrock-placas-base-z990-intel-nova-lake-s-modelos/",
+  "extracto": "A falta de unos días para que arranque el CES 2027, ASRock ha decidido desvelar buena parte de su arsenal de placas base para los nuevos procesadores de Intel. En concreto, hablamos de un total de 12 placas base con el chipset Z990, de las cuales cinco pertenecen a la familia Taichi, la más…"
+ },
+ {
+  "fecha": "2026-12-29",
+  "medio": "MuyComputer",
+  "idioma": "es",
+  "titulo": "Moore Threads lanza una tarjeta gráfica para gaming con 96 GB de memoria gráfica y presenta rival para NVIDIA DLSS",
+  "url": "https://www.muycomputer.com/2026/12/29/moore-threads-lanza-una-tarjeta-grafica-para-gaming-con-96-gb-de-memoria-grafica-y-presenta-rival-para-nvidia-dlss/",
+  "extracto": "Estoy seguro de que a muchos de nuestros lectores les sonará el nombre Moore Threads. Esta empresa China lleva tiempo luchando por mejorar su posición en el mercado de las tarjetas gráficas, un sector muy competitivo que además se ha vuelto más complicado con la llegada de tecnologías aplicadas a…"
+ },
+ {
+  "fecha": "2026-12-29",
+  "medio": "TechPowerUp",
+  "idioma": "en",
+  "titulo": "Intel \"Explorer Island\" Data Center GPU Reportedly Jumps to Xe5, Could Arrive in 2028",
+  "url": "https://www.techpowerup.com/356229/intel-explorer-island-data-center-gpu-reportedly-jumps-to-xe5-could-arrive-in-2028",
+  "extracto": "According to information from leaker Jaykihn, Intel's GPU IP roadmap suggests that the company's data center GPUs might skip from Xe3P directly to Xe5. Reportedly, the company is working on \"Explorer Island,\" an accelerator using the new architecture and built using 18A-P node, which could launch…"
+ },
+ {
+  "fecha": "2026-12-29",
+  "medio": "Tom's Hardware",
+  "idioma": "en",
+  "titulo": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
+  "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+  "extracto": "Thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, and memory from machines on the factory floor."
+ },
+ {
+  "fecha": "2026-12-29",
+  "medio": "Tom's Hardware",
+  "idioma": "en",
+  "titulo": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000",
+  "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
+  "extracto": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route."
+ },
+ {
+  "fecha": "2026-12-29",
+  "medio": "PC Games Hardware",
+  "idioma": "de",
+  "titulo": "Moore Threads MTT S180: Gaming-Grafikkarte mit 96 GiB und Raytracing vorgestellt",
+  "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Moore-Threads-MTT-S180-Gaming-Grafikkarte-96-GiB-VRAM-1563470/",
+  "extracto": "Auf seiner hauseigenen MUSA Developer Conference 2026 in Peking hat Moore Threads die MTT S180 präsentiert. Diese bietet sechsmal so viel Speicher wie eine Geforce RTX 5080. Preis, Termin und Spiele-Benchmarks nennt der Hersteller nicht."
+ },
+ {
   "fecha": "2026-12-28",
   "medio": "HardZone",
   "idioma": "es",
@@ -67,7 +123,7 @@
   "fecha": "2026-12-28",
   "medio": "Tom's Hardware",
   "idioma": "en",
-  "titulo": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
+  "titulo": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, sensibly priced",
   "url": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
   "extracto": "Cooler Master scales its fourth-generation MWE Gold up to 1000W, keeping GPU Shield and the compact 140 mm chassis while adding Cybenetics Platinum certification at a sensible price."
  },
