@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:52+01:00",
+ "actualizado": "2026-12-29T22:41+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -42,7 +42,7 @@
     "reacondicionado": true,
     "url": "https://www.alternate.es/PowerColor/Radeon-RX-9070-XT-Red-Devil-16GB-OC-Reacondicionado-Tarjeta-gr%C3%A1fica/html/product/100235162"
    },
-   "con_stock": 106,
+   "con_stock": 105,
    "chollo_60d": {
     "id": "2049448",
     "fecha": "2026-10-30T09:11+00:00",
@@ -134,11 +134,6 @@
      "nombre": "ASrock Radeon RX 9070 XT Steel Legend graphics card, 16384 MB GDDR6"
     },
     {
-     "tienda": "PowerPlanet",
-     "precio": 1154.95,
-     "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
-    },
-    {
      "tienda": "RedComputer",
      "precio": 1178.9,
      "nombre": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6"
@@ -152,6 +147,11 @@
      "tienda": "Alternate",
      "precio": 1199.0,
      "nombre": "XFX Radeon RX 9070 XT Swift, Tarjeta gráfica"
+    },
+    {
+     "tienda": "PowerPlanet",
+     "precio": 1241.94,
+     "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
     },
     {
      "tienda": "Coolmod",
@@ -855,7 +855,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 62,
+   "con_stock": 64,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -957,6 +957,11 @@
      "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7"
     },
     {
+     "tienda": "Alternate",
+     "precio": 2097.0,
+     "nombre": "INNO3D GeForce RTX 5080 X3 OC WHITE, Tarjeta gráfica"
+    },
+    {
      "tienda": "Life Informática",
      "precio": 2099.0,
      "nombre": "PNY GeForce RTX 5080 ARGB OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
@@ -965,11 +970,6 @@
      "tienda": "Pixmania",
      "precio": 2101.57,
      "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
-    },
-    {
-     "tienda": "Alternate",
-     "precio": 2106.0,
-     "nombre": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Tarjeta gráfica"
     },
     {
      "tienda": "PCBox / Beep",
@@ -1253,8 +1253,8 @@
     },
     {
      "tienda": "Coolmod",
-     "precio": 1002.94,
-     "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
+     "precio": 998.95,
+     "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
      "tienda": "Electropolis",
@@ -1326,6 +1326,15 @@
     "pct": 0.21749429669677178
    },
    {
+    "modelo": "RX 9070 XT",
+    "tienda": "PcComponentes",
+    "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6",
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/",
+    "antes": 1100.99,
+    "ahora": 1329.0,
+    "pct": 0.2070954322927547
+   },
+   {
     "modelo": "RTX 5070",
     "tienda": "Coolmod",
     "nombre": "Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB GDDR7 DLSS4",
@@ -1342,15 +1351,6 @@
     "antes": 1032.9,
     "ahora": 1144.9,
     "pct": 0.10843256849646625
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Coolmod",
-    "nombre": "Zotac Gaming GeForce RTX 5070 SOLID OC 12GB GDDR7 DLSS4",
-    "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-solid-oc-12gb-gddr7-dlss4/",
-    "antes": 999.95,
-    "ahora": 1090.95,
-    "pct": 0.09100455022751137
    }
   ]
  },
@@ -1451,7 +1451,7 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 82,
+   "con_stock": 83,
    "errores": []
   },
   "Neobyte": {
@@ -1475,13 +1475,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 70,
-   "con_stock": 61,
+   "ofertas": 71,
+   "con_stock": 62,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 184,
-   "con_stock": 167,
+   "ofertas": 185,
+   "con_stock": 168,
    "errores": [],
    "tiendas": [
     "Coolmod",
