@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T06:14+01:00",
+ "actualizado": "2026-12-29T08:02+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -42,7 +42,7 @@
     "reacondicionado": true,
     "url": "https://www.alternate.es/PowerColor/Radeon-RX-9070-XT-Red-Devil-16GB-OC-Reacondicionado-Tarjeta-gr%C3%A1fica/html/product/100235162"
    },
-   "con_stock": 104,
+   "con_stock": 105,
    "chollo_60d": {
     "id": "2049448",
     "fecha": "2026-10-30T09:11+00:00",
@@ -354,7 +354,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 1253.17,
+     "precio": 1304.51,
      "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4"
     }
    ],
@@ -410,7 +410,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 36,
+   "con_stock": 37,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -1271,7 +1271,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 562,
+  "comparables": 563,
   "bajan": [],
   "suben": [
    {
@@ -1401,8 +1401,8 @@
    "errores": []
   },
   "Ibertrónica": {
-   "ofertas": 76,
-   "con_stock": 76,
+   "ofertas": 78,
+   "con_stock": 78,
    "errores": []
   },
   "Caseking": {

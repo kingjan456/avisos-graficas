@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T08:02+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T08:02+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -550,7 +550,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T08:02+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1273,18 +1273,6 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/"
    },
    {
-    "modelo": "RX 9070",
-    "tienda": "Senetic",
-    "fuente": "Geeknetic",
-    "vendedor": "Senetic",
-    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
-    "precio": 1253.17,
-    "stock": true,
-    "envio": 10.7,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
-   },
-   {
     "modelo": "RTX 5060 Ti 16GB",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
@@ -1343,6 +1331,18 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Senetic",
+    "fuente": "Geeknetic",
+    "vendedor": "Senetic",
+    "nombre": "ASRock Challenger AMD Radeon RX 9070 16GB GDDR6 FSR 4",
+    "precio": 1304.51,
+    "stock": true,
+    "envio": 10.7,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/asrock-challenger-amd-radeon-rx-9070-16gb-gddr6-fsr-4/comprar/"
    },
    {
     "modelo": "RX 9070",
@@ -1923,7 +1923,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T08:02+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2180,7 +2180,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T08:02+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2449,7 +2449,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T08:02+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2658,7 +2658,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-29T06:14+01:00",
+  "fecha": "2026-12-29T08:02+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2851,6 +2851,18 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.ibertronica.es/gigabyte-rtx-5070-ti-gaming-oc-16gb-gddr7"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Ibertrónica",
+    "fuente": "Ibertrónica",
+    "vendedor": "Ibertrónica",
+    "nombre": "PNY RTX 5070 Ti OC 16Gb GDDR7",
+    "precio": 1829.18,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.ibertronica.es/pny-rtx-5070-ti-oc-16gb-gddr7"
    }
   ]
  },
