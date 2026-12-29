@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-29T15:23+01:00",
+  "fecha": "2026-12-29T17:12+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -79,6 +79,18 @@
     "tienda": "Alternate",
     "fuente": "Alternate",
     "vendedor": "Alternate",
+    "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica",
+    "precio": 903.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100124310"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Alternate",
+    "fuente": "Alternate",
+    "vendedor": "Alternate",
     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica",
     "precio": 923.0,
     "stock": true,
@@ -97,18 +109,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.alternate.es/PNY/GeForce-RTX-5060-Ti-ARGB-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100183089"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "Alternate",
-    "fuente": "Alternate",
-    "vendedor": "Alternate",
-    "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X3 OC 16GB, Tarjeta gráfica",
-    "precio": 928.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5060-Ti-TWIN-X3-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100128152"
    },
    {
     "modelo": "RTX 5070",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-29T15:23+01:00",
+  "fecha": "2026-12-29T17:12+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -440,6 +440,18 @@
     "url": "https://www.neobyte.es/asus-prime-rx-9070-gre-oc-edition-12gb-gddr6-tarjeta-grafica-37950.html"
    },
    {
+    "modelo": "RX 9070",
+    "tienda": "Neobyte",
+    "fuente": "Neobyte",
+    "vendedor": "Neobyte",
+    "nombre": "Asus Prime Radeon RX 9070 OC Edition 16GB GDDR6 - Tarjeta gráfica",
+    "precio": 1098.9,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.neobyte.es/asus-prime-radeon-rx-9070-oc-edition-16gb-gddr6-tarjeta-grafica-27740.html"
+   },
+   {
     "modelo": "RX 9070 XT",
     "tienda": "Neobyte",
     "fuente": "Neobyte",
@@ -550,7 +562,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-29T15:23+01:00",
+  "fecha": "2026-12-29T17:12+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1899,7 +1911,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-29T15:23+01:00",
+  "fecha": "2026-12-29T17:12+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2146,17 +2158,17 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "GIGABYTE AORUS GeForce RTX 5080 Infinity 16G Graphics Card, 16384 MB GDDR7",
-    "precio": 2399.0,
+    "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7",
+    "precio": 2299.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.caseking.de/en/gigabyte-aorus-geforce-rtx-5080-infinity-16g-graphics-card-16384-mb-gddr7/GCGB-610.html"
+    "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5080-ichill-x3-16384-mb-gddr7/GCI3-323.html"
    }
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-29T15:23+01:00",
+  "fecha": "2026-12-29T17:12+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2315,6 +2327,18 @@
     "url": "https://www.redcomputer.es/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6-18953.html"
    },
    {
+    "modelo": "RX 9070",
+    "tienda": "RedComputer",
+    "fuente": "RedComputer",
+    "vendedor": "RedComputer",
+    "nombre": "Asus Prime Radeon RX 9070 OC Edition 16GB GDDR6",
+    "precio": 1098.9,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.redcomputer.es/asus-prime-radeon-rx-9070-oc-edition-16gb-gddr6-19968.html"
+   },
+   {
     "modelo": "RX 9070 XT",
     "tienda": "RedComputer",
     "fuente": "RedComputer",
@@ -2425,7 +2449,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-29T15:23+01:00",
+  "fecha": "2026-12-29T17:12+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2634,7 +2658,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-29T15:23+01:00",
+  "fecha": "2026-12-29T17:12+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",

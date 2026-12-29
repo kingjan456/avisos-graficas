@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T15:23+01:00",
+ "actualizado": "2026-12-29T17:12+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -231,7 +231,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 36,
+   "con_stock": 38,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -850,7 +850,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 60,
+   "con_stock": 63,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1169,7 +1169,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 80,
+   "con_stock": 81,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1212,14 +1212,14 @@
      "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4"
     },
     {
+     "tienda": "Alternate",
+     "precio": 903.0,
+     "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica"
+    },
+    {
      "tienda": "Life Informática",
      "precio": 903.04,
      "nombre": "Asus GeForce RTX 5060 Ti Dual OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
-    },
-    {
-     "tienda": "Alternate",
-     "precio": 923.0,
-     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica"
     },
     {
      "tienda": "PowerPlanet",
@@ -1405,17 +1405,17 @@
   },
   "Alternate": {
    "ofertas": 116,
-   "con_stock": 83,
+   "con_stock": 84,
    "errores": []
   },
   "Neobyte": {
-   "ofertas": 53,
-   "con_stock": 48,
+   "ofertas": 54,
+   "con_stock": 49,
    "errores": []
   },
   "RedComputer": {
-   "ofertas": 67,
-   "con_stock": 65,
+   "ofertas": 68,
+   "con_stock": 68,
    "errores": []
   },
   "Life Informática": {
@@ -1429,8 +1429,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 70,
-   "con_stock": 60,
+   "ofertas": 71,
+   "con_stock": 61,
    "errores": []
   },
   "Geeknetic": {
