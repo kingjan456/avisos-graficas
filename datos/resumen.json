@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:10+01:00",
+ "actualizado": "2026-12-30T22:58+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -1152,7 +1152,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 79,
+   "con_stock": 78,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1195,14 +1195,14 @@
      "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4"
     },
     {
-     "tienda": "Alternate",
-     "precio": 903.0,
-     "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica"
-    },
-    {
      "tienda": "Life Informática",
      "precio": 903.04,
      "nombre": "Asus GeForce RTX 5060 Ti Dual OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
+    },
+    {
+     "tienda": "Alternate",
+     "precio": 923.0,
+     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica"
     },
     {
      "tienda": "PowerPlanet",
@@ -1398,7 +1398,7 @@
   },
   "Alternate": {
    "ofertas": 115,
-   "con_stock": 79,
+   "con_stock": 78,
    "errores": []
   },
   "Neobyte": {
