@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T08:02+01:00",
+ "actualizado": "2026-12-30T09:50+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -122,8 +122,8 @@
     },
     {
      "tienda": "RedComputer",
-     "precio": 1178.9,
-     "nombre": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6"
+     "precio": 1144.9,
+     "nombre": "PowerColor Radeon Hellhound RX 9070 XT 16GB GDDR6"
     },
     {
      "tienda": "Neobyte",
@@ -833,7 +833,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 64,
+   "con_stock": 63,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1252,7 +1252,17 @@
  ],
  "novedades_desde_ayer": {
   "comparables": 571,
-  "bajan": [],
+  "bajan": [
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "RedComputer",
+    "nombre": "PowerColor Radeon Hellhound RX 9070 XT 16GB GDDR6",
+    "url": "https://www.redcomputer.es/powercolor-radeon-hellhound-rx-9070-xt-16gb-gddr6-21879.html",
+    "antes": 1392.9,
+    "ahora": 1144.9,
+    "pct": -0.17804580371885992
+   }
+  ],
   "suben": [
    {
     "modelo": "RTX 5080",
@@ -1386,8 +1396,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 68,
-   "con_stock": 58,
+   "ofertas": 67,
+   "con_stock": 57,
    "errores": []
   },
   "Geeknetic": {

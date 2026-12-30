@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-30T08:02+01:00",
+  "fecha": "2026-12-30T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-30T08:02+01:00",
+  "fecha": "2026-12-30T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -562,7 +562,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-30T08:02+01:00",
+  "fecha": "2026-12-30T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1911,7 +1911,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-30T08:02+01:00",
+  "fecha": "2026-12-30T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2156,7 +2156,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-30T08:02+01:00",
+  "fecha": "2026-12-30T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2331,6 +2331,18 @@
     "tienda": "RedComputer",
     "fuente": "RedComputer",
     "vendedor": "RedComputer",
+    "nombre": "PowerColor Radeon Hellhound RX 9070 XT 16GB GDDR6",
+    "precio": 1144.9,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.redcomputer.es/powercolor-radeon-hellhound-rx-9070-xt-16gb-gddr6-21879.html"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "RedComputer",
+    "fuente": "RedComputer",
+    "vendedor": "RedComputer",
     "nombre": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6",
     "precio": 1178.9,
     "stock": true,
@@ -2349,18 +2361,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.redcomputer.es/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-18952.html"
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "RedComputer",
-    "fuente": "RedComputer",
-    "vendedor": "RedComputer",
-    "nombre": "XFX Mercury AMD Radeon RX 9070 XT OC RGB 16GB GDDR6",
-    "precio": 1199.9,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.redcomputer.es/xfx-mercury-amd-radeon-rx-9070-xt-oc-rgb-16gb-gddr6-33767.html"
    },
    {
     "modelo": "RTX 5070 Ti",
@@ -2437,7 +2437,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-30T08:02+01:00",
+  "fecha": "2026-12-30T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2646,7 +2646,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-30T08:02+01:00",
+  "fecha": "2026-12-30T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
