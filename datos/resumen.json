@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T06:06+01:00",
+ "actualizado": "2026-12-30T07:54+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -218,7 +218,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 38,
+   "con_stock": 37,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -298,11 +298,6 @@
      "tienda": "RedComputer",
      "precio": 1022.9,
      "nombre": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
-    },
-    {
-     "tienda": "PCBox / Beep",
-     "precio": 1043.4,
-     "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
     },
     {
      "tienda": "Alternate",
@@ -484,11 +479,6 @@
      "nombre": "PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
     },
     {
-     "tienda": "Caseking",
-     "precio": 1599.0,
-     "nombre": "INNO3D GeForce RTX 5070 Ti X3 OC, 16384 MB GDDR7"
-    },
-    {
      "tienda": "Coolmod",
      "precio": 1599.95,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
@@ -507,6 +497,11 @@
      "tienda": "Life Informática",
      "precio": 1630.36,
      "nombre": "Palit GeForce RTX5070 TI GamingPro-S 16GB GD7 | Gráfica"
+    },
+    {
+     "tienda": "Caseking",
+     "precio": 1699.0,
+     "nombre": "ZOTAC GAMING GeForce RTX 5070 Ti Solid SFF OC, 16384 MB GDDR7"
     },
     {
      "tienda": "PcComponentes",
@@ -581,7 +576,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 106,
+   "con_stock": 105,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -838,7 +833,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 66,
+   "con_stock": 64,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -955,11 +950,6 @@
      "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
     },
     {
-     "tienda": "PCBox / Beep",
-     "precio": 2169.89,
-     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4"
-    },
-    {
      "tienda": "PowerPlanet",
      "precio": 2172.95,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
@@ -971,7 +961,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 2422.21,
+     "precio": 2421.63,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     }
    ],
@@ -1261,7 +1251,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 570,
+  "comparables": 571,
   "bajan": [],
   "suben": [
    {
@@ -1391,18 +1381,18 @@
    "errores": []
   },
   "Ibertrónica": {
-   "ofertas": 77,
-   "con_stock": 77,
+   "ofertas": 78,
+   "con_stock": 78,
    "errores": []
   },
   "Caseking": {
-   "ofertas": 71,
-   "con_stock": 61,
+   "ofertas": 68,
+   "con_stock": 58,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 180,
-   "con_stock": 163,
+   "ofertas": 173,
+   "con_stock": 156,
    "errores": [],
    "tiendas": [
     "Coolmod",
