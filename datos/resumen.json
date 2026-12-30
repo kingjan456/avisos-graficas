@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T19:07+01:00",
+ "actualizado": "2026-12-30T21:10+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -207,7 +207,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 37,
+   "con_stock": 36,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -289,6 +289,11 @@
      "nombre": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
     },
     {
+     "tienda": "PCBox / Beep",
+     "precio": 1043.4,
+     "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
+    },
+    {
      "tienda": "Alternate",
      "precio": 1048.0,
      "nombre": "ASUS ASUS Radeon RX 9070 PRIME GAMING OC, Tarjeta gráfica"
@@ -320,8 +325,8 @@
     },
     {
      "tienda": "Electropolis",
-     "precio": 1168.33,
-     "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
+     "precio": 1531.18,
+     "nombre": "Sapphire NITRO+ AMD Radeon RX 9070 Gaming OC 16GB GDDR6 FSR 4"
     }
    ],
    "ultimos_30_dias": {
@@ -822,7 +827,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 59,
+   "con_stock": 60,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -935,8 +940,13 @@
     },
     {
      "tienda": "PowerPlanet",
-     "precio": 2172.95,
+     "precio": 2158.95,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
+    },
+    {
+     "tienda": "PCBox / Beep",
+     "precio": 2169.89,
+     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "Caseking",
@@ -950,7 +960,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 2421.63,
+     "precio": 2433.61,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     }
    ],
@@ -1091,7 +1101,7 @@
     },
     {
      "tienda": "PCBox / Beep",
-     "precio": 896.44,
+     "precio": 900.42,
      "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI"
     },
     {
@@ -1417,8 +1427,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 184,
-   "con_stock": 166,
+   "ofertas": 190,
+   "con_stock": 171,
    "errores": [],
    "tiendas": [
     "Coolmod",
