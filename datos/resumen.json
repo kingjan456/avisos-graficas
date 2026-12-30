@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:18+01:00",
+ "actualizado": "2026-12-30T19:07+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -31,7 +31,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 102,
+   "con_stock": 103,
    "chollo_60d": null,
    "chollo_anio": {
     "id": "1904622",
@@ -131,13 +131,13 @@
     },
     {
      "tienda": "Coolmod",
-     "precio": 1257.95,
-     "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6"
+     "precio": 1263.95,
+     "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1364.95,
-     "nombre": "PowerColor RX 9070 XT Reaper 16Gb GDDR6"
+     "precio": 1328.04,
+     "nombre": "PowerColor RX 9070 XT 16GB Hellhound 16Gb GDDR6"
     },
     {
      "tienda": "Electropolis",
@@ -315,7 +315,7 @@
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1148.9,
+     "precio": 1147.96,
      "nombre": "PowerColor RX 9070 16Gb GDDR6"
     },
     {
@@ -376,7 +376,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 39,
+   "con_stock": 38,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -822,7 +822,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 67,
+   "con_stock": 59,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -919,11 +919,6 @@
      "nombre": "Gigabyte GeForce RTX 5080 WindForce OC v2 SFF 16GB GDDR7"
     },
     {
-     "tienda": "Alternate",
-     "precio": 2097.0,
-     "nombre": "INNO3D GeForce RTX 5080 X3 OC WHITE, Tarjeta gráfica"
-    },
-    {
      "tienda": "Life Informática",
      "precio": 2099.0,
      "nombre": "PNY GeForce RTX 5080 ARGB OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
@@ -934,14 +929,19 @@
      "nombre": "Palit GeForce RTX 5080 INFINITY 3 16GB GDDR7 Reflex 2 RTX AI DLSS4.5"
     },
     {
+     "tienda": "Alternate",
+     "precio": 2106.0,
+     "nombre": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Tarjeta gráfica"
+    },
+    {
      "tienda": "PowerPlanet",
      "precio": 2172.95,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
      "tienda": "Caseking",
-     "precio": 2199.0,
-     "nombre": "Gigabyte GeForce RTX 5080 Gaming OC 16G, 16384 MB GDDR7"
+     "precio": 2299.0,
+     "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7"
     },
     {
      "tienda": "Electropolis",
@@ -1006,7 +1006,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 48,
+   "con_stock": 46,
    "chollo_60d": {
     "id": "2081341",
     "fecha": "2026-11-20T18:37+00:00",
@@ -1108,11 +1108,6 @@
      "tienda": "Pixmania",
      "precio": 998.96,
      "nombre": "Tarjeta Gráfica ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCIe 5.0 doble ventilador"
-    },
-    {
-     "tienda": "Electropolis",
-     "precio": 1029.07,
-     "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6"
     },
     {
      "tienda": "Senetic",
@@ -1393,12 +1388,12 @@
   },
   "Alternate": {
    "ofertas": 115,
-   "con_stock": 81,
+   "con_stock": 79,
    "errores": []
   },
   "Neobyte": {
    "ofertas": 55,
-   "con_stock": 50,
+   "con_stock": 49,
    "errores": []
   },
   "RedComputer": {
@@ -1412,18 +1407,18 @@
    "errores": []
   },
   "Ibertrónica": {
-   "ofertas": 78,
-   "con_stock": 78,
+   "ofertas": 77,
+   "con_stock": 77,
    "errores": []
   },
   "Caseking": {
-   "ofertas": 70,
-   "con_stock": 59,
+   "ofertas": 69,
+   "con_stock": 58,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 187,
-   "con_stock": 172,
+   "ofertas": 184,
+   "con_stock": 166,
    "errores": [],
    "tiendas": [
     "Coolmod",
