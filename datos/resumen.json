@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T22:58+01:00",
+ "actualizado": "2026-12-31T00:48+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -31,7 +31,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 103,
+   "con_stock": 102,
    "chollo_60d": null,
    "chollo_anio": {
     "id": "1904622",
@@ -53,7 +53,7 @@
     "minimo": 572.0,
     "fecha_minimo": "2026-01-29",
     "normal": 657.0,
-    "dias_en_objetivo": 259,
+    "dias_en_objetivo": 258,
     "ultima_en_objetivo": "2026-10-08"
    },
    "cambios": {
@@ -83,7 +83,7 @@
     }
    },
    "senal": "fuera",
-   "bajada_real": -0.11796663190823775,
+   "bajada_real": -0.08790461694571294,
    "coste": 1072.13,
    "euros_por_punto": 12.61329411764706,
    "sobre_objetivo": 0.34016250000000015,
@@ -96,8 +96,8 @@
     },
     {
      "tienda": "PcComponentes",
-     "precio": 1099.0,
-     "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
+     "precio": 1099.99,
+     "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD"
     },
     {
      "tienda": "Life Informática",
@@ -130,11 +130,6 @@
      "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
     },
     {
-     "tienda": "Coolmod",
-     "precio": 1263.95,
-     "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
-    },
-    {
      "tienda": "Ibertrónica",
      "precio": 1328.04,
      "nombre": "PowerColor RX 9070 XT 16GB Hellhound 16Gb GDDR6"
@@ -142,6 +137,11 @@
     {
      "tienda": "Electropolis",
      "precio": 1374.48,
+     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
+    },
+    {
+     "tienda": "Coolmod",
+     "precio": 1397.95,
      "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
     },
     {
@@ -156,7 +156,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-12-01": 939.0,
     "2026-12-02": 939.0,
     "2026-12-03": 893.0,
     "2026-12-04": 939.0,
@@ -185,7 +184,8 @@
     "2026-12-27": 1049.0,
     "2026-12-28": 1049.0,
     "2026-12-29": 1049.0,
-    "2026-12-30": 1072.13
+    "2026-12-30": 1049.0,
+    "2026-12-31": 1072.13
    }
   },
   {
@@ -207,7 +207,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 36,
+   "con_stock": 35,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -237,19 +237,19 @@
     "pais": "ES"
    },
    "posicion": {
-    "dias": 314,
+    "dias": 313,
     "mas_baratos": 1.0,
     "minimo": 494.0,
     "fecha_minimo": "2026-01-29",
     "normal": 580.0,
-    "dias_en_objetivo": 252,
+    "dias_en_objetivo": 251,
     "ultima_en_objetivo": "2026-10-06"
    },
    "cambios": {
     "1": {
-     "antes": 849.99,
-     "euros": 80.0,
-     "pct": 0.09411875433828643,
+     "antes": 929.99,
+     "euros": 0.0,
+     "pct": 0.0,
      "base": "tiendas"
     },
     "7": {
@@ -359,7 +359,7 @@
     "2026-12-27": 922.0,
     "2026-12-28": 922.0,
     "2026-12-29": 922.0,
-    "2026-12-30": 929.99
+    "2026-12-31": 929.99
    }
   },
   {
@@ -411,12 +411,12 @@
     "pais": "ES"
    },
    "posicion": {
-    "dias": 337,
+    "dias": 336,
     "mas_baratos": 1.0,
     "minimo": 700.0,
     "fecha_minimo": "2026-01-13",
-    "normal": 904.0,
-    "dias_en_objetivo": 160,
+    "normal": 905.0,
+    "dias_en_objetivo": 159,
     "ultima_en_objetivo": "2026-07-28"
    },
    "cambios": {
@@ -446,7 +446,7 @@
     }
    },
    "senal": "fuera",
-   "bajada_real": -0.07173276170060738,
+   "bajada_real": -0.07135000000000002,
    "coste": 1499.89,
    "euros_por_punto": 15.956276595744681,
    "sobre_objetivo": 0.6665444444444446,
@@ -548,7 +548,7 @@
     "2026-12-27": 1403.0,
     "2026-12-28": 1492.0,
     "2026-12-29": 1492.0,
-    "2026-12-30": 1499.89
+    "2026-12-31": 1499.89
    }
   },
   {
@@ -600,19 +600,19 @@
     "pais": "ES"
    },
    "posicion": {
-    "dias": 228,
+    "dias": 227,
     "mas_baratos": 1.0,
     "minimo": 474.0,
     "fecha_minimo": "2026-06-04",
     "normal": 569.0,
-    "dias_en_objetivo": 203,
+    "dias_en_objetivo": 202,
     "ultima_en_objetivo": "2026-08-01"
    },
    "cambios": {
     "1": {
-     "antes": 924.15,
-     "euros": 8.56,
-     "pct": 0.009262565600822503,
+     "antes": 932.71,
+     "euros": 0.0,
+     "pct": 0.0,
      "base": "tiendas"
     },
     "7": {
@@ -722,7 +722,7 @@
     "2026-12-26": 929.0,
     "2026-12-27": 929.0,
     "2026-12-28": 929.0,
-    "2026-12-30": 932.71
+    "2026-12-31": 932.71
    }
   },
   {
@@ -805,7 +805,8 @@
     "2026-12-27": 799.0,
     "2026-12-28": 799.0,
     "2026-12-29": 799.0,
-    "2026-12-30": 799.0
+    "2026-12-30": 799.0,
+    "2026-12-31": 799.0
    }
   },
   {
@@ -827,7 +828,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 60,
+   "con_stock": 61,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -857,7 +858,7 @@
     "pais": "ES"
    },
    "posicion": {
-    "dias": 335,
+    "dias": 334,
     "mas_baratos": 1.0,
     "minimo": 989.0,
     "fecha_minimo": "2026-01-13",
@@ -994,7 +995,7 @@
     "2026-12-26": 1884.0,
     "2026-12-27": 1884.0,
     "2026-12-28": 1884.0,
-    "2026-12-30": 1899.99
+    "2026-12-31": 1899.99
    }
   },
   {
@@ -1130,7 +1131,8 @@
     "2026-12-27": 749.99,
     "2026-12-28": 749.99,
     "2026-12-29": 749.99,
-    "2026-12-30": 749.99
+    "2026-12-30": 749.99,
+    "2026-12-31": 749.99
    }
   },
   {
@@ -1152,7 +1154,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 78,
+   "con_stock": 79,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1191,8 +1193,8 @@
     },
     {
      "tienda": "RedComputer",
-     "precio": 898.99,
-     "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4"
+     "precio": 902.9,
+     "nombre": "Zotac Gaming GeForce RTX 5060 Ti Twin Edge OC 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "Life Informática",
@@ -1211,7 +1213,7 @@
     },
     {
      "tienda": "PCBox / Beep",
-     "precio": 950.12,
+     "precio": 950.13,
      "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
     },
     {
@@ -1231,7 +1233,7 @@
     },
     {
      "tienda": "Electropolis",
-     "precio": 1045.27,
+     "precio": 1045.29,
      "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
     },
     {
@@ -1245,59 +1247,50 @@
     "2026-12-27": 822.36,
     "2026-12-28": 822.36,
     "2026-12-29": 822.36,
-    "2026-12-30": 822.36
+    "2026-12-30": 822.36,
+    "2026-12-31": 822.36
    }
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 583,
-  "bajan": [
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "RedComputer",
-    "nombre": "PowerColor Radeon Hellhound RX 9070 XT 16GB GDDR6",
-    "url": "https://www.redcomputer.es/powercolor-radeon-hellhound-rx-9070-xt-16gb-gddr6-21879.html",
-    "antes": 1392.9,
-    "ahora": 1144.9,
-    "pct": -0.17804580371885992
-   }
-  ],
+  "comparables": 484,
+  "bajan": [],
   "suben": [
    {
-    "modelo": "RTX 5070 Ti",
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "nombre": "Asus Dual RTX 5070 OC Edition 12GB GDDR7 DLSS4 - Tarjeta gráfica",
+    "url": "https://www.neobyte.es/asus-dual-rtx-5070-oc-edition-12gb-gddr7-dlss4-tarjeta-grafica-28698.html",
+    "antes": 998.89,
+    "ahora": 1198.99,
+    "pct": 0.20032235781717708
+   },
+   {
+    "modelo": "RTX 5070",
     "tienda": "RedComputer",
-    "nombre": "Gigabyte GeForce RTX 5070 Ti Eagle OC ICE SFF 16GB GDDR7 DLSS4",
-    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-19025.html",
-    "antes": 1557.9,
-    "ahora": 2045.9,
-    "pct": 0.31324218499261824
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
-    "nombre": "Gigabyte GeForce RTX 5070 Ti WindForce OC SFF 16GB GDDR7 DLSS4",
-    "url": "https://www.coolmod.com/gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16gb-gddr7/",
-    "antes": 1660.95,
-    "ahora": 1947.95,
-    "pct": 0.17279267888858785
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Coolmod",
-    "nombre": "MSI GeForce RTX 5080 GAMING TRIO OC 16GB GDDR7 DLSS4",
-    "url": "https://www.coolmod.com/msi-geforce-rtx-5080-gaming-trio-oc-16gb-gddr7/",
-    "antes": 1926.95,
-    "ahora": 2229.95,
-    "pct": 0.1572433119696929
+    "nombre": "Asus Dual GeForce RTX 5070 OC Edition 12GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/asus-dual-geforce-rtx-5070-oc-edition-12gb-gddr7-dlss4-20334.html",
+    "antes": 998.89,
+    "ahora": 1198.99,
+    "pct": 0.20032235781717708
    },
    {
     "modelo": "RX 9070 XT",
-    "tienda": "Neobyte",
-    "nombre": "XFX Mercury AMD Radeon RX 9070 XT OC RGB 16GB GDDR6 - Tarjeta gráfica",
-    "url": "https://www.neobyte.es/xfx-mercury-amd-radeon-rx-9070-xt-oc-rgb-16gb-gddr6-tarjeta-grafica-49185.html",
-    "antes": 1199.9,
-    "ahora": 1238.99,
-    "pct": 0.03257771480956739
+    "tienda": "PcComponentes",
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6",
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-xt-triple-fan-16gb-gddr6/comprar/",
+    "antes": 1099.0,
+    "ahora": 1227.9,
+    "pct": 0.11728844404003648
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "RedComputer",
+    "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4-20344.html",
+    "antes": 898.99,
+    "ahora": 998.99,
+    "pct": 0.11123594255775926
    }
   ]
  },
@@ -1422,13 +1415,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 69,
-   "con_stock": 58,
+   "ofertas": 71,
+   "con_stock": 60,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 190,
-   "con_stock": 171,
+   "ofertas": 189,
+   "con_stock": 168,
    "errores": [],
    "tiendas": [
     "Coolmod",
