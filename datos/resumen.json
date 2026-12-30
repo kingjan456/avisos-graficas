@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:21+01:00",
+ "actualizado": "2026-12-30T04:09+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -392,7 +392,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 36,
+   "con_stock": 38,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -525,7 +525,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 1910.17,
+     "precio": 1913.07,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     }
    ],
@@ -581,7 +581,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 105,
+   "con_stock": 106,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -699,7 +699,7 @@
     },
     {
      "tienda": "Pixmania",
-     "precio": 1300.05,
+     "precio": 1299.43,
      "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4"
     }
    ],
@@ -838,7 +838,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 64,
+   "con_stock": 66,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1126,14 +1126,14 @@
      "nombre": "XFX SWIFT AMD Radeon RX 9060 XT OC Triple Fan 16GB GDDR6 FSR 4"
     },
     {
-     "tienda": "Pixmania",
-     "precio": 949.75,
-     "nombre": "XFX SWIFT AMD Radeon RX 9060 XT OC Triple Fan 16GB GDDR6 FSR 4"
-    },
-    {
      "tienda": "Ibertrónica",
      "precio": 988.65,
      "nombre": "Asus Dual RX 9060 XT 16Gb GDDR6"
+    },
+    {
+     "tienda": "Pixmania",
+     "precio": 1090.2,
+     "nombre": "Tarjeta Gráfica Sapphire Pulse AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6"
     }
    ],
    "ultimos_30_dias": {
@@ -1163,7 +1163,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 79,
+   "con_stock": 78,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1261,7 +1261,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 567,
+  "comparables": 569,
   "bajan": [],
   "suben": [
    {
@@ -1376,8 +1376,8 @@
    "errores": []
   },
   "Neobyte": {
-   "ofertas": 54,
-   "con_stock": 49,
+   "ofertas": 55,
+   "con_stock": 50,
    "errores": []
   },
   "RedComputer": {
@@ -1396,8 +1396,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 67,
-   "con_stock": 58,
+   "ofertas": 71,
+   "con_stock": 61,
    "errores": []
   },
   "Geeknetic": {
@@ -1424,7 +1424,7 @@
    "errores": []
   },
   "Dealabs": {
-   "ofertas": 6,
+   "ofertas": 7,
    "errores": []
   }
  }
