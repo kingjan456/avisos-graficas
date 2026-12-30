@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:40+01:00",
+ "actualizado": "2026-12-30T13:39+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -387,7 +387,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 39,
+   "con_stock": 38,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -576,7 +576,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 105,
+   "con_stock": 107,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -833,7 +833,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 68,
+   "con_stock": 69,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1153,7 +1153,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 78,
+   "con_stock": 79,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1196,14 +1196,14 @@
      "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4"
     },
     {
+     "tienda": "Alternate",
+     "precio": 903.0,
+     "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica"
+    },
+    {
      "tienda": "Life Informática",
      "precio": 903.04,
      "nombre": "Asus GeForce RTX 5060 Ti Dual OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
-    },
-    {
-     "tienda": "Alternate",
-     "precio": 923.0,
-     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica"
     },
     {
      "tienda": "PowerPlanet",
@@ -1251,7 +1251,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 580,
+  "comparables": 581,
   "bajan": [
    {
     "modelo": "RX 9070 XT",
@@ -1281,6 +1281,15 @@
     "antes": 1926.95,
     "ahora": 2408.95,
     "pct": 0.2501362256415578
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Neobyte",
+    "nombre": "XFX Mercury AMD Radeon RX 9070 XT OC RGB 16GB GDDR6 - Tarjeta gráfica",
+    "url": "https://www.neobyte.es/xfx-mercury-amd-radeon-rx-9070-xt-oc-rgb-16gb-gddr6-tarjeta-grafica-49185.html",
+    "antes": 1199.9,
+    "ahora": 1238.99,
+    "pct": 0.03257771480956739
    }
   ]
  },
@@ -1405,8 +1414,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 68,
-   "con_stock": 58,
+   "ofertas": 71,
+   "con_stock": 61,
    "errores": []
   },
   "Geeknetic": {
