@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T04:09+01:00",
+ "actualizado": "2026-12-30T06:06+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -392,7 +392,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 38,
+   "con_stock": 39,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -1261,7 +1261,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 569,
+  "comparables": 570,
   "bajan": [],
   "suben": [
    {
@@ -1381,8 +1381,8 @@
    "errores": []
   },
   "RedComputer": {
-   "ofertas": 68,
-   "con_stock": 68,
+   "ofertas": 69,
+   "con_stock": 69,
    "errores": []
   },
   "Life Informática": {
