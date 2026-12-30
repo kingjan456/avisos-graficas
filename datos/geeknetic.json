@@ -534,7 +534,7 @@
   ]
  },
  "/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/": {
-  "fecha": "2026-12-30T04:09+01:00",
+  "fecha": "2026-12-30T17:18+01:00",
   "desde": 999.99,
   "ofertas": [
    {
@@ -690,7 +690,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-30T04:09+01:00",
+  "fecha": "2026-12-30T17:18+01:00",
   "desde": 1514.8,
   "ofertas": [
    {
@@ -702,6 +702,18 @@
     "precio": 1514.8,
     "stock": true,
     "envio": 5.2,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Neobyte",
+    "fuente": "Geeknetic",
+    "vendedor": "Neobyte",
+    "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
+    "precio": 1568.99,
+    "stock": true,
+    "envio": 5.9,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    },
@@ -735,7 +747,7 @@
     "fuente": "Geeknetic",
     "vendedor": "PowerPlanet",
     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1609.95,
+    "precio": 1640.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1170,7 +1182,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-30T04:09+01:00",
+  "fecha": "2026-12-30T17:18+01:00",
   "desde": 942.04,
   "ofertas": [
    {
@@ -1194,6 +1206,18 @@
     "precio": 942.04,
     "stock": true,
     "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Neobyte",
+    "fuente": "Geeknetic",
+    "vendedor": "Neobyte",
+    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
+    "precio": 995.89,
+    "stock": true,
+    "envio": 5.9,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
    },

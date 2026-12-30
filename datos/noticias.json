@@ -1,5 +1,29 @@
 [
  {
+  "fecha": "2026-12-30",
+  "medio": "TechPowerUp",
+  "idioma": "en",
+  "titulo": "(PR) ASRock Launches OSD Pilot for Intuitive Monitor Control on Windows PCs",
+  "url": "https://www.techpowerup.com/356259/asrock-launches-osd-pilot-for-intuitive-monitor-control-on-windows-pcs",
+  "extracto": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, today announced the launch of ASRock OSD Pilot, a new Windows application that enables users to conveniently access and adjust supported monitor settings…"
+ },
+ {
+  "fecha": "2026-12-30",
+  "medio": "TechPowerUp",
+  "idioma": "en",
+  "titulo": "Moore Threads MTT S180 3DMark Speedway Test Puts it at RTX 5060 Performance Level",
+  "url": "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
+  "extracto": "Moore Threads yesterday held a media event to launch its flagship gaming GPU, the MTT S180. Its star attraction is a massive 96 GB video memory that runs at a bandwidth of 920 GB/s, and over 58 TFLOPS in FP32 performance. The company had, at the time, not shared any gaming performance benchmarks,…"
+ },
+ {
+  "fecha": "2026-12-30",
+  "medio": "PC Games Hardware",
+  "idioma": "de",
+  "titulo": "MTT S180 mit 96 GiB: China-Grafikkarte im 3DMark knapp hinter der Geforce RTX 5060",
+  "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Moore-Threads-MTT-S180-Benchmark-Raytracing-RTX-5060-1563532/",
+  "extracto": "Die Moore Threads MTT S180 ist bei einer Demo jetzt erstmals durch den 3DMark Speed Way gelaufen. Die China-Grafikkarte landet dabei knapp hinter der Geforce RTX 5060 und deutlich hinter der RTX 5080. Preis und Bildraten bleiben noch offen."
+ },
+ {
   "fecha": "2026-12-29",
   "medio": "Wccftech",
   "idioma": "en",
@@ -75,7 +99,7 @@
   "fecha": "2026-12-29",
   "medio": "Tom's Hardware",
   "idioma": "en",
-  "titulo": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other…",
+  "titulo": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
   "extracto": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment."
  },
