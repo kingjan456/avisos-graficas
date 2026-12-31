@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-31T00:48+01:00",
+  "fecha": "2026-12-31T02:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -79,6 +79,18 @@
     "tienda": "Alternate",
     "fuente": "Alternate",
     "vendedor": "Alternate",
+    "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica",
+    "precio": 903.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100124310"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Alternate",
+    "fuente": "Alternate",
+    "vendedor": "Alternate",
     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica",
     "precio": 923.0,
     "stock": true,
@@ -97,18 +109,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.alternate.es/PNY/GeForce-RTX-5060-Ti-ARGB-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100183089"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "Alternate",
-    "fuente": "Alternate",
-    "vendedor": "Alternate",
-    "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X3 OC 16GB, Tarjeta gráfica",
-    "precio": 928.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5060-Ti-TWIN-X3-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100128152"
    },
    {
     "modelo": "RTX 5070",
@@ -269,7 +269,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-31T00:48+01:00",
+  "fecha": "2026-12-31T02:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -550,7 +550,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-31T00:48+01:00",
+  "fecha": "2026-12-31T02:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1911,7 +1911,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-31T00:48+01:00",
+  "fecha": "2026-12-31T02:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1930,24 +1930,24 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "Sapphire Pulse Radeon RX 9070 GRE Gaming OC Graphics Card, 12288 MB GDDR6",
-    "precio": 799.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.caseking.de/en/sapphire-pulse-radeon-rx-9070-gre-gaming-oc-graphics-card-12288-mb-gddr6/GCSP-281.html"
-   },
-   {
-    "modelo": "RX 9070 GRE",
-    "tienda": "Caseking",
-    "fuente": "Caseking",
-    "vendedor": "Caseking",
     "nombre": "PowerColor Hellhound Radeon RX 9070 GRE Graphics Card, 12288 MB GDDR6",
     "precio": 799.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.caseking.de/en/powercolor-hellhound-radeon-rx-9070-gre-graphics-card-12288-mb-gddr6/GCPC-083.html"
+   },
+   {
+    "modelo": "RX 9070 GRE",
+    "tienda": "Caseking",
+    "fuente": "Caseking",
+    "vendedor": "Caseking",
+    "nombre": "Sapphire Pulse Radeon RX 9070 GRE Gaming OC Graphics Card, 12288 MB GDDR6",
+    "precio": 799.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.caseking.de/en/sapphire-pulse-radeon-rx-9070-gre-gaming-oc-graphics-card-12288-mb-gddr6/GCSP-281.html"
    },
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2038,24 +2038,24 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "Gainward GeForce RTX 5070 Python III, 12288 MB GDDR7",
-    "precio": 999.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.caseking.de/en/gainward-geforce-rtx-5070-python-iii-12288-mb-gddr7/GCGW-143.html"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Caseking",
-    "fuente": "Caseking",
-    "vendedor": "Caseking",
     "nombre": "Zotac Gaming GeForce RTX 5070 Twin Edge OC, 12288 MB GDDR7",
     "precio": 999.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12288-mb-gddr7/GCZT-301.html"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Caseking",
+    "fuente": "Caseking",
+    "vendedor": "Caseking",
+    "nombre": "Gainward GeForce RTX 5070 Python III, 12288 MB GDDR7",
+    "precio": 999.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.caseking.de/en/gainward-geforce-rtx-5070-python-iii-12288-mb-gddr7/GCGW-143.html"
    },
    {
     "modelo": "RX 9070 XT",
@@ -2156,7 +2156,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-31T00:48+01:00",
+  "fecha": "2026-12-31T02:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2437,7 +2437,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-31T00:48+01:00",
+  "fecha": "2026-12-31T02:43+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2646,7 +2646,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-31T00:48+01:00",
+  "fecha": "2026-12-31T02:43+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",

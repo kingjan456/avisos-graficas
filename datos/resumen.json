@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T00:48+01:00",
+ "actualizado": "2026-12-31T02:43+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -570,7 +570,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 107,
+   "con_stock": 105,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -736,12 +736,12 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "Sapphire Pulse Radeon RX 9070 GRE Gaming OC Graphics Card, 12288 MB GDDR6",
+    "nombre": "PowerColor Hellhound Radeon RX 9070 GRE Graphics Card, 12288 MB GDDR6",
     "precio": 799.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.caseking.de/en/sapphire-pulse-radeon-rx-9070-gre-gaming-oc-graphics-card-12288-mb-gddr6/GCSP-281.html"
+    "url": "https://www.caseking.de/en/powercolor-hellhound-radeon-rx-9070-gre-graphics-card-12288-mb-gddr6/GCPC-083.html"
    },
    "reacondicionada": null,
    "con_stock": 16,
@@ -782,7 +782,7 @@
     {
      "tienda": "Caseking",
      "precio": 799.0,
-     "nombre": "Sapphire Pulse Radeon RX 9070 GRE Gaming OC Graphics Card, 12288 MB GDDR6"
+     "nombre": "PowerColor Hellhound Radeon RX 9070 GRE Graphics Card, 12288 MB GDDR6"
     },
     {
      "tienda": "Alternate",
@@ -828,7 +828,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 61,
+   "con_stock": 60,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1154,7 +1154,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 79,
+   "con_stock": 80,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1197,14 +1197,14 @@
      "nombre": "Zotac Gaming GeForce RTX 5060 Ti Twin Edge OC 16GB GDDR7 DLSS4"
     },
     {
+     "tienda": "Alternate",
+     "precio": 903.0,
+     "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica"
+    },
+    {
      "tienda": "Life Informática",
      "precio": 903.04,
      "nombre": "Asus GeForce RTX 5060 Ti Dual OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
-    },
-    {
-     "tienda": "Alternate",
-     "precio": 923.0,
-     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica"
     },
     {
      "tienda": "PowerPlanet",
@@ -1253,7 +1253,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 484,
+  "comparables": 485,
   "bajan": [],
   "suben": [
    {
@@ -1391,7 +1391,7 @@
   },
   "Alternate": {
    "ofertas": 115,
-   "con_stock": 78,
+   "con_stock": 79,
    "errores": []
   },
   "Neobyte": {
@@ -1415,8 +1415,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 71,
-   "con_stock": 60,
+   "ofertas": 68,
+   "con_stock": 57,
    "errores": []
   },
   "Geeknetic": {
