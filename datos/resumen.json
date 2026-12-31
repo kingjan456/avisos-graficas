@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T20:52+01:00",
+ "actualizado": "2026-12-31T22:50+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -207,7 +207,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 34,
+   "con_stock": 35,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -289,6 +289,11 @@
      "nombre": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
     },
     {
+     "tienda": "PCBox / Beep",
+     "precio": 1043.4,
+     "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
+    },
+    {
      "tienda": "PowerPlanet",
      "precio": 1053.95,
      "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
@@ -315,7 +320,7 @@
     },
     {
      "tienda": "Electropolis",
-     "precio": 1168.33,
+     "precio": 1173.69,
      "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
     },
     {
@@ -823,7 +828,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 60,
+   "con_stock": 61,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -940,6 +945,11 @@
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
+     "tienda": "PCBox / Beep",
+     "precio": 2169.89,
+     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4"
+    },
+    {
      "tienda": "Caseking",
      "precio": 2299.0,
      "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7"
@@ -951,7 +961,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 2431.53,
+     "precio": 2451.64,
      "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     }
    ],
@@ -1442,8 +1452,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 184,
-   "con_stock": 164,
+   "ofertas": 187,
+   "con_stock": 167,
    "errores": [],
    "tiendas": [
     "Coolmod",
