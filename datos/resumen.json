@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:28+01:00",
+ "actualizado": "2026-12-31T15:16+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -453,6 +453,11 @@
      "nombre": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4 - Tarjeta gráfica"
     },
     {
+     "tienda": "RedComputer",
+     "precio": 1499.89,
+     "nombre": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4"
+    },
+    {
      "tienda": "Alternate",
      "precio": 1543.0,
      "nombre": "PNY GeForce RTX 5070 Ti OC, Tarjeta gráfica"
@@ -463,14 +468,14 @@
      "nombre": "PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
     },
     {
-     "tienda": "RedComputer",
-     "precio": 1597.9,
-     "nombre": "MSI GeForce RTX 5070 Ti Ventus 3X OC 16GB GDDR7 DLSS4"
-    },
-    {
      "tienda": "Coolmod",
      "precio": 1599.95,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
+    },
+    {
+     "tienda": "Pixmania",
+     "precio": 1614.99,
+     "nombre": "PNY GeForce RTX 5070 Ti OC"
     },
     {
      "tienda": "PowerPlanet",
@@ -486,11 +491,6 @@
      "tienda": "Caseking",
      "precio": 1699.0,
      "nombre": "ZOTAC GAMING GeForce RTX 5070 Ti Solid SFF OC, 16384 MB GDDR7"
-    },
-    {
-     "tienda": "Pixmania",
-     "precio": 1756.88,
-     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "PcComponentes",
@@ -1144,7 +1144,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 79,
+   "con_stock": 77,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1183,8 +1183,8 @@
     },
     {
      "tienda": "RedComputer",
-     "precio": 902.9,
-     "nombre": "Zotac Gaming GeForce RTX 5060 Ti Twin Edge OC 16GB GDDR7 DLSS4"
+     "precio": 898.99,
+     "nombre": "PNY GeForce RTX 5060 Ti Dual Fan 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "Alternate",
@@ -1192,29 +1192,19 @@
      "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica"
     },
     {
-     "tienda": "PowerPlanet",
-     "precio": 943.95,
-     "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
-    },
-    {
-     "tienda": "PCBox / Beep",
-     "precio": 950.13,
-     "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
-    },
-    {
-     "tienda": "Pixmania",
-     "precio": 950.18,
-     "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
-    },
-    {
      "tienda": "Life Informática",
      "precio": 959.0,
      "nombre": "Asus GeForce RTX 5060 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
     },
     {
+     "tienda": "PowerPlanet",
+     "precio": 964.95,
+     "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
+    },
+    {
      "tienda": "PcComponentes",
-     "precio": 979.0,
-     "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
+     "precio": 990.07,
+     "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
     },
     {
      "tienda": "Coolmod",
@@ -1222,14 +1212,19 @@
      "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
-     "tienda": "Electropolis",
-     "precio": 1045.29,
-     "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
-    },
-    {
      "tienda": "Ibertrónica",
      "precio": 1046.2,
      "nombre": "Asus Dual RTX 5060 TI OC Ed 16Gb GDDR7"
+    },
+    {
+     "tienda": "Electropolis",
+     "precio": 1058.49,
+     "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
+    },
+    {
+     "tienda": "Pixmania",
+     "precio": 1115.37,
+     "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
     }
    ],
    "ultimos_30_dias": {
@@ -1243,8 +1238,36 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 551,
-  "bajan": [],
+  "comparables": 552,
+  "bajan": [
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "RedComputer",
+    "nombre": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-19048.html",
+    "antes": 1653.9,
+    "ahora": 1499.89,
+    "pct": -0.09311929379043472
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "RedComputer",
+    "nombre": "PNY GeForce RTX 5060 Ti Dual Fan 16GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/pny-geforce-rtx-5060-ti-dual-fan-16gb-gddr7-dlss4-20229.html",
+    "antes": 988.99,
+    "ahora": 898.99,
+    "pct": -0.09100193126320792
+   },
+   {
+    "modelo": "RTX 5080",
+    "tienda": "RedComputer",
+    "nombre": "PNY GeForce RTX 5080 Epic-X RGB OC 16GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/pny-geforce-rtx-5080-epic-x-rgb-oc-16gb-gddr7-dlss4-19046.html",
+    "antes": 2299.0,
+    "ahora": 2098.89,
+    "pct": -0.08704219225750331
+   }
+  ],
   "suben": [
    {
     "modelo": "RTX 5070",
@@ -1405,13 +1428,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 69,
-   "con_stock": 58,
+   "ofertas": 70,
+   "con_stock": 59,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 186,
-   "con_stock": 166,
+   "ofertas": 181,
+   "con_stock": 163,
    "errores": [],
    "tiendas": [
     "Coolmod",
