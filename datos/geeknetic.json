@@ -834,7 +834,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2026-12-31T04:32+01:00",
+  "fecha": "2026-12-31T17:15+01:00",
   "desde": 1546.99,
   "ofertas": [
    {
@@ -891,7 +891,7 @@
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1779.0,
+    "precio": 1761.91,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -915,7 +915,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1987.68,
+    "precio": 1921.09,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1914,7 +1914,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/": {
-  "fecha": "2026-12-31T04:32+01:00",
+  "fecha": "2026-12-31T17:15+01:00",
   "desde": 799.99,
   "ofertas": [
    {
@@ -1947,7 +1947,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Alternate",
     "nombre": "Tarjeta Gráfica ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCIe 5.0 doble ventilador",
-    "precio": 889.0,
+    "precio": 894.0,
     "stock": true,
     "envio": 11.99,
     "reacondicionado": false,

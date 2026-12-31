@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:16+01:00",
+ "actualizado": "2026-12-31T17:15+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -111,8 +111,8 @@
     },
     {
      "tienda": "RedComputer",
-     "precio": 1144.9,
-     "nombre": "PowerColor Radeon Hellhound RX 9070 XT 16GB GDDR6"
+     "precio": 1193.89,
+     "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6"
     },
     {
      "tienda": "Neobyte",
@@ -494,7 +494,7 @@
     },
     {
      "tienda": "PcComponentes",
-     "precio": 1779.0,
+     "precio": 1761.91,
      "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4"
     },
     {
@@ -565,7 +565,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 107,
+   "con_stock": 106,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -1144,7 +1144,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 77,
+   "con_stock": 78,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1241,6 +1241,15 @@
   "comparables": 552,
   "bajan": [
    {
+    "modelo": "RTX 5070",
+    "tienda": "RedComputer",
+    "nombre": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB GDDR7 DLSS4",
+    "url": "https://www.redcomputer.es/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-dlss4-19037.html",
+    "antes": 1144.9,
+    "ahora": 998.89,
+    "pct": -0.1275307887151717
+   },
+   {
     "modelo": "RTX 5070 Ti",
     "tienda": "RedComputer",
     "nombre": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4",
@@ -1297,13 +1306,13 @@
     "pct": 0.11728844404003648
    },
    {
-    "modelo": "RTX 5060 Ti 16GB",
+    "modelo": "RX 9070 XT",
     "tienda": "RedComputer",
-    "nombre": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4",
-    "url": "https://www.redcomputer.es/asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4-20344.html",
-    "antes": 898.99,
-    "ahora": 998.99,
-    "pct": 0.11123594255775926
+    "nombre": "PowerColor Radeon Hellhound RX 9070 XT 16GB GDDR6",
+    "url": "https://www.redcomputer.es/powercolor-radeon-hellhound-rx-9070-xt-16gb-gddr6-21879.html",
+    "antes": 1144.9,
+    "ahora": 1253.9,
+    "pct": 0.09520482138178006
    }
   ]
  },
