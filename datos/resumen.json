@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T11:40+01:00",
+ "actualizado": "2026-12-31T13:28+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -146,7 +146,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 1422.88,
+     "precio": 1457.82,
      "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
     },
     {
@@ -309,14 +309,14 @@
      "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6"
     },
     {
-     "tienda": "Life Informática",
-     "precio": 1144.35,
-     "nombre": "XFX Radeon RX 9070 Swift OC White Gaming 16GB GDDR6 RDNA4 | Blanca | Tarjeta Gráfica AMD"
-    },
-    {
      "tienda": "Ibertrónica",
      "precio": 1147.96,
      "nombre": "PowerColor RX 9070 16Gb GDDR6"
+    },
+    {
+     "tienda": "Life Informática",
+     "precio": 1151.09,
+     "nombre": "XFX Radeon RX 9070 Swift OC White Gaming 16GB GDDR6 RDNA4 | Blanca | Tarjeta Gráfica AMD"
     },
     {
      "tienda": "Electropolis",
@@ -1144,7 +1144,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 80,
+   "con_stock": 79,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1187,14 +1187,9 @@
      "nombre": "Zotac Gaming GeForce RTX 5060 Ti Twin Edge OC 16GB GDDR7 DLSS4"
     },
     {
-     "tienda": "Life Informática",
-     "precio": 903.04,
-     "nombre": "Asus GeForce RTX 5060 Ti Dual OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
-    },
-    {
      "tienda": "Alternate",
-     "precio": 909.0,
-     "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica"
+     "precio": 923.0,
+     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica"
     },
     {
      "tienda": "PowerPlanet",
@@ -1210,6 +1205,11 @@
      "tienda": "Pixmania",
      "precio": 950.18,
      "nombre": "Tarjeta Gráfica Zotac Gaming GeForce RTX 5060 Ti TWIN EDGE OC 16GB GDDR7 DLSS4"
+    },
+    {
+     "tienda": "Life Informática",
+     "precio": 959.0,
+     "nombre": "Asus GeForce RTX 5060 Ti Prime OC 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
     },
     {
      "tienda": "PcComponentes",
@@ -1381,7 +1381,7 @@
   },
   "Alternate": {
    "ofertas": 114,
-   "con_stock": 80,
+   "con_stock": 79,
    "errores": []
   },
   "Neobyte": {
@@ -1410,8 +1410,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 185,
-   "con_stock": 165,
+   "ofertas": 186,
+   "con_stock": 166,
    "errores": [],
    "tiendas": [
     "Coolmod",
