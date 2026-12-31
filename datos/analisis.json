@@ -1,36 +1,36 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "parrafos": [
-  "Hoy esperaría. Compraría la RX 9070 solo si vuelve a bajar a 850 euros o menos en una tienda de confianza. Si tu 6750 XT ya no te aguanta, la RX 9070 de PcComponentes a 929,99 es la opción razonable, aunque queda lejos de tu objetivo de 675.",
-  "La RX 9070 que ayer te recomendaba a 849,99 euros ya no aparece a ese precio. La RX 9070 XT sigue en 1.072,13, así que tampoco la compraría. Frente a la 9070, pagarías unos 142 euros más por un 11 % más de potencia.",
-  "A corto plazo veo más probable que suban, con seguridad media. Varios medios dicen que las Radeon se encarecerán en enero por el coste de su memoria, aunque AMD no lo ha confirmado. Algunos apuntan a bajadas durante 2027, pero es una previsión muy dudosa y sin fecha clara.",
-  "Cambiaría de idea si ves la 9070 XT por 900 euros o menos: a principios de diciembre estuvo a 823. Atento también a ofertas cortas: el 19 de diciembre hubo una RX 9070 a 667 en Amazon que duró una hora. No esperes gráficas nuevas en la feria CES de enero."
+  "Hoy no compraría. Esperaría al menos a ver las rebajas de enero y pondría el límite en 850 euros por una RX 9070 en una tienda de confianza. Si aparece, cómprala sin darle muchas vueltas. La RX 9070 XT, a más de 1.000 euros, queda descartada.",
+  "Desde ayer no he visto ninguna bajada y sí algunas subidas: una RX 9070 XT concreta de PcComponentes pasa de 1.099 a 1.227,90, y una RTX 5070 de Asus sube un 20 % en dos tiendas. El mejor precio de la RX 9070 sigue en 929,99.",
+  "En las próximas semanas veo más probable que las Radeon suban, con seguridad media: varios medios hablan de enero, por el coste de la memoria, pero AMD no lo ha confirmado. La consultora TrendForce cree que la memoria se encarecerá más despacio a principios de 2027. No esperaría grandes bajadas pronto.",
+  "Si tu 6750 XT ya no te aguanta, compraría la RX 9070 de PcComponentes a 929,99. Es cara para lo que era, unos 255 euros por encima de tu objetivo, pero rinde un 66 % más que la tuya y evitas el riesgo de la subida.",
+  "Fechas a mirar: el 5 de enero AMD da su conferencia en la feria CES, sin gráficas nuevas confirmadas. Las rebajas arrancan el 7, muchas webs la noche del 6, aunque nada garantiza que incluyan gráficas. Si entonces la RX 9070 pasa de 1.000 euros, yo dejaría la compra para más adelante."
  ],
  "modelos": {
-  "RX 9070 XT": "Tu favorita, pero ahora no compensa. Si compras en Informaticabarata, paga con un método protegido: hay quejas por reembolsos.",
-  "RX 9070": "La mejor opción si no puedes esperar. La de PcComponentes es la única que miraría; la siguiente tienda ya roza tu tope.",
-  "RTX 5070 Ti": "Descartada: se va muy por encima de tu tope y apenas mejora a la 9070 XT.",
-  "RTX 5070": "No la compraría: cuesta algo más que la RX 9070, rinde menos y tiene menos memoria.",
-  "RX 9070 GRE": "No compensa: poniendo algo más tienes la RX 9070, bastante mejor y con más memoria.",
-  "RTX 5080": "Fuera de tu alcance; no merece la pena seguirla.",
-  "RX 9060 XT 16GB": "Demasiado cara para lo poco que ganarías frente a tu gráfica actual.",
-  "RTX 5060 Ti 16GB": "Cuesta casi como la RX 9070 y rinde mucho menos. Déjala pasar."
+  "RX 9070 XT": "No la compres ahora. Y si algún día la tienda más barata sigue siendo Informaticabarata, ojo: hay reclamaciones por cancelaciones y reembolsos.",
+  "RX 9070": "La que vigilaría estas semanas: es casi tan rápida como la 9070 XT y tiene la misma memoria.",
+  "RTX 5070 Ti": "Muy lejos de tu tope; no la sigas esperando un milagro de rebajas.",
+  "RTX 5070": "Mala compra hoy: cuesta como la RX 9070, rinde menos y se queda en 12 GB.",
+  "RX 9070 GRE": "Solo tendría sentido muy rebajada; ahora la RX 9070 da bastante más por poco más dinero.",
+  "RX 9060 XT 16GB": "Cambiar tu 6750 XT por esta apenas se notaría. No la compraría.",
+  "RTX 5060 Ti 16GB": "La peor relación entre precio y potencia de tu lista. Descartada."
  },
  "noticias": [
   {
-   "titulo": "La subida de las Radeon se habría pasado a enero",
-   "url": "https://www.techpowerup.com/355994/amd-board-partners-reportedly-delay-radeon-rx-9000-price-increase-to-january",
-   "resumen": "No es oficial, pero si se cumple, la 9070 y la 9070 XT podrían costarte más en las próximas semanas."
+   "titulo": "Las Radeon volverían a subir en enero",
+   "url": "https://www.hd-tecnologia.com/aumento-de-las-radeon-enero-2027/",
+   "resumen": "AMD habría avisado a los fabricantes, sin confirmarlo en público, así que la RX 9070 que miras podría encarecerse pronto."
   },
   {
-   "titulo": "Algunos ven bajadas de precio durante 2027",
-   "url": "https://www.tarreo.com/pc/tarjetas-graficas-ram-ssd-bajarian-precio-2027/",
-   "resumen": "Es una previsión sin confirmar, pero es la razón para no pagar de más con prisas si tu gráfica aún te sirve."
+   "titulo": "La memoria se encarecería más despacio a principios de 2027",
+   "url": "https://www.b2bnn.com/2026/12/dram-contract-prices-1q27-nand-decline/",
+   "resumen": "Es una previsión sobre memoria en general: apunta a menos presión, no a que las gráficas vayan a bajar pronto."
   },
   {
-   "titulo": "ASUS ya no promete gráficas nuevas para el CES",
-   "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
-   "resumen": "Todo indica que la feria de enero no traerá un modelo que cambie tu decisión."
+   "titulo": "Las rebajas de enero empezarían el día 7",
+   "url": "https://okdiario.com/tecnologia/rebajas-enero-tecnologia-que-suele-bajar-21469636",
+   "resumen": "Es tu siguiente ocasión para cazar una oferta, con muchas webs adelantando descuentos la tarde anterior."
   }
  ]
 }
