@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:52+01:00",
+ "actualizado": "2026-12-31T11:40+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -31,7 +31,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 102,
+   "con_stock": 101,
    "chollo_60d": null,
    "chollo_anio": {
     "id": "1904622",
@@ -97,7 +97,7 @@
     {
      "tienda": "PcComponentes",
      "precio": 1099.99,
-     "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD"
+     "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6"
     },
     {
      "tienda": "Life Informática",
@@ -135,13 +135,13 @@
      "nombre": "PowerColor RX 9070 XT 16GB Hellhound 16Gb GDDR6"
     },
     {
-     "tienda": "Electropolis",
-     "precio": 1374.48,
-     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
+     "tienda": "Coolmod",
+     "precio": 1330.95,
+     "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6"
     },
     {
-     "tienda": "Coolmod",
-     "precio": 1397.95,
+     "tienda": "Electropolis",
+     "precio": 1374.48,
      "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
     },
     {
@@ -376,7 +376,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 40,
+   "con_stock": 41,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -454,8 +454,8 @@
     },
     {
      "tienda": "Alternate",
-     "precio": 1593.0,
-     "nombre": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC NVIDIA 16 GB GDDR7, Tarjeta gráfica"
+     "precio": 1543.0,
+     "nombre": "PNY GeForce RTX 5070 Ti OC, Tarjeta gráfica"
     },
     {
      "tienda": "PCBox / Beep",
@@ -823,7 +823,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 58,
+   "con_stock": 60,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1243,7 +1243,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 544,
+  "comparables": 551,
   "bajan": [],
   "suben": [
    {
@@ -1381,7 +1381,7 @@
   },
   "Alternate": {
    "ofertas": 114,
-   "con_stock": 79,
+   "con_stock": 80,
    "errores": []
   },
   "Neobyte": {
@@ -1410,7 +1410,7 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 187,
+   "ofertas": 185,
    "con_stock": 165,
    "errores": [],
    "tiendas": [
