@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2026-12-31T17:15+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -79,6 +79,18 @@
     "tienda": "Alternate",
     "fuente": "Alternate",
     "vendedor": "Alternate",
+    "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica",
+    "precio": 909.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100124310"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Alternate",
+    "fuente": "Alternate",
+    "vendedor": "Alternate",
     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica",
     "precio": 923.0,
     "stock": true,
@@ -97,18 +109,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.alternate.es/PNY/GeForce-RTX-5060-Ti-ARGB-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100183089"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "Alternate",
-    "fuente": "Alternate",
-    "vendedor": "Alternate",
-    "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X3 OC 16GB, Tarjeta gráfica",
-    "precio": 933.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5060-Ti-TWIN-X3-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100128152"
    },
    {
     "modelo": "RTX 5070",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2026-12-31T17:15+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -562,7 +562,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2026-12-31T17:15+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -650,18 +650,6 @@
    },
    {
     "modelo": "RX 9060 XT 16GB",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCIe 5.0 doble ventilador",
-    "precio": 849.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
     "tienda": "PCBox / Beep",
     "fuente": "Geeknetic",
     "vendedor": "PCBox / Beep",
@@ -745,30 +733,6 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12-gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta gráfica ASRock AMD Radeon RX 9060 XT Challenger 16GB OC GDDR6 PCIe 5.0 DisplayPort HDMI",
-    "precio": 935.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Zotac GAMING GeForce RTX 5070 Twin Edge OC 12 GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 949.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12-gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
-   },
-   {
     "modelo": "RTX 5060 Ti 16GB",
     "tienda": "PowerPlanet",
     "fuente": "Geeknetic",
@@ -827,18 +791,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4-blanca/comprar/"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 998.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    {
     "modelo": "RX 9060 XT 16GB",
@@ -923,18 +875,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-16gb-twin-x2/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-    "precio": 1059.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/"
    },
    {
     "modelo": "RTX 5070",
@@ -1033,18 +973,6 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/"
    },
    {
-    "modelo": "RTX 5070",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
-    "precio": 1098.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
-   },
-   {
     "modelo": "RX 9070 XT",
     "tienda": "Informaticabarata.com",
     "fuente": "Geeknetic",
@@ -1061,12 +989,12 @@
     "tienda": "PcComponentes",
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6",
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
     "precio": 1099.99,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/"
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
    },
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -1103,18 +1031,6 @@
     "envio": 10.65,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 OC 12GB GDDR7 DLSS4",
-    "precio": 1148.96,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-oc-12gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -1154,18 +1070,6 @@
    },
    {
     "modelo": "RX 9060 XT 16GB",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 - Tarjeta gráfica",
-    "precio": 1174.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
@@ -1187,18 +1091,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12-gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "Informaticabarata.com",
-    "fuente": "Geeknetic",
-    "vendedor": "Informaticabarata.com",
-    "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6",
-    "precio": 1211.32,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/"
    },
    {
     "modelo": "RTX 5070",
@@ -1302,11 +1194,23 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
-    "precio": 1275.27,
+    "precio": 1282.74,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/"
+   },
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "Informaticabarata.com",
+    "fuente": "Geeknetic",
+    "vendedor": "Informaticabarata.com",
+    "nombre": "Gigabyte Radeon RX 9070 XT Aorus Elite 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1296.97,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/gigabyte-radeon-rx-9070-xt-aorus-elite-16gb-gddr6-barra-tarjeta-grafica-amd/comprar/"
    },
    {
     "modelo": "RTX 5070",
@@ -1314,7 +1218,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
-    "precio": 1298.37,
+    "precio": 1298.04,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1331,18 +1235,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/asrock-radeon-rx-9070-xt-steel-legend-dark-16gb-gddr6-tarjeta-grafica/comprar/"
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6",
-    "precio": 1330.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/"
    },
    {
     "modelo": "RX 9070",
@@ -1363,18 +1255,6 @@
     "vendedor": "Electropolis",
     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6",
     "precio": 1374.48,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9070 XT",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6",
-    "precio": 1397.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1453,18 +1333,6 @@
     "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc-triple-fan-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
    },
    {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1599.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
-   },
-   {
     "modelo": "RX 9070 XT",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
@@ -1487,18 +1355,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1619.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5070 Ti",
@@ -1550,18 +1406,6 @@
    },
    {
     "modelo": "RTX 5070 Ti",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia",
-    "precio": 1659.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/pny-geforce-rtx-5070-ti-oc-triple-fan-16gb-gddr7-dlss4-barra-tarjeta-grafica-nvidia/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
@@ -1590,7 +1434,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Senetic",
     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1817.76,
+    "precio": 1826.45,
     "stock": true,
     "envio": 10.65,
     "reacondicionado": false,
@@ -1662,7 +1506,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1921.09,
+    "precio": 1920.53,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1687,18 +1531,6 @@
     "vendedor": "Informaticabarata.com",
     "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
     "precio": 1978.28,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
-    "precio": 1999.95,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1739,18 +1571,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/palit-geforce-rtx-5080-infinity-3-16gb-gddr7-reflex-2-rtx-ai-dlss4punto5/comprar/"
-   },
-   {
-    "modelo": "RTX 5080",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2106.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5080",
@@ -1887,7 +1707,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2026-12-31T17:15+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2144,7 +1964,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2026-12-31T17:15+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2425,7 +2245,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2026-12-31T17:15+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2634,7 +2454,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2026-12-31T17:15+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2654,23 +2474,11 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "Sapphire RX 9060 XT Pulse OC 16Gb GDDR6",
-    "precio": 1043.54,
+    "precio": 1043.23,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.ibertronica.es/sapphire-rx-9060-xt-pulse-oc-16gb-gddr6"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "Ibertrónica",
-    "fuente": "Ibertrónica",
-    "vendedor": "Ibertrónica",
-    "nombre": "Asus Dual RTX 5060 TI OC Ed 16Gb GDDR7",
-    "precio": 1046.2,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.ibertronica.es/asus-dual-rtx-5060-ti-oc-ed-16gb-gddr7"
    },
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2709,28 +2517,16 @@
     "url": "https://www.ibertronica.es/zotac-rtx-5060-ti-twin-edge-oc-16gb-gddr7"
    },
    {
-    "modelo": "RX 9070",
+    "modelo": "RTX 5060 Ti 16GB",
     "tienda": "Ibertrónica",
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
-    "nombre": "PowerColor RX 9070 16Gb GDDR6",
-    "precio": 1147.96,
+    "nombre": "Inno3D RTX 5060 Ti Twin X2 16Gb GDDR7",
+    "precio": 1066.62,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://www.ibertronica.es/powercolor-rx-9070-16gb-gddr6"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Ibertrónica",
-    "fuente": "Ibertrónica",
-    "vendedor": "Ibertrónica",
-    "nombre": "Msi RTX 5070 Ventus 2X OC 12Gb GDDR7",
-    "precio": 1155.15,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.ibertronica.es/msi-rtx-5070-ventus-2x-oc-12gb-gddr7"
+    "url": "https://www.ibertronica.es/inno3d-rtx-5060-ti-twin-x2-16gb-gddr7"
    },
    {
     "modelo": "RTX 5070",
@@ -2738,23 +2534,11 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "PNY RTX 5070 12Gb GDDR7",
-    "precio": 1184.19,
+    "precio": 1184.12,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.ibertronica.es/pny-rtx-5070-12gb-gddr7"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Ibertrónica",
-    "fuente": "Ibertrónica",
-    "vendedor": "Ibertrónica",
-    "nombre": "Zotac RTX 5070 Solid OC 12Gb GDDR7",
-    "precio": 1184.61,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.ibertronica.es/zotac-rtx-5070-solid-oc-12gb-gddr7"
    },
    {
     "modelo": "RX 9070",
@@ -2769,12 +2553,48 @@
     "url": "https://www.ibertronica.es/gigabyte-rx-9070-gaming-oc-16gb-gddr6"
    },
    {
+    "modelo": "RTX 5070",
+    "tienda": "Ibertrónica",
+    "fuente": "Ibertrónica",
+    "vendedor": "Ibertrónica",
+    "nombre": "Zotac RTX 5070 Solid OC 12Gb GDDR7",
+    "precio": 1191.93,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.ibertronica.es/zotac-rtx-5070-solid-oc-12gb-gddr7"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Ibertrónica",
+    "fuente": "Ibertrónica",
+    "vendedor": "Ibertrónica",
+    "nombre": "Inno3D RTX 5070 Twin 2X 12Gb GDDR7",
+    "precio": 1203.84,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.ibertronica.es/inno3d-rtx-5070-twin-2x-12gb-gddr7"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Ibertrónica",
+    "fuente": "Ibertrónica",
+    "vendedor": "Ibertrónica",
+    "nombre": "PowerColor RX 9070 16Gb GDDR6",
+    "precio": 1223.59,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.ibertronica.es/powercolor-rx-9070-16gb-gddr6"
+   },
+   {
     "modelo": "RX 9070",
     "tienda": "Ibertrónica",
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "XFX RX 9070 Swift OC Gaming Ed 16Gb GDDR6d",
-    "precio": 1236.41,
+    "precio": 1243.8,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2798,7 +2618,7 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "PowerColor RX 9070 XT Reaper 16Gb GDDR6",
-    "precio": 1363.85,
+    "precio": 1363.43,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2822,7 +2642,7 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "PNY RTX 5070 Ti OC 16Gb GDDR7",
-    "precio": 1829.18,
+    "precio": 1825.68,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2846,7 +2666,7 @@
     "fuente": "Ibertrónica",
     "vendedor": "Ibertrónica",
     "nombre": "Inno3D RTX 5070 Ti X3 16Gb GDDR7",
-    "precio": 1859.75,
+    "precio": 1859.19,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -2855,7 +2675,7 @@
   ]
  },
  "Coolmod": {
-  "fecha": "2026-12-31T04:32+01:00",
+  "fecha": "2026-12-31T19:04+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2918,18 +2738,6 @@
     "url": "https://www.coolmod.com/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-dlss4/"
    },
    {
-    "modelo": "RTX 5070",
-    "tienda": "Coolmod",
-    "fuente": "Coolmod",
-    "vendedor": "Coolmod",
-    "nombre": "Zotac Gaming GeForce RTX 5070 TWIN EDGE OC 12GB GDDR7 DLSS4",
-    "precio": 949.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-dlss4/"
-   },
-   {
     "modelo": "RTX 5060 Ti 16GB",
     "tienda": "Coolmod",
     "fuente": "Coolmod",
@@ -2964,6 +2772,18 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.coolmod.com/asus-dual-geforce-rtx-5070-oc-12gb-gddr7-dlss4/"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Coolmod",
+    "fuente": "Coolmod",
+    "vendedor": "Coolmod",
+    "nombre": "Zotac Gaming GeForce RTX 5070 Twin Edge OC White Edition 12GB GDDR7 DLSS4",
+    "precio": 999.95,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.coolmod.com/zotac-gaming-geforce-rtx-5070-twin-edge-oc-white-edition-12gb-gddr7-dlss4/"
    },
    {
     "modelo": "RX 9070",
