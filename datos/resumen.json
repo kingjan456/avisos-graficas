@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:21+01:00",
+ "actualizado": "2026-12-31T08:02+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -570,7 +570,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 105,
+   "con_stock": 106,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -828,7 +828,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 59,
+   "con_stock": 61,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -858,11 +858,11 @@
     "pais": "ES"
    },
    "posicion": {
-    "dias": 334,
+    "dias": 336,
     "mas_baratos": 1.0,
     "minimo": 989.0,
     "fecha_minimo": "2026-01-13",
-    "normal": 1209.0,
+    "normal": 1213.5,
     "dias_en_objetivo": 25,
     "ultima_en_objetivo": "2026-06-30"
    },
@@ -874,9 +874,9 @@
      "base": "tiendas"
     },
     "7": {
-     "antes": 1886.0,
-     "euros": -2.0,
-     "pct": -0.0010604453870625141,
+     "antes": 1884.0,
+     "euros": 0.0,
+     "pct": 0.0,
      "base": "histórico"
     },
     "30": {
@@ -886,9 +886,9 @@
      "base": "histórico"
     },
     "90": {
-     "antes": 1254.0,
-     "euros": 630.0,
-     "pct": 0.5023923444976077,
+     "antes": 1370.0,
+     "euros": 514.0,
+     "pct": 0.3751824817518248,
      "base": "histórico"
     }
    },
@@ -951,8 +951,8 @@
     },
     {
      "tienda": "Caseking",
-     "precio": 2299.0,
-     "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7"
+     "precio": 2199.0,
+     "nombre": "Gainward GeForce RTX 5080 Phoenix GS, 16384 MB GDDR7"
     },
     {
      "tienda": "Electropolis",
@@ -966,8 +966,6 @@
     }
    ],
    "ultimos_30_dias": {
-    "2026-11-30": 1500.0,
-    "2026-12-01": 1500.0,
     "2026-12-02": 1500.0,
     "2026-12-03": 1167.0,
     "2026-12-04": 1500.0,
@@ -995,6 +993,8 @@
     "2026-12-26": 1884.0,
     "2026-12-27": 1884.0,
     "2026-12-28": 1884.0,
+    "2026-12-29": 1884.0,
+    "2026-12-30": 1846.0,
     "2026-12-31": 1899.99
    }
   },
@@ -1154,7 +1154,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 81,
+   "con_stock": 79,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1203,8 +1203,8 @@
     },
     {
      "tienda": "Alternate",
-     "precio": 909.0,
-     "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica"
+     "precio": 923.0,
+     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica"
     },
     {
      "tienda": "PowerPlanet",
@@ -1253,7 +1253,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 541,
+  "comparables": 542,
   "bajan": [],
   "suben": [
    {
@@ -1391,7 +1391,7 @@
   },
   "Alternate": {
    "ofertas": 114,
-   "con_stock": 79,
+   "con_stock": 78,
    "errores": []
   },
   "Neobyte": {
@@ -1415,8 +1415,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 68,
-   "con_stock": 57,
+   "ofertas": 70,
+   "con_stock": 59,
    "errores": []
   },
   "Geeknetic": {
