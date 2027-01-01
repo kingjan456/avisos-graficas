@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T19:17+01:00",
+ "actualizado": "2027-01-01T21:05+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -207,7 +207,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 35,
+   "con_stock": 36,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -499,7 +499,7 @@
     },
     {
      "tienda": "PcComponentes",
-     "precio": 1761.91,
+     "precio": 1761.89,
      "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4"
     },
     {
@@ -514,7 +514,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 1827.34,
+     "precio": 1859.07,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     }
    ],
@@ -1428,8 +1428,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 182,
-   "con_stock": 163,
+   "ofertas": 183,
+   "con_stock": 164,
    "errores": [],
    "tiendas": [
     "Coolmod",

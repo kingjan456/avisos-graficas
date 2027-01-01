@@ -558,7 +558,7 @@
   ]
  },
  "/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "desde": 999.99,
   "ofertas": [
    {
@@ -592,6 +592,18 @@
     "vendedor": "PowerPlanet",
     "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
     "precio": 1075.94,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
+    "tienda": "Electropolis",
+    "fuente": "Geeknetic",
+    "vendedor": "Electropolis",
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
+    "precio": 1218.1,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -690,7 +702,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "desde": 1514.8,
   "ofertas": [
    {
@@ -767,18 +779,6 @@
    },
    {
     "modelo": "RTX 5070 Ti",
-    "tienda": "Senetic",
-    "fuente": "Geeknetic",
-    "vendedor": "Senetic",
-    "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1827.34,
-    "stock": true,
-    "envio": 10.65,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
     "tienda": "Electropolis",
     "fuente": "Geeknetic",
     "vendedor": "Electropolis",
@@ -788,11 +788,23 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Senetic",
+    "fuente": "Geeknetic",
+    "vendedor": "Senetic",
+    "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
+    "precio": 1859.07,
+    "stock": true,
+    "envio": 10.64,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    }
   ]
  },
  "/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "desde": 1531.99,
   "ofertas": [
    {
@@ -849,7 +861,7 @@
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1761.91,
+    "precio": 1761.89,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -861,7 +873,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Electropolis",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1866.16,
+    "precio": 1842.45,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -873,7 +885,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1920.53,
+    "precio": 1923.11,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1182,7 +1194,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "desde": 942.04,
   "ofertas": [
    {
@@ -1275,7 +1287,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
-    "precio": 1298.04,
+    "precio": 1299.71,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,

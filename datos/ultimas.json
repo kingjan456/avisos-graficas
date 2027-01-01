@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -269,7 +269,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -550,7 +550,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1213,6 +1213,18 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4/comprar/"
    },
    {
+    "modelo": "RX 9070",
+    "tienda": "Electropolis",
+    "fuente": "Geeknetic",
+    "vendedor": "Electropolis",
+    "nombre": "XFX SWIFT AMD Radeon RX 9070 OC Triple Fan 16GB GDDR6 FSR 4 Blanca",
+    "precio": 1218.1,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/xfx-swift-amd-radeon-rx-9070-oc-triple-fan-16gb-gddr6-fsr-4-blanca/comprar/"
+   },
+   {
     "modelo": "RX 9070 XT",
     "tienda": "Informaticabarata.com",
     "fuente": "Geeknetic",
@@ -1302,7 +1314,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4",
-    "precio": 1298.04,
+    "precio": 1299.71,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1542,23 +1554,11 @@
     "fuente": "Geeknetic",
     "vendedor": "PcComponentes",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1761.91,
+    "precio": 1761.89,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4/comprar/"
-   },
-   {
-    "modelo": "RTX 5070 Ti",
-    "tienda": "Senetic",
-    "fuente": "Geeknetic",
-    "vendedor": "Senetic",
-    "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
-    "precio": 1827.34,
-    "stock": true,
-    "envio": 10.65,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5070 Ti",
@@ -1578,11 +1578,23 @@
     "fuente": "Geeknetic",
     "vendedor": "Electropolis",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1866.16,
+    "precio": 1842.45,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4/comprar/"
+   },
+   {
+    "modelo": "RTX 5070 Ti",
+    "tienda": "Senetic",
+    "fuente": "Geeknetic",
+    "vendedor": "Senetic",
+    "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4",
+    "precio": 1859.07,
+    "stock": true,
+    "envio": 10.64,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/comprar/"
    },
    {
     "modelo": "RTX 5070 Ti",
@@ -1626,7 +1638,7 @@
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
     "nombre": "Tarjeta Gráfica Inno3D GeForce® RTX 5070 Ti X3 16GB GDDR7 DLSS4",
-    "precio": 1920.53,
+    "precio": 1923.11,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
@@ -1887,7 +1899,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2144,7 +2156,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2425,7 +2437,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2634,7 +2646,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-01T21:05+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",

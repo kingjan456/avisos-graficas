@@ -1,5 +1,21 @@
 [
  {
+  "fecha": "2027-01-01",
+  "medio": "El Chapuzas Informático",
+  "idioma": "es",
+  "titulo": "Colorful prepara su GeForce RTX 5080 Mini para equipos compactos que no quieran perder potencia",
+  "url": "https://elchapuzasinformatico.com/2027/01/colorful-geforce-rtx-5080-mini-tamano-compacto/",
+  "extracto": "Gracias a una filtración se ha revelado el futuro lanzamiento de la Colorful iGame GeForce RTX 5080 Mini, una tarjeta gráfica que buscará llevar el rendimiento de la gama alta de NVIDIA a equipos gaming de reducidas dimensiones. Y es que, acostumbrados a ver tarjetas gráficas con enormes sistemas…"
+ },
+ {
+  "fecha": "2027-01-01",
+  "medio": "Wccftech",
+  "idioma": "en",
+  "titulo": "Amazon Canada Customer Pays 72% Higher Premium For An RTX 5070 Order, Receives A Dummy GPU With An RTX 5090 Label In Its Place",
+  "url": "https://wccftech.com/amazon-ca-rtx-5070-dummy-card-rtx-5090/",
+  "extracto": "The DRAM shortage and the very nature of the graphics card business mean that buyers will likely never be able to purchase their GPU of choice at the company’s MSRP, but that didn’t stop one customer from forking over $1,369.99 CAD (around $948.10) for an RTX 5070, with the order placed on Amazon…"
+ },
+ {
   "fecha": "2026-12-31",
   "medio": "Wccftech",
   "idioma": "en",
