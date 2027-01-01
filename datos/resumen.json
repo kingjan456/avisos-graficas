@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:28+01:00",
+ "actualizado": "2027-01-01T15:17+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -386,7 +386,7 @@
     "url": "https://www.neobyte.es/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tarjeta-grafica-26553.html"
    },
    "reacondicionada": null,
-   "con_stock": 40,
+   "con_stock": 41,
    "chollo_60d": {
     "id": "2095389",
     "fecha": "2026-11-28T16:08+00:00",
@@ -478,11 +478,6 @@
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     },
     {
-     "tienda": "Pixmania",
-     "precio": 1614.99,
-     "nombre": "PNY GeForce RTX 5070 Ti OC"
-    },
-    {
      "tienda": "PowerPlanet",
      "precio": 1624.95,
      "nombre": "PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
@@ -496,6 +491,11 @@
      "tienda": "Caseking",
      "precio": 1699.0,
      "nombre": "ZOTAC GAMING GeForce RTX 5070 Ti Solid SFF OC, 16384 MB GDDR7"
+    },
+    {
+     "tienda": "Pixmania",
+     "precio": 1756.88,
+     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "PcComponentes",
@@ -677,14 +677,14 @@
      "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4"
     },
     {
+     "tienda": "Electropolis",
+     "precio": 1168.26,
+     "nombre": "I3D 12GB D7 RTX 5070 TWIN X2 OC, Tarjeta gráfica"
+    },
+    {
      "tienda": "Ibertrónica",
      "precio": 1184.12,
      "nombre": "PNY RTX 5070 12Gb GDDR7"
-    },
-    {
-     "tienda": "Electropolis",
-     "precio": 1209.73,
-     "nombre": "Zotac GAMING GeForce RTX 5070 Twin Edge OC 12 GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
      "tienda": "Pixmania",
@@ -1219,14 +1219,14 @@
      "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
     },
     {
-     "tienda": "PcComponentes",
-     "precio": 994.51,
-     "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
-    },
-    {
      "tienda": "Coolmod",
      "precio": 998.95,
      "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC 16GB GDDR7 Reflex 2 RTX AI DLSS4"
+    },
+    {
+     "tienda": "PcComponentes",
+     "precio": 1000.37,
+     "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
     },
     {
      "tienda": "Ibertrónica",
@@ -1235,7 +1235,7 @@
     },
     {
      "tienda": "Electropolis",
-     "precio": 1058.49,
+     "precio": 1058.25,
      "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
     },
     {
@@ -1423,8 +1423,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 181,
-   "con_stock": 164,
+   "ofertas": 183,
+   "con_stock": 165,
    "errores": [],
    "tiendas": [
     "Coolmod",
@@ -1438,7 +1438,7 @@
    ]
   },
   "Chollometro": {
-   "ofertas": 103,
+   "ofertas": 96,
    "errores": []
   },
   "Mydealz": {
