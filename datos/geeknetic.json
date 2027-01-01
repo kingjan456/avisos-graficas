@@ -24,7 +24,7 @@
     "precio": 1100.99,
     "stock": true,
     "envio": 0.0,
-    "reacondicionado": false,
+    "reacondicionado": true,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-radeon-rx-9070-xt-steel-legend-oc-16gb-gddr6/comprar/"
    },
    {
@@ -282,7 +282,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6/comprar/": {
-  "fecha": "2027-01-01T11:40+01:00",
+  "fecha": "2027-01-02T00:04+01:00",
   "desde": 1099.99,
   "ofertas": [
    {
@@ -324,7 +324,7 @@
   ]
  },
  "/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/": {
-  "fecha": "2027-01-01T11:40+01:00",
+  "fecha": "2027-01-02T00:04+01:00",
   "desde": 929.99,
   "ofertas": [
    {
@@ -365,6 +365,18 @@
    },
    {
     "modelo": "RX 9070",
+    "tienda": "Electropolis",
+    "fuente": "Geeknetic",
+    "vendedor": "Electropolis",
+    "nombre": "Sapphire NITRO+ AMD Radeon RX 9070 Gaming OC 16GB GDDR6 FSR 4",
+    "precio": 1448.5,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
+   },
+   {
+    "modelo": "RX 9070",
     "tienda": "Pixmania",
     "fuente": "Geeknetic",
     "vendedor": "Pixmania",
@@ -374,23 +386,11 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
-   },
-   {
-    "modelo": "RX 9070",
-    "tienda": "Electropolis",
-    "fuente": "Geeknetic",
-    "vendedor": "Electropolis",
-    "nombre": "Sapphire NITRO+ AMD Radeon RX 9070 Gaming OC 16GB GDDR6 FSR 4",
-    "precio": 1531.18,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    }
   ]
  },
  "/comparador-precios/tarjeta-grafica-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6/comprar/": {
-  "fecha": "2027-01-01T11:40+01:00",
+  "fecha": "2027-01-02T00:04+01:00",
   "desde": 929.99,
   "ofertas": [
    {
@@ -816,7 +816,7 @@
     "precio": 1531.99,
     "stock": true,
     "envio": 0.0,
-    "reacondicionado": false,
+    "reacondicionado": true,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4/comprar/"
    },
    {
@@ -1296,7 +1296,7 @@
   ]
  },
  "/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/": {
-  "fecha": "2027-01-01T11:40+01:00",
+  "fecha": "2027-01-02T00:04+01:00",
   "desde": 1899.99,
   "ofertas": [
    {
@@ -1403,7 +1403,7 @@
     "nombre": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Reflex 2 RTX AI DLSS4",
     "precio": 2452.9,
     "stock": true,
-    "envio": 10.65,
+    "envio": 10.64,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
@@ -1488,7 +1488,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/": {
-  "fecha": "2027-01-01T11:40+01:00",
+  "fecha": "2027-01-02T00:04+01:00",
   "desde": 1937.99,
   "ofertas": [
    {
@@ -1500,7 +1500,7 @@
     "precio": 1937.99,
     "stock": true,
     "envio": 0.0,
-    "reacondicionado": false,
+    "reacondicionado": true,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
    },
    {
@@ -1617,9 +1617,9 @@
     "fuente": "Geeknetic",
     "vendedor": "Senetic",
     "nombre": "Tarjeta Gráfica ZOTAC GeForce® RTX 5080 Solid OC White 16GB GDDR7 DLSS4",
-    "precio": 2627.21,
+    "precio": 2627.25,
     "stock": true,
-    "envio": 10.65,
+    "envio": 10.64,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-zotac-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4/comprar/"
    }
@@ -1668,7 +1668,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/": {
-  "fecha": "2027-01-01T11:40+01:00",
+  "fecha": "2027-01-02T00:04+01:00",
   "desde": 749.99,
   "ofertas": [
    {
@@ -1782,7 +1782,7 @@
     "precio": 781.99,
     "stock": true,
     "envio": 0.0,
-    "reacondicionado": false,
+    "reacondicionado": true,
     "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
    },
    {
