@@ -1,10 +1,11 @@
-"""Punto de entrada: python -m avisos [auto|precios|correo|tiendas] [--previa carpeta]
+"""Punto de entrada: python -m avisos [auto|precios|correo|tiendas|prueba] [--previa carpeta]
 
 auto     Lo que ejecuta GitHub cada pocos minutos. Mira chollos siempre, las tiendas cada 2 horas,
          avisa si hay algo bueno y manda el correo diario cuando toca.
 precios  Igual que auto, pero obliga a mirar las tiendas.
 correo   Mira las tiendas y manda ya el correo diario.
 tiendas  Solo comprueba qué tiendas responden. No guarda ni envía nada.
+prueba   Manda un aviso de chollo inventado, marcado como prueba, para ver que llega.
 
 --previa Guarda los correos como HTML en una carpeta en lugar de enviarlos, y no toca los datos.
 """
@@ -12,33 +13,38 @@ import argparse
 import json
 import os
 import sys
+from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import correo, historico as h, noticias, tiendas
-from .analisis import analizar, buscar_avisos, marcar_avisados, mercado
+from . import correo, historico as h, noticias, redactor, tiendas
+from .analisis import analizar, buscar_avisos, limites, marcar_avisados, mercado, novedades
 
 HORAS_ENTRE_TIENDAS = 1.8
 HORAS_ENTRE_HISTORICOS = 6
-MINUTOS_DE_ESPERA = 45  # lo que espera el correo diario al análisis de Claude
 HORAS_VALIDAS = 24  # cuánto sirve el último precio leído de una tienda que ahora bloquea
+AVISO_DE_PRUEBA = {"clave": "prueba", "nivel": "chollo", "modelo": "RX 9070 XT", "precio": 799.0, "tienda": "Tienda inventada",
+                   "nombre": "Esto es una prueba: no es una oferta real", "url": "https://github.com", "cupon": "", "reacondicionado": False,
+                   "motivo": "Así te llegará un chollo de verdad.", "objetivo": 800, "mejora": 85}
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(prog="avisos", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("orden", nargs="?", default="auto", choices=["auto", "precios", "correo", "tiendas"])
+    ap.add_argument("orden", nargs="?", default="auto", choices=["auto", "precios", "correo", "tiendas", "prueba"])
     ap.add_argument("--previa", type=Path)
     args = ap.parse_args()
     config = json.loads((h.RAIZ / "config.json").read_text(encoding="utf-8"))
 
     if args.orden == "tiendas":
         return probar_tiendas(config)
+    if args.orden == "prueba":
+        _entregar(correo.correo_aviso([AVISO_DE_PRUEBA], prueba=True), args.previa, "prueba")
+        return 0
 
     estado = h.leer_json("estado.json", {})
     ahora = h.ahora_local(config["zona_horaria"])
     hoy = ahora.date().isoformat()
-    toca_correo = args.orden == "correo" or toca_diario(
-        config, estado, ahora, correo.hay_credenciales(), bool(h.leer_analisis(hoy)))
+    toca_correo = args.orden == "correo" or toca_diario(config, estado, ahora, correo.hay_credenciales())
     completo = (args.orden != "auto" or toca_correo or not estado.get("ultimo_completo")
                 or h.horas_desde(estado["ultimo_completo"], ahora) >= HORAS_ENTRE_TIENDAS)
 
@@ -71,38 +77,47 @@ def main():
         productos = h.anotar_productos(productos, ofertas, hoy)
     if args.previa:
         precios, chollos = h.leer_precios(), {c["id"]: c for c in h.leer_chollos()}
-        precios += [{"fecha": hoy, **o} for o in ofertas if o["stock"] and not o["reacondicionado"]]
+        precios += [{**o, "fecha": hoy} for o in ofertas if o["stock"] and not o["reacondicionado"]]
         chollos.update({c["id"]: c for c in chollos_nuevos})
         chollos = list(chollos.values())
     else:
         chollos = h.anotar_chollos(chollos_nuevos)
         precios = h.anotar_precios(ofertas, hoy) if completo else h.leer_precios()
 
-    avisos = buscar_avisos(config, ofertas, chollos_nuevos, precios, estado, hoy, ahora, historico)
-    print(f"Avisos: {len(avisos)}")
-    if avisos and _entregar(correo.correo_aviso(avisos), args.previa, "aviso"):
-        marcar_avisados(estado, avisos, ahora)
-
     if completo:
         ultimas = h.leer_json("ultimas.json", {})
-        guardadas = rescatar(informe, ultimas, ahora, ofertas)
-        res = analizar(config, ofertas + guardadas, precios, chollos, hoy, historico, productos)
-        print("Veredicto:", res["veredicto"]["titular"])
-        estado["ultimo_completo"] = ahora.isoformat(timespec="minutes")
-        estado["mercado"] = mercado(res["modelos"])
+        ofertas_y_guardadas = ofertas + rescatar(informe, ultimas, ahora, ofertas)
+        res = analizar(config, ofertas_y_guardadas, precios, chollos, hoy, historico)
+        minimos = h.anotar_minimos(h.leer_minimos(), res["modelos"], ahora)
+        estado.update(ultimo_completo=ahora.isoformat(timespec="minutes"), mercado=mercado(res["modelos"]), limites=limites(res["modelos"]))
         if not args.previa:
-            _guardar_resumen(res, informe, ahora)
             h.escribir_json("ultimas.json", recordar(ultimas, ofertas, ahora))
             h.escribir_json("geeknetic.json", cache)
             h.escribir_productos(productos)
-        if toca_correo:
-            partes = correo.correo_diario(res, config, chollos, informe, h.leer_analisis(hoy), titulares)
-            if not args.previa:
-                # Se anota antes de enviar: si Gmail falla, el siguiente intento espera una hora.
-                estado["ultimo_intento"] = ahora.isoformat(timespec="minutes")
-                h.escribir_json("estado.json", estado)
-            if _entregar(partes, args.previa, "diario") and args.orden != "correo":
+            h.escribir_minimos(minimos)
+
+    avisos = buscar_avisos(config, ofertas, chollos_nuevos, estado, ahora)
+    print(f"Avisos: {len(avisos)}", [(a["nivel"], a["modelo"], a["precio"], a["tienda"]) for a in avisos])
+    if avisos and _entregar(correo.correo_aviso(avisos), args.previa, "aviso"):
+        marcar_avisados(estado, avisos, ahora)
+
+    if toca_correo:
+        desde = datetime.fromisoformat(estado["correo_anterior"]) if estado.get("correo_anterior") else ahora - timedelta(days=1)
+        textos = redactor.redactar(res, config, historico, minimos, novedades(productos, res["modelos"], hoy), chollos,
+                                   ofertas_y_guardadas, desde, ahora, estado)
+        nuevas = noticias.elegir(titulares, estado.get("noticias_enviadas", []))
+        partes = correo.correo_diario(res, textos, config, precios, chollos, informe, nuevas)
+        if not args.previa and args.orden != "correo":
+            # Se anota antes de enviar: si Gmail falla, el siguiente intento espera una hora.
+            estado["ultimo_intento"] = ahora.isoformat(timespec="minutes")
+            h.escribir_json("estado.json", estado)
+        if _entregar(partes, args.previa, "diario"):
+            if args.orden != "correo":  # uno pedido a mano no sustituye al de la mañana
                 estado["ultimo_correo"] = hoy
+            estado.update(correo_anterior=ahora.isoformat(timespec="minutes"), consejo=textos["firma"],
+                          noticias_enviadas=(estado.get("noticias_enviadas", []) + [n["url"] for n in nuevas])[-60:])
+            h.marcar_en_correo(productos, hoy)
+            h.escribir_productos(productos)
     if not args.previa and (completo or avisos):
         h.escribir_json("estado.json", estado)
 
@@ -112,14 +127,9 @@ def toca_historico(estado, ahora):
     return not ultimo or h.horas_desde(ultimo, ahora) >= HORAS_ENTRE_HISTORICOS
 
 
-def toca_diario(config, estado, ahora, puede_enviar, hay_analisis=True):
-    """¿Sale ahora el correo de cada mañana? Uno al día, y si falla se reintenta cada hora.
-
-    Espera un rato al análisis de Claude. Si no llega, sale sin él.
-    """
+def toca_diario(config, estado, ahora, puede_enviar):
+    """¿Sale ahora el correo de cada mañana? Uno al día, y si falla se reintenta cada hora."""
     if not puede_enviar or ahora.hour < config["hora_correo"]:
-        return False
-    if not hay_analisis and ahora.hour == config["hora_correo"] and ahora.minute < MINUTOS_DE_ESPERA:
         return False
     if estado.get("ultimo_correo") == ahora.date().isoformat():
         return False
@@ -178,19 +188,6 @@ def _entregar(partes, previa, nombre):
     correo.enviar(*partes)
     print("Enviado:", partes[0])
     return True
-
-
-def _guardar_resumen(res, informe, ahora):
-    """Lo que lee la tarea de Claude cada mañana para escribir su análisis."""
-    modelos = []
-    for m in res["modelos"]:
-        r = {k: v for k, v in m.items() if k not in ("dias", "por_tienda")}
-        r["tiendas"] = [{k: o[k] for k in ("tienda", "precio", "nombre")} for o in m["por_tienda"]]
-        r["ultimos_30_dias"] = dict(list(m["dias"].items())[-30:])
-        modelos.append(r)
-    h.escribir_json("resumen.json", {
-        "actualizado": ahora.isoformat(timespec="minutes"), "veredicto": res["veredicto"], "modelos": modelos,
-        "novedades_desde_ayer": res["novedades"], "chollos_recientes": res["chollos"], "fuentes": informe})
 
 
 def probar_tiendas(config):

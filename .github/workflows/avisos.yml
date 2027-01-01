@@ -3,20 +3,20 @@ name: Avisos de gráficas
 on:
   schedule:
     # Cada 15 minutos. El programa decide qué toca: chollos siempre, tiendas cada 2 horas
-    # y el correo diario a partir de las 8:00 de Madrid, en cuanto está el análisis de Claude.
+    # y el correo diario en la primera pasada a partir de las 8:00 de Madrid.
     - cron: "7,22,37,52 * * * *"
   push:
-    # Segundo disparador del correo diario, por si el horario de arriba se retrasa: cuando Claude sube su análisis.
-    # También se ejecuta al cambiar este archivo o los objetivos de config.json. Si el mensaje del commit lleva [correo], el correo sale ya.
+    # También se ejecuta al cambiar este archivo o los objetivos de config.json. Si el mensaje del commit lleva
+    # [correo], el correo diario sale ya. Con [prueba] sale un aviso de chollo inventado.
     branches: [main]
-    paths: [".github/workflows/avisos.yml", "datos/analisis.json", "config.json"]
+    paths: [".github/workflows/avisos.yml", "config.json"]
   workflow_dispatch:
     inputs:
       orden:
         description: "Qué hacer"
         type: choice
         default: correo
-        options: [correo, auto, precios, tiendas]
+        options: [correo, auto, precios, tiendas, prueba]
 
 permissions:
   contents: write
@@ -36,7 +36,7 @@ jobs:
           GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
           GMAIL_CLAVE: ${{ secrets.GMAIL_CLAVE }}
           DESTINO: ${{ secrets.DESTINO }}
-          ORDEN: ${{ inputs.orden || (contains(github.event.head_commit.message, '[correo]') && 'correo') || 'auto' }}
+          ORDEN: ${{ inputs.orden || (contains(github.event.head_commit.message, '[correo]') && 'correo') || (contains(github.event.head_commit.message, '[prueba]') && 'prueba') || 'auto' }}
         run: python3 -m avisos "$ORDEN"
 
       - name: Guardar datos

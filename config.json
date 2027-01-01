@@ -5,9 +5,7 @@
   "hora_correo": 8,
   "zona_horaria": "Europe/Madrid",
   "aviso": {
-    "bajada_real_minima": 0.20,
     "descuento_sobre_mercado": 0.15,
-    "margen_bajada_sobre_objetivo": 1.15,
     "factor_reacondicionado": 0.85,
     "horas_max_chollo": 24,
     "repetir_si_baja": 0.03,

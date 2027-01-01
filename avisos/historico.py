@@ -13,8 +13,10 @@ CAMPOS_PRECIOS = ["fecha", "modelo", "tienda", "precio", "nombre", "url"]
 CAMPOS_CHOLLOS = ["id", "fecha", "fin", "modelo", "precio", "comercio", "titulo", "cupon",
                   "caducado", "reacondicionado", "url", "pais"]
 CAMPOS_HISTORICO = ["fecha", "modelo", "precio"]
+CAMPOS_MINIMOS = ["cuando", "modelo", "precio", "tienda", "nombre", "url"]
 DIAS_CLAVADO = 21
 DIAS_PRODUCTO = 120  # un producto que nadie vende desde hace tanto se olvida
+DIAS_MINIMOS = 400
 
 
 def ahora_local(zona):
@@ -51,23 +53,6 @@ def escribir_json(nombre, valor):
                                 encoding="utf-8", newline="\n")
 
 
-def leer_analisis(hoy):
-    """El análisis que deja Claude cada mañana. Si falta, es viejo o está mal escrito, se ignora."""
-    try:
-        a = leer_json("analisis.json", None)
-    except (ValueError, OSError) as e:
-        print("Análisis ignorado, no se puede leer:", e)
-        return None
-    if not isinstance(a, dict) or a.get("fecha") != hoy:
-        return None
-    parrafos, noticias = a.get("parrafos"), a.get("noticias")
-    return {"fecha": hoy,
-            "parrafos": [p for p in parrafos if isinstance(p, str)] if isinstance(parrafos, list) else [],
-            "noticias": [n for n in noticias if isinstance(n, dict)] if isinstance(noticias, list) else [],
-            "modelos": {k: v for k, v in (a.get("modelos") or {}).items() if isinstance(v, str)}
-            if isinstance(a.get("modelos"), dict) else {}}
-
-
 def leer_precios():
     filas = _leer_csv(DATOS / "precios.csv")
     for f in filas:
@@ -87,6 +72,30 @@ def anotar_precios(ofertas, fecha):
     salida = [filas[k] for k in sorted(filas)]
     _escribir_csv(DATOS / "precios.csv", CAMPOS_PRECIOS, salida)
     return salida
+
+
+def leer_minimos():
+    """Cada vez que ha cambiado la más barata de un modelo: cuándo, a qué precio y en qué tienda."""
+    filas = _leer_csv(DATOS / "minimos.csv")
+    for f in filas:
+        f["precio"], f["cuando"] = float(f["precio"]), datetime.fromisoformat(f["cuando"])
+    return filas
+
+
+def anotar_minimos(minimos, modelos, ahora):
+    """Añade una fila por modelo solo si ha cambiado el precio o la tienda de la más barata."""
+    ultimo = {f["modelo"]: f for f in minimos}
+    nuevas = []
+    for m in modelos:
+        previo = ultimo.get(m["modelo"])
+        if m["mejor"] and (not previo or (previo["precio"], previo["tienda"]) != (m["precio"], m["mejor"]["tienda"])):
+            nuevas.append({"cuando": ahora.replace(second=0, microsecond=0), "modelo": m["modelo"], "precio": m["precio"],
+                           **{k: m["mejor"][k] for k in ("tienda", "nombre", "url")}})
+    return [f for f in minimos if ahora - f["cuando"] < timedelta(days=DIAS_MINIMOS)] + nuevas
+
+
+def escribir_minimos(minimos):
+    _escribir_csv(DATOS / "minimos.csv", CAMPOS_MINIMOS, [{**f, "cuando": f["cuando"].isoformat(timespec="minutes")} for f in minimos])
 
 
 def leer_chollos():
@@ -152,7 +161,8 @@ def anotar_historico(nuevo):
 def anotar_productos(productos, ofertas, hoy):
     """Apunta el precio de cada producto en cada tienda, solo cuando cambia. Así se compara la misma gráfica.
 
-    productos: {"tienda|url": {"modelo", "tienda", "nombre", "url", "visto", "precios": [[fecha, precio], ...]}}
+    productos: {"tienda|url": {"modelo", "tienda", "nombre", "url", "visto", "precios": [[fecha, precio], ...],
+    "en_correo": precio que tenía en el último correo diario}}
     """
     for o in ofertas:
         if not o["stock"] or o["reacondicionado"]:
@@ -165,6 +175,14 @@ def anotar_productos(productos, ofertas, hoy):
             p["precios"].append([hoy, o["precio"]])
     limite = (date.fromisoformat(hoy) - timedelta(days=DIAS_PRODUCTO)).isoformat()
     return {k: v for k, v in sorted(productos.items()) if v["visto"] >= limite}
+
+
+def marcar_en_correo(productos, hoy):
+    """Recuerda el precio de cada gráfica al salir el correo, para comparar con él en el siguiente."""
+    for p in productos.values():
+        p.pop("en_correo", None)
+        if p["visto"] == hoy:
+            p["en_correo"] = p["precios"][-1][1]
 
 
 def escribir_productos(productos):

@@ -1,13 +1,13 @@
 """Titulares sobre el precio de las gráficas, leídos de los canales RSS de varios medios.
 
-Cada canal solo guarda sus últimos días, así que aquí se van acumulando. Los usa la tarea de Claude,
-que desde su nube no puede abrir esas webs, y el correo cuando un día no hay análisis.
+Cada canal solo guarda sus últimos días, así que aquí se van acumulando. El correo lleva como mucho tres,
+elegidas con una puntuación sencilla, y nunca repite una noticia ni otra que cuente lo mismo.
 """
 import html
 import re
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 from .tiendas import Navegador
@@ -45,6 +45,47 @@ def relevante(titulo, extracto=""):
     todo = f"{titulo} {extracto}"
     en_titular = bool(_GRAFICAS.search(titulo)) + bool(_MERCADO.search(titulo))
     return en_titular >= 1 and bool(_GRAFICAS.search(todo)) and bool(_MERCADO.search(todo))
+
+
+# Para elegir las del correo. Suman las que hablan de las gráficas vigiladas y de su precio o de un lanzamiento.
+_VIGILADAS = re.compile(r"\bRX ?90[67]0|\bRX ?9000|\bRTX ?50[678]0|\bRTX ?50\b|\bRadeon", re.I)
+_SECTOR = re.compile(r"tarjetas? gr[áa]ficas?|graphics cards?|Grafikkarten?|\bGDDR\d|\bAMD\b|\bNVIDIA\b|\bGeForce", re.I)
+_PRECIO = re.compile(
+    r"\bpreci|\bprice|\bpreis|\bsub(e|en|ir|ida|irá|irán)\b|\bbaj(a|an|ar|ada|ará|arán)\b|\bcar[ao]s?\b|\bencarec|\babarat|\bteurer|"
+    r"\bgünstiger|\bshortage|\bescasez|\bstock\b|\brebajas?\b", re.I)
+_LANZAMIENTO = re.compile(r"\bCES 20\d\d|\bpr[óo]xima generaci|\bnuevas tarjetas|\bnext.gen|\bnächste\w* Generation|\bretras|\baplaz|\bdelay", re.I)
+_CERCA = re.compile(r"Españ|Europ|\beuros?\b|€", re.I)
+_LEJOS = re.compile(
+    r"Moore Threads|\bMTT\b|data.?cent|centros? de datos|\bIA\b|\bAI\b|\bKI\b|\bdriver|treiber|placas? base|motherboard|mainboard|power supply|"
+    r"fuente de alimentaci|Steam Machine|contraband|smuggl|Corea|Korea|China|Canad|\brobo|\btheft|\bscam|estafa|\breview\b|\ban[áa]lisis\b|"
+    r"\(PR\)|\bRTX ?[34]0\d0|\bArc\b|\bIntel\b|Elon Musk|\boverclock", re.I)
+PUNTOS_MINIMOS = 4
+
+
+def puntuar(n):
+    t = n["titulo"]
+    if _LEJOS.search(t) or not (_PRECIO.search(t) or _LANZAMIENTO.search(t)):
+        return 0
+    return (2 * bool(_VIGILADAS.search(t)) + bool(_SECTOR.search(t)) + 2 * bool(_PRECIO.search(t)) + 2 * bool(_LANZAMIENTO.search(t))
+            + bool(_CERCA.search(t)) + (n["idioma"] == "es"))
+
+
+def _claves(titulo):
+    """Nombres propios y números: si dos titulares comparten dos, cuentan lo mismo aunque cambie el idioma."""
+    return {p.lower() for p in re.findall(r"\b(?:[A-Z]{3,}|\d+(?:[.,]\d+)?)\b", titulo)} - {"rtx", "gpu", "amd"}
+
+
+def elegir(titulares, enviadas=(), maximo=3):
+    """Las noticias nuevas que más afectan a la compra. enviadas: url de las que ya han salido en otro correo."""
+    vistas = [_claves(n["titulo"]) for n in titulares if n["url"] in enviadas]
+    salida = []
+    for n in sorted(titulares, key=lambda n: (-puntuar(n), -date.fromisoformat(n["fecha"]).toordinal())):
+        claves = _claves(n["titulo"])
+        if puntuar(n) < PUNTOS_MINIMOS or n["url"] in enviadas or any(len(claves & v) >= 2 for v in vistas):
+            continue
+        vistas.append(claves)
+        salida.append(n)
+    return salida[:maximo]
 
 
 def _limpio(texto, largo):

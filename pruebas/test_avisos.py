@@ -1,19 +1,22 @@
 """Pruebas sin internet. Ejecutar con: python -m unittest discover pruebas"""
+import contextlib
 import html
+import io
 import json
 import struct
 import sys
 import tempfile
 import unittest
 import urllib.error
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from avisos import analisis, correo, grafico, historico, noticias, tiendas  # noqa: E402
-from avisos.__main__ import recordar, rescatar, toca_diario  # noqa: E402
+from avisos import analisis, correo, grafico, historico, noticias, redactor, tiendas  # noqa: E402
+import avisos.__main__ as principal  # noqa: E402
+from avisos.__main__ import AVISO_DE_PRUEBA, recordar, rescatar, toca_diario  # noqa: E402
 from avisos.modelos import es_reacondicionado, identificar  # noqa: E402
 
 CONFIG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
@@ -34,6 +37,22 @@ def chollo(modelo="RX 9070", precio=667.0, hace_horas=1, **k):
     return {"id": "1", "fecha": f, "fin": "", "modelo": modelo, "precio": precio, "comercio": "Amazon",
             "titulo": modelo, "cupon": "", "caducado": False, "reacondicionado": False,
             "url": "https://www.chollometro.com/ofertas/x-1", **k}
+
+
+def minimo(precio, hace_horas, modelo="RX 9070 XT", tienda="Tienda"):
+    """Fila de datos/minimos.csv."""
+    return {"cuando": AHORA - timedelta(hours=hace_horas), "modelo": modelo, "precio": precio, "tienda": tienda,
+            "nombre": modelo, "url": f"https://ejemplo.es/{modelo}-{precio}"}
+
+
+def diario(ofertas, minimos=(), chollos=(), productos=None, estado=None, historico_=None, informe=None, ahora=AHORA, titulares=(), precios=(),
+           config=CONFIG):
+    """Monta el correo diario completo. Devuelve (textos, asunto, texto plano, html, imágenes)."""
+    hoy, historico_ = ahora.date().isoformat(), historico_ or {}
+    res = analisis.analizar(config, list(ofertas), list(precios), list(chollos), hoy, historico_)
+    textos = redactor.redactar(res, config, historico_, list(minimos), analisis.novedades(productos or {}, res["modelos"], hoy), list(chollos),
+                               list(ofertas), ahora - timedelta(days=1), ahora, estado or {})
+    return (textos, *correo.correo_diario(res, textos, config, list(precios), list(chollos), informe or {}, titulares))
 
 
 class Modelos(unittest.TestCase):
@@ -191,10 +210,12 @@ class Bloqueos(unittest.TestCase):
         with mock.patch.object(tiendas.Navegador, "leer", leer):
             self.assertEqual(len(tiendas._mirar(tiendas.leer_coolmod, ["https://a", "https://b"])[1]), 2)
 
-    def test_el_correo_dice_que_tienda_falta(self):
-        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
-        cuerpo = correo.correo_diario(r, CONFIG, [], {"PcComponentes": {"ofertas": 0, "errores": ["403"]}})[2]
-        self.assertIn("PcComponentes: <b>no me ha dejado leer precios</b>", cuerpo)
+    def test_el_pie_distingue_bloqueada_de_vacia(self):
+        cuerpo = diario([oferta()], informe={"Coolmod": {"ofertas": 0, "errores": ["403"]}, "Mydealz": {"ofertas": 0, "errores": []},
+                                             "Neobyte": {"ofertas": 5, "errores": []}})[3]
+        self.assertIn("Coolmod: <b>no me ha dejado leer precios</b>", cuerpo)
+        self.assertIn("Mydealz: leída, hoy no tiene ninguna oferta", cuerpo)
+        self.assertIn("He leído Neobyte.", cuerpo)
 
 
 class UltimosPrecios(unittest.TestCase):
@@ -205,7 +226,7 @@ class UltimosPrecios(unittest.TestCase):
         informe = {"Coolmod": {"ofertas": 0, "errores": ["403"]}}
         o = rescatar(informe, ultimas, AHORA)[0]
         self.assertEqual((o["horas"], informe["Coolmod"]["horas"]), (5, 5))
-        cuerpo = correo.correo_diario(analisis.analizar(CONFIG, [o], [], [], HOY), CONFIG, [], informe)[2]
+        cuerpo = diario([o], informe=informe)[3]
         self.assertIn("visto hace 5 h", cuerpo)
         self.assertIn("uso los de hace 5 h", cuerpo)
 
@@ -222,34 +243,9 @@ class UltimosPrecios(unittest.TestCase):
         self.assertEqual(rescatar({"Coolmod": {"ofertas": 9, "errores": []}}, ultimas, AHORA), [])
 
 
-class AnalisisDeClaude(unittest.TestCase):
-    def leer(self, contenido):
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(historico, "DATOS", Path(d)):
-            if contenido is not None:
-                (Path(d) / "analisis.json").write_text(contenido, encoding="utf-8")
-            return historico.leer_analisis(HOY)
-
-    def test_uno_malo_no_tumba_el_correo(self):
-        for malo in (None, "", "{roto", "[]", '"texto"', '{"fecha": "2020-01-01", "parrafos": ["x"]}'):
-            with self.subTest(malo):
-                self.assertIsNone(self.leer(malo))
-        raro = self.leer(json.dumps({"fecha": HOY, "parrafos": "suelto", "noticias": ["x", {"titulo": "ok"}], "modelos": ["x"]}))
-        self.assertEqual(raro["modelos"], {})
-        self.assertEqual((raro["parrafos"], raro["noticias"]), ([], [{"titulo": "ok"}]))
-        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
-        self.assertIn("ok", correo.correo_diario(r, CONFIG, [], {}, raro)[2])
-
-    def test_uno_bueno_sale(self):
-        a = self.leer(json.dumps({"fecha": HOY, "parrafos": ["Hoy esperaría."], "noticias": [], "modelos": {"RX 9070 XT": "Justo en tu tope."}}))
-        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
-        cuerpo = correo.correo_diario(r, CONFIG, [], {}, a)[2]
-        self.assertIn("Hoy esperaría.", cuerpo)
-        self.assertIn("Justo en tu tope.", cuerpo)
-
-
 class Avisos(unittest.TestCase):
-    def buscar(self, ofertas=(), chollos=(), precios=(), estado=None):
-        return analisis.buscar_avisos(CONFIG, list(ofertas), list(chollos), list(precios), estado or {}, HOY, AHORA)
+    def buscar(self, ofertas=(), chollos=(), estado=None, ahora=AHORA):
+        return analisis.buscar_avisos(CONFIG, list(ofertas), list(chollos), estado or {}, ahora)
 
     def test_chollo_nuevo_avisa_y_caducado_o_viejo_no(self):
         self.assertEqual(len(self.buscar(chollos=[chollo()])), 1)
@@ -270,16 +266,32 @@ class Avisos(unittest.TestCase):
     def test_sin_stock_no_avisa(self):
         self.assertEqual(self.buscar(ofertas=[oferta(precio=600.0, stock=False)]), [])
 
-    def test_bajada_real_necesita_historico(self):
-        dias = [{"fecha": f"2026-12-{d:02d}", "modelo": "RX 9070 XT", "precio": 1100.0} for d in range(10, 26)]
-        self.assertEqual(self.buscar(ofertas=[oferta(precio=850.0)]), [])
-        r = self.buscar(ofertas=[oferta(precio=850.0)], precios=dias)
-        self.assertIn("23 %", r[0]["motivo"])
+    def test_buen_precio_aunque_no_llegue_al_objetivo(self):
+        estado = {"limites": {"RX 9070 XT": 855, "RTX 5080": 1050}}
+        r = self.buscar(ofertas=[oferta(precio=849.0)], estado=estado)
+        self.assertEqual((r[0]["nivel"], correo.correo_aviso(r)[0]), ("bueno", "Buen precio: RX 9070 XT a 849 € en Tienda"))
+        self.assertEqual(self.buscar(ofertas=[oferta(precio=860.0)], estado=estado), [])
+        self.assertEqual(self.buscar(ofertas=[oferta(precio=849.0, envio=10.0)], estado=estado), [])  # cuenta el envío
+        self.assertEqual(self.buscar(ofertas=[oferta(precio=800.0, reacondicionado=True)], estado=estado), [])
+
+    def test_buen_precio_avisa_una_vez_al_dia_por_modelo(self):
+        estado = {"limites": {"RX 9070 XT": 855}}
+        analisis.marcar_avisados(estado, self.buscar(ofertas=[oferta(precio=849.0, tienda="A")], estado=estado), AHORA)
+        otra = [oferta(precio=845.0, tienda="B")]
+        self.assertEqual(self.buscar(ofertas=otra, estado=estado), [])
+        self.assertEqual(len(self.buscar(ofertas=[oferta(precio=810.0, tienda="B")], estado=estado)), 1)    # baja bastante más
+        self.assertEqual(len(self.buscar(ofertas=[oferta(precio=740.0, tienda="B")], estado=estado)), 1)    # un chollo nunca se calla
+        self.assertEqual(len(self.buscar(ofertas=otra, estado=estado, ahora=AHORA + timedelta(hours=25))), 1)
+
+    def test_los_avisos_viejos_se_olvidan(self):
+        estado = {"avisos": {"x": {"precio": 1.0, "fecha": (AHORA - timedelta(days=40)).isoformat()}}}
+        analisis.marcar_avisados(estado, [], AHORA)
+        self.assertEqual(estado["avisos"], {})
 
     def test_mucho_mas_barata_que_el_resto_del_mercado(self):
         hoy = {"mercado": {"RX 9070 XT": 1000.0, "RX 9070": 870.0, "RTX 5070": 950.0}}
         r = self.buscar(chollos=[chollo("RX 9070 XT", 820.0)], estado=hoy)
-        self.assertIn("18 % más barata", r[0]["motivo"])
+        self.assertIn("18 % menos que cualquier otra", r[0]["motivo"])
         self.assertEqual(self.buscar(chollos=[chollo("RX 9070 XT", 900.0)], estado=hoy), [])   # solo un 10 %
         self.assertEqual(self.buscar(chollos=[chollo("RTX 5070", 700.0)], estado=hoy), [])     # rinde menos por euro
         caras = {"mercado": {"RTX 5080": 1900.0}}
@@ -293,48 +305,53 @@ class Avisos(unittest.TestCase):
 
 
 class Analisis(unittest.TestCase):
-    def test_veredictos(self):
-        for precio, tipo in ((740.0, "comprar"), (800.0, "mirar"), (1200.0, "esperar")):
-            r = analisis.analizar(CONFIG, [oferta(precio=precio)], [], [], HOY)
-            self.assertEqual(r["veredicto"]["tipo"], tipo)
-        self.assertEqual(analisis.analizar(CONFIG, [], [], [], HOY)["veredicto"]["tipo"], "sin_datos")
+    def serie(self, precio=lambda n: 700.0, dias=200):
+        dia = datetime(2026, 12, 25)
+        return {(dia - timedelta(days=n)).date().isoformat(): precio(n) for n in range(dias)}
 
-    def test_variacion_y_reventa(self):
-        ayer = [{"fecha": "2026-12-25", "modelo": "RX 9070 XT", "tienda": "Tienda", "precio": 1050.0}]
-        m = analisis.analizar({**CONFIG, "valor_reventa_actual": 150}, [oferta(precio=1000.0)], ayer, [], HOY)["modelos"][0]
-        self.assertEqual((m["cambios"][1]["euros"], m["cambios"][7], m["coste"]), (-50.0, None, 850.0))
+    def modelo(self, ofertas, **k):
+        r = analisis.analizar(k.pop("config", CONFIG), ofertas, k.pop("precios", []), [], HOY, k.pop("historico", None))
+        return r["modelos"][k.pop("n", 0)]
+
+    def test_reventa(self):
+        m = self.modelo([oferta(precio=1000.0)], config={**CONFIG, "valor_reventa_actual": 150})
         self.assertAlmostEqual(m["euros_por_punto"], 10.0)
 
+    def test_el_envio_cuenta_para_elegir_la_mas_barata(self):
+        m = self.modelo([oferta(precio=900.0, envio=30.0, tienda="A"), oferta(precio=910.0, tienda="B")])
+        self.assertEqual((m["mejor"]["tienda"], m["precio"]), ("B", 910.0))
+
     def test_una_tienda_que_falta_no_parece_una_subida(self):
-        ayer = [{"fecha": "2026-12-25", "modelo": "RX 9070 XT", "tienda": t, "precio": p}
-                for t, p in (("PcComponentes", 900.0), ("A", 1000.0), ("B", 1100.0))]
-        hoy = [oferta(tienda="A", precio=1000.0), oferta(tienda="B", precio=1100.0)]
-        c = analisis.analizar(CONFIG, hoy, ayer, [], HOY)["modelos"][0]["cambios"][1]
+        antes = [{"fecha": "2026-12-19", "modelo": "RX 9070 XT", "tienda": t, "precio": p}
+                 for t, p in (("PcComponentes", 900.0), ("A", 1000.0), ("B", 1100.0))]
+        c = self.modelo([oferta(tienda="A", precio=1000.0), oferta(tienda="B", precio=1100.0)], precios=antes)["cambios"][7]
         self.assertEqual((c["euros"], c["base"]), (0.0, "tiendas"))
 
-    def serie(self, precio=lambda n: 700.0):
-        dia = datetime(2026, 12, 25)
-        return {(dia - timedelta(days=n)).date().isoformat(): precio(n) for n in range(200)}
-
     def test_historico_da_cambios_y_posicion_desde_el_primer_dia(self):
-        h = {"RX 9070 XT": self.serie(lambda n: 900.0 - n)}
-        m = analisis.analizar(CONFIG, [oferta(precio=950.0)], [], [], HOY, h)["modelos"][0]
+        m = self.modelo([oferta(precio=950.0)], historico={"RX 9070 XT": self.serie(lambda n: 900.0 - n)})
         self.assertEqual((m["cambios"][30]["euros"], m["cambios"][30]["base"]), (30.0, "histórico"))
-        self.assertIsNone(m["cambios"][1])  # el histórico va un día por detrás: con ayer solo valen datos propios
         self.assertEqual((m["posicion"]["mas_baratos"], m["posicion"]["dias_en_objetivo"]), (1.0, 50))
 
     def test_una_bajada_de_hoy_cuenta_en_todos_los_plazos(self):
-        ayer = [{"fecha": "2026-12-25", "modelo": "RX 9070 XT", "tienda": "Tienda", "precio": p} for p in (1000.0, 1200.0)]
-        c = analisis.analizar(CONFIG, [oferta(precio=880.0)], ayer, [], HOY, {"RX 9070 XT": self.serie(lambda n: 1000.0)})["modelos"][0]["cambios"]
-        self.assertEqual([round(c[n]["pct"], 2) for n in (1, 7, 30, 90)], [-0.12] * 4)
+        c = self.modelo([oferta(precio=880.0)], historico={"RX 9070 XT": self.serie(lambda n: 1000.0)})["cambios"]
+        self.assertEqual([round(c[n]["pct"], 2) for n in (7, 30, 90)], [-0.12] * 3)
 
-    def test_el_resumen_no_repite_el_mismo_precio(self):
-        h = {"RX 9070 XT": self.serie()}
-        for ofertas in ([oferta(precio=950.0)], [oferta(precio=950.0), oferta("RX 9070", 990.0)]):
-            v = analisis.analizar(CONFIG, ofertas, [], [], HOY, h)["veredicto"]
-            self.assertEqual((v["tipo"], " ".join(v["motivos"]).count("950 €")), ("esperar", 1))
-        v = analisis.analizar(CONFIG, [oferta(precio=760.0)], [], [], HOY, h)["veredicto"]
-        self.assertEqual((v["tipo"], (v["titular"] + " ".join(v["motivos"])).count("760 €")), ("mirar", 1))
+    def test_limite_es_un_precio_visto_este_mes(self):
+        h = {"RX 9070 XT": self.serie(lambda n: 820.0 if n in (3, 9) else 900.0)}   # media de los 5 más baratos: 868
+        m = self.modelo([oferta(precio=950.0)], historico=h)
+        self.assertEqual((m["limite"], m["nivel"]), (870, ""))
+        self.assertEqual(self.modelo([oferta(precio=865.0)], historico=h)["nivel"], "bueno")
+        self.assertEqual(self.modelo([oferta(precio=740.0)], historico=h)["nivel"], "chollo")
+        self.assertEqual(self.modelo([oferta(precio=950.0)])["limite"], 750)                       # sin histórico, tu objetivo
+        barato = {"RX 9070 XT": self.serie(lambda n: 600.0)}
+        self.assertEqual(self.modelo([oferta(precio=950.0)], historico=barato)["limite"], 750)     # nunca por debajo del objetivo
+        caro = {"RX 9070 XT": self.serie(lambda n: 1500.0)}
+        self.assertEqual(self.modelo([oferta(precio=1600.0)], historico=caro)["limite"], 1000)     # ni por encima de tu tope
+
+    def test_limite_no_recomienda_una_que_rinde_menos_por_euro(self):
+        h = {"RTX 5070": self.serie(lambda n: 900.0)}
+        m = self.modelo([oferta("RTX 5070", 920.0), oferta("RX 9070", 858.0)], historico=h, n=3)
+        self.assertEqual((m["modelo"], m["limite"]), ("RTX 5070", 680))   # 858 / 66 puntos * 52 puntos = 676
 
     def test_limpia_precios_clavados_y_picos(self):
         s = self.serie(lambda n: 700.0 + n % 5)
@@ -344,16 +361,11 @@ class Analisis(unittest.TestCase):
         limpio = historico.limpiar(s)
         self.assertEqual((len(limpio), min(limpio.values())), (200 - 30 - 1, 700.0))
 
-    def test_novedades_de_la_misma_grafica(self):
-        p = historico.anotar_productos({}, [oferta(precio=1000.0, url="https://a"), oferta(precio=1100.0, url="https://b"),
-                                            oferta(precio=1010.0, url="https://c")], "2026-12-25")
-        hoy = [oferta(precio=950.0, url="https://a"), oferta(precio=1102.0, url="https://b"), oferta(precio=900.0, url="https://nueva")]
-        p = historico.anotar_productos(p, hoy, HOY)
-        r = analisis.analizar(CONFIG, hoy, [], [], HOY, {}, p)
-        n = r["novedades"]
-        self.assertEqual((n["comparables"], [(x["antes"], x["ahora"]) for x in n["bajan"]], n["suben"]), (2, [(1000.0, 950.0)], []))
-        self.assertIn("▼ 5 %", correo.correo_diario(r, CONFIG, [], {})[2])
+    def test_euros(self):
+        self.assertEqual([analisis.euros(x) for x in (1449.0, 999.99, 0.5)], ["1.449 €", "999,99 €", "0,50 €"])
 
+
+class Memoria(unittest.TestCase):
     def test_productos_solo_apunta_cambios(self):
         p = {}
         for fecha, precio in (("2026-12-23", 1000.0), ("2026-12-24", 1000.0), ("2026-12-25", 990.0), ("2026-12-25", 1000.0), (HOY, 900.0)):
@@ -361,8 +373,119 @@ class Analisis(unittest.TestCase):
         self.assertEqual(next(iter(p.values()))["precios"], [["2026-12-23", 1000.0], [HOY, 900.0]])
         self.assertEqual(historico.anotar_productos(p, [], "2027-06-01"), {})
 
-    def test_euros(self):
-        self.assertEqual([analisis.euros(x) for x in (1449.0, 999.99, 0.5)], ["1.449 €", "999,99 €", "0,50 €"])
+    def test_minimos_apunta_solo_cambios_y_se_lee_igual(self):
+        def m(precio, tienda="A"):
+            return [{"modelo": "RX 9070 XT", "precio": precio, "mejor": oferta(precio=precio, tienda=tienda)}]
+        filas = historico.anotar_minimos([], m(900.0), AHORA)
+        filas = historico.anotar_minimos(filas, m(900.0), AHORA + timedelta(hours=2))
+        filas = historico.anotar_minimos(filas, [{"modelo": "RX 9070 XT", "precio": None, "mejor": None}], AHORA + timedelta(hours=3))
+        filas = historico.anotar_minimos(filas, m(900.0, "B"), AHORA + timedelta(hours=4))
+        filas = historico.anotar_minimos(filas, m(850.0, "B"), AHORA + timedelta(hours=6))
+        self.assertEqual([(f["precio"], f["tienda"]) for f in filas], [(900.0, "A"), (900.0, "B"), (850.0, "B")])
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(historico, "DATOS", Path(d)):
+            historico.escribir_minimos(filas)
+            self.assertEqual(historico.leer_minimos()[2]["cuando"], filas[2]["cuando"])
+
+    def test_compara_con_el_ultimo_correo_y_no_con_ayer(self):
+        """Fallo real del 1 de enero: repetía las subidas que ya había contado el día antes."""
+        p = historico.anotar_productos({}, [oferta(precio=1000.0, url="https://a")], "2026-12-25")
+        historico.marcar_en_correo(p, "2026-12-25")
+        p = historico.anotar_productos(p, [oferta(precio=950.0, url="https://a")], HOY)
+        modelos = analisis.analizar(CONFIG, [oferta(precio=950.0)], [], [], HOY)["modelos"]
+        n = analisis.novedades(p, modelos, HOY)
+        self.assertEqual(([(x["antes"], x["ahora"]) for x in n["bajan"]], n["pulso"]), ([(1000.0, 950.0)], {"RX 9070 XT": [1, 1, 0]}))
+        historico.marcar_en_correo(p, HOY)
+        n = analisis.novedades(p, modelos, HOY)
+        self.assertEqual((n["bajan"], n["pulso"]), ([], {"RX 9070 XT": [1, 0, 0]}))
+
+
+class Redactor(unittest.TestCase):
+    """El fallo que motivó esta parte: siete correos seguidos con el mismo titular."""
+
+    def titular(self, minimos, ofertas=None, **k):
+        ultimo = {f["modelo"]: f for f in minimos}
+        ofertas = ofertas or [oferta(m, f["precio"], tienda=f["tienda"], url=f["url"]) for m, f in ultimo.items()]
+        return diario(ofertas, minimos, **k)
+
+    def test_cada_situacion_tiene_su_titular(self):
+        xt, otra = minimo(950.0, 90), minimo(900.0, 90, "RX 9070")
+        casos = {
+            "Sin cambios desde el 22 dic: RX 9070 XT a 950 €": [xt, otra],
+            "Baja la RX 9070: 850 € (−50 €)": [xt, otra, minimo(850.0, 5, "RX 9070")],
+            "Sube la RX 9070 XT: 990 € (+40 €)": [xt, otra, minimo(990.0, 5)],
+            "Suben la RX 9070 XT (+40 €) y la RX 9070 (+60 €)": [xt, otra, minimo(990.0, 5), minimo(960.0, 5, "RX 9070")],
+            "Baja la RX 9070 (−50 €) y sube la RX 9070 XT (+40 €)": [xt, otra, minimo(990.0, 5), minimo(850.0, 5, "RX 9070")],
+            "La RX 9070 bajó a 820 € y ya ha vuelto a 900 €": [xt, otra, minimo(820.0, 10, "RX 9070"), minimo(900.0, 5, "RX 9070")],
+            "Compra: RX 9070 a 650 € en Tienda": [xt, otra, minimo(650.0, 5, "RX 9070")],
+        }
+        asuntos = set()
+        for esperado, minimos in casos.items():
+            with self.subTest(esperado):
+                t, asunto, *_ = self.titular(minimos)
+                self.assertEqual(t["titular"], esperado)
+                asuntos.add(asunto)
+        self.assertEqual(len(asuntos), len(casos))
+
+    def test_dos_dias_iguales_no_dan_el_mismo_correo(self):
+        minimos = [minimo(950.0, 900)]
+        vistos = []
+        for dia in range(7):
+            t, asunto, *_ = self.titular(minimos, ahora=AHORA + timedelta(days=dia + 20), estado={"consejo": "esperar|RX 9070 XT|RX 9070 XT"})
+            vistos.append((asunto.split(": ", 1)[1], t["tema"]))
+        self.assertEqual(len(set(vistos)), 7)
+
+    def test_cuenta_una_bajada_que_ya_ha_pasado(self):
+        """Fallo real: la RX 9070 estuvo unas horas a 849,99 € y el correo decía que no había cambiado nada."""
+        minimos = [minimo(929.99, 90, "RX 9070"), minimo(849.99, 20, "RX 9070"), minimo(929.99, 4, "RX 9070")]
+        t, _, plano, html, _ = self.titular(minimos)
+        self.assertIn("estuvo a 849,99 € en Tienda. La vi ayer a las 16:00 y duró unas 16 h.", plano)
+        self.assertIn("849,99&nbsp;€", html)
+
+    def test_dice_si_la_barata_ha_desaparecido(self):
+        minimos = [minimo(999.0, 90, tienda="PcComponentes"), minimo(1072.0, 5, tienda="Otra")]
+        caras = [oferta(precio=1072.0, tienda="Otra"), oferta(precio=1100.0, tienda="PcComponentes")]
+        self.assertIn("La de PcComponentes a 999 € ya no aparece.", self.titular(minimos, caras)[2])
+        self.assertNotIn("ya no aparece", self.titular(minimos, caras[:1])[2])   # si hoy no he leído la tienda, no lo sé
+
+    def test_el_consejo_no_se_repite_entero(self):
+        minimos = [minimo(950.0, 90)]
+        primero = self.titular(minimos)[0]
+        self.assertTrue(primero["consejo"][0].startswith("Yo esperaría"))
+        segundo = self.titular(minimos, estado={"consejo": primero["firma"]})[0]
+        self.assertEqual(len(segundo["consejo"]), 1)
+        self.assertIn("no cambia", segundo["consejo"][0])
+
+    def test_sin_cambios_no_dice_desde_hoy(self):
+        self.assertEqual(self.titular([minimo(950.0, 90), minimo(945.0, 2)])[0]["titular"], "Sin cambios importantes: RX 9070 XT a 945 €")
+
+    def test_chollo_activo_o_de_fuera(self):
+        t = self.titular([minimo(950.0, 90)], chollos=[chollo(pais="DE")])[0]
+        self.assertEqual(t["titular"], "Chollo publicado: RX 9070 a 667 € en Amazon (Alemania)")
+
+    def test_chollo_publicado_desde_el_ultimo_correo(self):
+        t, _, plano, *_ = self.titular([minimo(950.0, 90)], chollos=[chollo(caducado=True), chollo(hace_horas=50, id="2", precio=600.0)])
+        self.assertEqual(t["titular"], "Hubo un chollo: RX 9070 a 667 € en Amazon")
+        self.assertIn("chollo publicado a 667 € en Amazon. Ya ha caducado.", plano)
+        self.assertNotIn("600 €", plano)
+
+    def test_sin_precios(self):
+        t, asunto, *_ = diario([])
+        self.assertEqual((t["tipo"], asunto), ("sin_datos", "Gráficas 26 dic: Hoy no he podido leer precios"))
+
+    def test_black_friday(self):
+        self.assertEqual([redactor.rebajas(a)[2][1:] for a in (2026, 2027)],
+                         [(date(2026, 11, 23), date(2026, 11, 30)), (date(2027, 11, 22), date(2027, 11, 29))])
+
+    def test_calendario(self):
+        serie = {(date(2025, 12, 20) + timedelta(days=n)).isoformat(): 600.0 if n < 18 else 540.0 for n in range(60)}
+        prota = [{"modelo": "RX 9070 XT", "precio": 950.0}]
+        def frase(hoy, minimos=()):
+            return redactor.calendario(hoy, prota, {"RX 9070 XT": serie}, list(minimos))
+        self.assertEqual(frase("2026-12-31"), "Faltan 7 días para las rebajas de enero. En las últimas bajaron la RX 9070 XT un 10 % (llegó a 540 €).")
+        self.assertEqual(frase("2027-01-06")[:12], "Falta 1 día ")
+        self.assertEqual(frase("2026-12-20"), "")
+        self.assertEqual(frase("2027-01-07"), "Hoy empieza la campaña: las rebajas de enero.")
+        self.assertEqual(frase("2027-01-09", [minimo(1000.0, 10)]), "Día 3 de las rebajas de enero. Desde que empezaron: RX 9070 XT −50 €.")
 
 
 class Noticias(unittest.TestCase):
@@ -399,12 +522,97 @@ class Noticias(unittest.TestCase):
         self.assertIsNone(medios["M"])
         self.assertIn("403", medios["N"])
 
-    def test_titulares_solo_si_claude_no_trae_noticias(self):
-        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
-        t = noticias.leer_canal(self.RSS.replace("AMD sube", "&lt;b&gt;AMD sube"), "M", "es")
-        self.assertIn("https://m.es/a", correo.correo_diario(r, CONFIG, [], {}, None, t)[2])
-        a = {"fecha": HOY, "parrafos": ["x"], "noticias": [{"titulo": "Otra", "url": "https://o.es", "resumen": ""}]}
-        self.assertNotIn("https://m.es/a", correo.correo_diario(r, CONFIG, [], {}, a, t)[2])
+    @staticmethod
+    def titular(titulo, idioma="es", fecha=HOY, url=None):
+        return {"fecha": fecha, "medio": "M", "idioma": idioma, "titulo": titulo, "url": url or "https://m.es/" + str(len(titulo)), "extracto": ""}
+
+    def test_elige_las_que_afectan_a_la_compra(self):
+        buenas = ["El precio de las tarjetas gráficas sube un 59% de media en Europa", "La RX 9070 baja de precio en España"]
+        malas = ["Moore Threads lanza una tarjeta gráfica para gaming con 96 GB", "El precio de la RTX 3070 Ti baja", "NVIDIA sube el precio de sus chips de IA",
+                 "Colorful prepara su GeForce RTX 5080 Mini", "Análisis de la RX 9070 XT: precio y rendimiento"]
+        r = noticias.elegir([self.titular(x) for x in malas + buenas])
+        self.assertEqual({n["titulo"] for n in r}, set(buenas))
+
+    def test_no_repite_noticias(self):
+        es = self.titular("ASUS rectifica su anuncio de nuevas tarjetas gráficas para el CES 2027")
+        en = self.titular("ASUS Walks Back Next-Gen Graphics Cards Promise for CES 2027", "en")
+        self.assertEqual(noticias.elegir([en, es]), [es])           # cuentan lo mismo: gana la que está en español
+        self.assertEqual(noticias.elegir([en, es], [es["url"]]), [])  # ya salió ayer
+        cuerpo = diario([oferta()], titulares=noticias.elegir([es]))[3]
+        self.assertIn("Noticias nuevas", cuerpo)
+        self.assertNotIn("Noticias nuevas", diario([oferta()])[3])
+
+
+class DosDias(unittest.TestCase):
+    """El programa entero, sin red ni Gmail: lo que pasa de verdad de una pasada a otra."""
+
+    def setUp(self):
+        carpeta = tempfile.TemporaryDirectory()
+        self.addCleanup(carpeta.cleanup)
+        self.enviados, self.falla, self.chollos = [], False, []
+        def enviar(asunto, *_):
+            if self.falla:
+                raise OSError("Gmail no responde")
+            self.enviados.append(asunto)
+        self.ofertas = [oferta(precio=1000.0, url="https://a"), oferta("RX 9070", 930.0, url="https://b")]
+        self.titulares = [Noticias.titular("La RX 9070 baja de precio en España")]
+        self.cuerpos = []
+        original = correo.correo_diario
+        def guardar(*a):
+            self.cuerpos.append(original(*a))
+            return self.cuerpos[-1]
+        bien = {"ofertas": 1, "errores": []}
+        for objeto, nombre, valor in (
+                (historico, "DATOS", Path(carpeta.name)), (historico, "ahora_local", lambda zona: self.ahora),
+                (principal.tiendas, "recoger_precios", lambda *a: (list(self.ofertas), {"Tienda": dict(bien)}, {})),
+                (principal.tiendas, "recoger_chollos", lambda *a, **k: (list(self.chollos), {"Chollometro": dict(bien)})),
+                (principal.tiendas, "recoger_historico", lambda: ({}, [])),
+                (noticias, "recoger", lambda *a: (self.titulares, {})),
+                (correo, "correo_diario", guardar), (correo, "hay_credenciales", lambda: True), (correo, "enviar", enviar)):
+            p = mock.patch.object(objeto, nombre, valor)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def pasada(self, momento, orden="auto"):
+        """Devuelve los asuntos enviados en esta pasada."""
+        self.ahora = datetime.fromisoformat(momento + "+01:00")
+        antes = len(self.enviados)
+        with mock.patch.object(sys, "argv", ["avisos", orden]), contextlib.redirect_stdout(io.TextIOWrapper(io.BytesIO(), encoding="utf-8")):
+            principal.main()
+        return self.enviados[antes:]
+
+    def test_dos_dias(self):
+        self.assertEqual(self.pasada("2027-01-04T07:50"), [])
+        self.assertEqual(len(self.pasada("2027-01-04T08:03")), 1)
+        self.assertIn("Noticias nuevas", self.cuerpos[-1][2])
+        self.assertEqual(self.pasada("2027-01-04T08:18"), [])                      # uno al día
+        self.ofertas[1] = oferta("RX 9070", 850.0, url="https://b")
+        self.assertEqual(self.pasada("2027-01-04T12:00"), [])                      # mejor, pero lejos de un buen precio
+        self.ofertas[1] = oferta("RX 9070", 930.0, url="https://b")
+        self.assertEqual(self.pasada("2027-01-04T16:00"), [])
+        self.chollos = [chollo(precio=640.0, pais="ES", fecha="2027-01-04T20:00+01:00")]
+        self.assertEqual(self.pasada("2027-01-04T20:10"), ["¡Chollo! RX 9070 a 640 € en Amazon"])
+        self.assertEqual(self.pasada("2027-01-04T20:25"), [])                      # no repite
+        self.chollos = []
+        self.assertEqual(self.pasada("2027-01-05T08:05"), ["Gráficas 5 ene: Chollo publicado: RX 9070 a 640 € en Amazon"])
+        _, texto, html, _ = self.cuerpos[-1]
+        self.assertIn("RX 9070: estuvo a 850 € en Tienda. La vi ayer a las 12:00 y duró unas 4 h.", texto)
+        self.assertIn("El anterior salió ayer a las 08:03.", html)
+        self.assertIn("Mi consejo no cambia", texto)
+        self.assertNotIn("Noticias nuevas", html)
+
+    def test_gmail_falla_y_se_reintenta(self):
+        self.falla = True
+        with self.assertRaises(OSError):
+            self.pasada("2027-01-04T08:03")
+        self.falla = False
+        self.assertEqual(self.pasada("2027-01-04T08:18"), [])
+        self.assertEqual(len(self.pasada("2027-01-04T09:05")), 1)
+
+    def test_uno_a_mano_no_quita_el_de_la_manana(self):
+        self.assertEqual(len(self.pasada("2027-01-04T07:40", "correo")), 1)
+        self.assertEqual(len(self.pasada("2027-01-04T08:03")), 1)
+        self.assertIn("El anterior salió hoy a las 07:40.", self.cuerpos[-1][2])
 
 
 class Horario(unittest.TestCase):
@@ -416,8 +624,6 @@ class Horario(unittest.TestCase):
         self.assertFalse(toca(8, {}, puede=False))
         self.assertFalse(toca(9, {"ultimo_correo": HOY}))
         self.assertTrue(toca(8, {"ultimo_correo": "2026-12-25"}))
-        for minuto, hay, sale in ((5, False, False), (5, True, True), (45, False, True)):
-            self.assertEqual(toca_diario(CONFIG, {}, AHORA.replace(hour=8, minute=minuto), True, hay), sale)
         fallo = {"ultimo_intento": AHORA.replace(hour=8).isoformat()}
         self.assertFalse(toca_diario(CONFIG, fallo, AHORA.replace(hour=8, minute=30), True))
         self.assertTrue(toca(9, fallo))
@@ -430,40 +636,48 @@ class Horario(unittest.TestCase):
 class Correo(unittest.TestCase):
     def test_escapa_lo_que_viene_de_fuera(self):
         malo = "<script>alert(1)</script>"
-        r = analisis.analizar(CONFIG, [oferta(tienda=malo, vendedor=malo, url="javascript:x")], [], [], HOY)
-        claude = {"fecha": HOY, "parrafos": [malo], "noticias": [{"titulo": malo, "url": "javascript:x", "resumen": malo}]}
-        cuerpo = correo.correo_diario(r, CONFIG, [], {}, claude)[2] + correo.correo_aviso(
-            [{**self.aviso(), "nombre": malo, "cupon": malo, "url": "javascript:x"}])[2]
+        for dia in range(7):  # los siete temas
+            cuerpo = diario([oferta(tienda=malo, vendedor=malo, nombre=malo, url="javascript:x")],
+                            [{**minimo(1100.0, 90, tienda=malo), "url": "javascript:x"}, {**minimo(1000.0, 5, tienda=malo), "url": "javascript:x"}],
+                            [chollo(comercio=malo, titulo=malo, url="javascript:x")], ahora=AHORA + timedelta(days=dia),
+                            titulares=[{"fecha": HOY, "medio": malo, "idioma": "es", "titulo": malo, "url": "javascript:x", "extracto": malo}])[3]
+            self.assertNotIn("<script", cuerpo)
+            self.assertNotIn("javascript:", cuerpo)
+        cuerpo = correo.correo_aviso([{**self.aviso(), "nombre": malo, "cupon": malo, "url": "javascript:x"}])[2]
         self.assertNotIn("<script", cuerpo)
         self.assertNotIn("javascript:", cuerpo)
 
     @staticmethod
     def aviso():
-        return analisis.buscar_avisos(CONFIG, [], [chollo()], [], {}, HOY, AHORA)[0]
-
-    def test_ignora_analisis_de_otro_dia(self):
-        r = analisis.analizar(CONFIG, [oferta()], [], [], HOY)
-        viejo = {"fecha": "2026-12-25", "parrafos": ["texto antiguo"]}
-        self.assertNotIn("texto antiguo", correo.correo_diario(r, CONFIG, [], {}, viejo)[2])
+        return analisis.buscar_avisos(CONFIG, [], [chollo()], {}, AHORA)[0]
 
     def test_asunto_del_aviso(self):
         self.assertEqual(correo.correo_aviso([self.aviso()])[0], "¡Chollo! RX 9070 a 667 € en Amazon")
+        self.assertTrue(correo.correo_aviso([AVISO_DE_PRUEBA], prueba=True)[0].startswith("[PRUEBA] ¡Chollo!"))
 
     def test_gmail_no_lo_corta(self):
-        """Gmail corta los correos de más de 102 KB. Caso extremo: todo lleno."""
+        """Gmail corta los correos de más de 102 KB. Caso extremo, con todo lleno, en los siete temas."""
         largo = "Gráfica con un nombre larguísimo de los que ponen las tiendas " * 3
-        ofertas = [oferta(m, 900.0 + n, tienda=f"Tienda número {n}", nombre=largo, url="https://ejemplo.es/" + "x" * 150, envio=5.0)
+        ofertas = [oferta(m, 900.0 + n, tienda=f"Tienda número {n}", nombre=largo, url="https://ejemplo.es/" + "x" * 150 + f"{m}{n}", envio=5.0)
                    for m in CONFIG["modelos"] for n in range(15)]
-        chollos = [chollo(m, 700.0 + n, id=f"{m}{n}", titulo=largo) for m in CONFIG["modelos"] for n in range(5)]
-        h = {m: {(datetime(2026, 12, 25) - timedelta(days=n)).date().isoformat(): 700.0 + n % 9 for n in range(365)} for m in CONFIG["modelos"]}
-        p = historico.anotar_productos({}, [{**o, "precio": o["precio"] * 1.2} for o in ofertas], "2026-12-25")
-        r = analisis.analizar(CONFIG, ofertas, [], chollos, HOY, h, historico.anotar_productos(p, ofertas, HOY))
-        a = {"fecha": HOY, "parrafos": ["palabra " * 80] * 5, "modelos": {m: "palabra " * 30 for m in CONFIG["modelos"]},
-             "noticias": [{"titulo": "t" * 90, "url": "https://ejemplo.es/" + "x" * 150, "resumen": "palabra " * 30}] * 6}
-        informe = {f"Fuente {n}": {"ofertas": 0, "errores": ["x"], "horas": 3} for n in range(15)}
-        _, _, cuerpo, imagenes = correo.correo_diario(r, CONFIG, chollos, informe, a)
-        self.assertLess(len(cuerpo.encode()), 100_000)
-        self.assertEqual(len(imagenes), 3)
+        h = {m: {(datetime(2027, 1, 2) - timedelta(days=n)).date().isoformat(): 700.0 + n % 9 for n in range(400)} for m in CONFIG["modelos"]}
+        temas = set()
+        for dia in range(7):
+            ahora = AHORA + timedelta(days=dia)
+            hoy = ahora.date().isoformat()
+            chollos = [chollo(m, 700.0 + n, id=f"{m}{n}", titulo=largo, fecha=ahora.isoformat()) for m in CONFIG["modelos"] for n in range(5)]
+            minimos = [{**f, "cuando": ahora - timedelta(hours=x)} for m in CONFIG["modelos"] for f, x in (
+                (minimo(980.0, 0, m), 90), (minimo(700.0, 0, m), 9), (minimo(905.0, 0, m), 5))]
+            p = historico.anotar_productos({}, [{**o, "precio": o["precio"] * 1.2} for o in ofertas], hoy)
+            historico.marcar_en_correo(p, hoy)
+            informe = {f"Fuente {n}": {"ofertas": 0, "errores": ["x"], "horas": 3} for n in range(15)}
+            titulares = [{"fecha": hoy, "medio": "M", "idioma": "en", "titulo": "t" * 150, "url": "https://ejemplo.es/" + "x" * 150, "extracto": ""}] * 3
+            t, _, _, cuerpo, imagenes = diario(ofertas, minimos, chollos, historico.anotar_productos(p, ofertas, hoy), {}, h, informe, ahora, titulares)
+            self.assertIn(f'color:#191919">{t["tema"]}</h2>', cuerpo)  # el tema sale de verdad, no vacío
+            self.assertLess(len(cuerpo.encode()), 60_000)
+            self.assertEqual(len(imagenes), 3 if t["tema"] == "Tendencia" else 0)
+            temas.add(t["tema"])
+        self.assertEqual(temas, set(redactor.TEMAS))
 
     def test_enviar_monta_bien_el_mensaje(self):
         entorno = {"GMAIL_USUARIO": "yo@example.com", "GMAIL_CLAVE": "abcd efgh ijkl mnop", "DESTINO": ""}

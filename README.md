@@ -2,10 +2,20 @@
 
 Vigila precios de gráficas en España y manda dos tipos de correo:
 
-- **Diario**, a partir de las 8:00 de Madrid: si conviene comprar o esperar, qué ha cambiado desde ayer, precios, tiendas, tendencia y cuál renta más.
-- **Al momento**, si aparece una gráfica por debajo del precio objetivo, o mucho más barata que el resto del mercado.
+- **Diario**, a partir de las 8:00 de Madrid: qué ha cambiado desde el correo anterior, si conviene comprar o esperar, precios de hoy y un tema distinto cada día de la semana.
+- **Al momento**, si una gráfica llega al precio objetivo o a un precio bueno para este mes.
 
-Se ejecuta en GitHub Actions, así que no hace falta tener ningún ordenador encendido.
+Se ejecuta en GitHub Actions, así que no hace falta tener ningún ordenador encendido. Los textos se escriben con reglas fijas (`avisos/redactor.py`): no usa ninguna inteligencia artificial ni servicio de pago.
+
+## El correo diario
+
+1. **Titular:** lo más útil que haya pasado. Si no ha cambiado nada, lo dice y desde cuándo.
+2. **Consejo:** comprar o esperar, y a qué precio compensaría. Si es el mismo del día anterior, ocupa una frase.
+3. **Rebajas:** solo si faltan 7 días o menos, o si están en marcha.
+4. **Desde el último correo:** subidas, bajadas, chollos publicados y precios que aparecieron y ya no están.
+5. **Precios de hoy.**
+6. **Tema del día:** lunes, dónde comprar; martes, cuál renta más; miércoles, cómo son los chollos; jueves, si está cara o barata; viernes, los mejores chollos del año; sábado, tendencia; domingo, resumen de la semana.
+7. **Noticias:** tres como mucho, sin repetir ninguna ya enviada. Si no hay, no sale el apartado.
 
 ## Qué mira
 
@@ -24,17 +34,20 @@ Se ejecuta en GitHub Actions, así que no hace falta tener ningún ordenador enc
 
 ## Cómo compara los precios
 
-- **Con ayer:** la misma gráfica en la misma tienda. Por modelo, solo entre las tiendas leídas los dos días. Así, si un día falta una tienda, no parece una subida.
-- **Con hace 7, 30 y 90 días:** igual, cuando hay datos propios. Mientras tanto, con el histórico de España.
+- **Con el correo anterior:** la más barata de cada modelo, pasada a pasada (`datos/minimos.csv`), y cada gráfica en su misma tienda.
+- **Con hace 7, 30 y 90 días:** solo entre tiendas leídas las dos veces. Así, si un día falta una tienda, no parece una subida. Si faltan datos propios, con el histórico de España.
 - **Con el último año:** cuántos días estuvo más barata, el precio normal (la mediana) y la última vez que estuvo en el objetivo.
 
 Del histórico se descartan los picos sueltos y los precios clavados tres semanas o más, que suelen ser anuncios muertos.
 
 ## Cuándo avisa al momento
 
-- El precio está en el objetivo o por debajo.
-- O es un 15 % más barata que cualquier otra de su modelo, no llega al tope y ninguna otra gráfica rinde tanto por euro.
-- O ha bajado un 20 % frente a lo normal del último mes y está cerca del objetivo.
+- **¡Chollo!** El precio está en el objetivo o por debajo.
+- **Buen precio.** No llega al tope y cumple una de estas dos:
+  - Está a la altura de sus cinco días más baratos del último mes, y ninguna otra gráfica rinde más por euro a los precios de hoy. Es el precio que sale en el correo como «Yo la compraría a».
+  - Es un 15 % más barata que cualquier otra de su modelo y ninguna otra gráfica rinde tanto por euro.
+
+La misma oferta no se repite en 7 días, y un «buen precio» del mismo modelo, en 24 horas, salvo que baje otro 3 %.
 
 ## Cambiar ajustes
 
@@ -59,6 +72,7 @@ En la pestaña Actions → «Avisos de gráficas» → Run workflow:
 
 - `correo` manda ya el correo diario.
 - `tiendas` solo comprueba qué fuentes responden.
+- `prueba` manda un aviso de chollo inventado, marcado como prueba.
 
 En un ordenador con Python 3.11 o posterior:
 
@@ -68,14 +82,6 @@ python -m unittest discover pruebas
 ```
 
 La primera orden guarda el correo en `previa/diario.html` sin enviar nada.
-
-## Análisis escrito (opcional)
-
-Si existe `datos/analisis.json` con la fecha de hoy, se añade al correo. Subirlo a `main` hace salir el correo diario si aún no ha salido. Si no llega antes de las 8:45, el correo sale sin él, con los titulares de `datos/noticias.json`.
-
-```json
-{"fecha": "2026-12-26", "parrafos": ["..."], "modelos": {"RX 9070": "..."}, "noticias": [{"titulo": "...", "url": "https://...", "resumen": "..."}]}
-```
 
 ## Créditos
 
