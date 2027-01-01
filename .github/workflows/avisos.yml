@@ -8,6 +8,7 @@ on:
   push:
     # También se ejecuta al cambiar este archivo o los objetivos de config.json. Si el mensaje del commit lleva
     # [correo], el correo diario sale ya. Con [prueba] sale un aviso de chollo inventado, para ver que llega.
+    # Con [precios] se leen todas las tiendas sin esperar a que toque.
     branches: [main]
     paths: [".github/workflows/avisos.yml", "config.json"]
   workflow_dispatch:
@@ -36,7 +37,7 @@ jobs:
           GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
           GMAIL_CLAVE: ${{ secrets.GMAIL_CLAVE }}
           DESTINO: ${{ secrets.DESTINO }}
-          ORDEN: ${{ inputs.orden || (contains(github.event.head_commit.message, '[correo]') && 'correo') || (contains(github.event.head_commit.message, '[prueba]') && 'prueba') || 'auto' }}
+          ORDEN: ${{ inputs.orden || (contains(github.event.head_commit.message, '[correo]') && 'correo') || (contains(github.event.head_commit.message, '[prueba]') && 'prueba') || (contains(github.event.head_commit.message, '[precios]') && 'precios') || 'auto' }}
         run: python3 -m avisos "$ORDEN"
 
       - name: Guardar datos

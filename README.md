@@ -28,6 +28,8 @@ Se ejecuta en GitHub Actions, así que no hace falta tener ningún ordenador enc
 | GPU Price History | El precio más barato de cada día en España, desde 2025 | 6 horas |
 | Diez medios de tecnología (RSS) | Titulares sobre precios de gráficas de los últimos 10 días | 6 horas |
 
+- El precio lleva sumado el envío a la península. Ibertrónica no lo enseña hasta el pago, y el correo lo dice.
+- Geeknetic da por nuevas las reacondicionadas de PcComponentes. Si la tienda sale dos veces en la misma ficha, la barata se trata como reacondicionada: no cuenta como la más barata y para avisar se le pide un 15 % menos.
 - Si una tienda bloquea la lectura no se insiste: se usa lo que da Geeknetic o su último precio, con un máximo de 24 horas.
 - Cada fuente se lee con pausas y respetando su `robots.txt`.
 - GitHub puede retrasar o saltarse su horario. Por eso cada pasada pide la siguiente tras 15 minutos de espera, con el entorno `espera` (Settings → Environments → `espera` → Wait timer: 15). Sin esa espera configurada, la cadena no arranca. Para pararlo todo, desactiva «Avisos de gráficas» en la pestaña Actions.

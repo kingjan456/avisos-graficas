@@ -237,6 +237,15 @@ def vida_de_los_chollos(chollos, hoy, config):
     return frases
 
 
+def lectura(pulso, ahora):
+    """Para que un precio que no se mueve no parezca un fallo: cuándo se ha leído y cuántas otras sí han cambiado."""
+    n, bajan, suben = (sum(v[i] for v in pulso.values()) for i in range(3))
+    frase = f"Leídos en las tiendas hoy a las {ahora.hour}:{ahora.minute:02}."
+    if n:
+        frase += f" De {n} gráficas que comparo una a una con el último correo, han bajado {bajan} y han subido {suben}, sin contar cambios mínimos."
+    return frase
+
+
 def redactar(res, config, historico, minimos, nov, chollos, ofertas, desde, ahora, estado):
     """Todo lo que cambia cada día, listo para maquetar."""
     movs = {m["modelo"]: movimiento([f for f in minimos if f["modelo"] == m["modelo"]], desde) for m in res["modelos"]}
@@ -249,6 +258,7 @@ def redactar(res, config, historico, minimos, nov, chollos, ofertas, desde, ahor
         "tipo": tipo, "titular": frase, "firma": firma, "consejo": frases, "movimientos": movs,
         "calendario": calendario(res["fecha"], res["protagonistas"], historico, minimos),
         "cambios": lineas, "comparables": sum(v[0] for v in nov["pulso"].values()), "desde": cuando(desde, ahora),
+        "lectura": lectura(nov["pulso"], ahora),
         "tema": tema, "semana": semana(res["modelos"], minimos, ahora) if ahora.weekday() == 6 else [],
         "asunto": f"Gráficas {dia_corto(res['fecha'])}: {frase}" + (f" · {tema}" if tipo == "tranquilo" else ""),
     }

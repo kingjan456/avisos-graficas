@@ -295,9 +295,12 @@ def buscar_avisos(config, ofertas, chollos, estado, ahora=None):
                 otras[x["modelo"]] = min(total(x), otras.get(x["modelo"], float("inf")))
         r = motivo_precio(o["modelo"], total(o), o["reacondicionado"], otras)
         if r:
-            avisos.append({"clave": f"{o['tienda']}|{o['url']}", "nivel": r[0], "modelo": o["modelo"], "precio": total(o),
+            duda = " Mira en la ficha que ponga «Nuevo»: el comparador no siempre distingue las reacondicionadas." if (
+                o["tienda"] == "PcComponentes" and not o["reacondicionado"]) else ""
+            avisos.append({"clave": f"{o['tienda']}|{o['url']}" + ("|reacondicionada" if o["reacondicionado"] else ""),
+                           "nivel": r[0], "modelo": o["modelo"], "precio": total(o),
                            "tienda": o["tienda"], "nombre": o["nombre"], "url": o["url"], "cupon": "",
-                           "reacondicionado": o["reacondicionado"], "motivo": r[1]})
+                           "reacondicionado": o["reacondicionado"], "motivo": r[1] + duda})
     for a in avisos:
         a["objetivo"], a["mejora"] = config["modelos"][a["modelo"]]["objetivo"], round(puntos(a["modelo"]))
     pendientes = [a for a in avisos if not _ya_avisado(estado, a, ahora, config)]

@@ -85,15 +85,18 @@ class Modelos(unittest.TestCase):
 class Lectores(unittest.TestCase):
     def test_caseking(self):
         def item(n, p, disp):
-            return {"item": {"@type": "Product", "name": n, "url": "https://www.caseking.de/en/x.html", "offers": {
+            return {"item": {"@type": "Product", "name": n, "url": "https://www.caseking.es/x.html", "offers": {
                 "@type": "Offer", "price": p, "availability": "https://schema.org/" + disp}}}
         d = {"@type": "ItemList", "itemListElement": [
             item("XFX Swift Radeon RX 9070 XT, 16384 MB GDDR6", 1139, "InStock"),
             item("XFX Radeon RX 9060 XT, 16384 MB GDDR6", 799.9, "OutOfStock"),
+            item("Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6", 1062.3, "LimitedAvailability"),
+            item("MSI GeForce® RTX 5080 GAMING TRIO OC 16GB GDDR7", 2255.6, "PreOrder"),
             item("Sapphire Radeon RX 9060 XT, 8192 MB GDDR6", 569, "InStock")]}
         r = [o for o in tiendas.leer_caseking(f'<script type="application/ld+json">{json.dumps(d)}</script>') if o]
         self.assertEqual([(o["modelo"], o["precio"], o["stock"]) for o in r],
-                         [("RX 9070 XT", 1139.0, True), ("RX 9060 XT 16GB", 799.9, False)])
+                         [("RX 9070 XT", 1139.0, True), ("RX 9060 XT 16GB", 799.9, False),
+                          ("RX 9070", 1062.3, True), ("RTX 5080", 2255.6, False)])
 
     def test_life(self):
         def ficha(nombre, precio, pie="Añadir al carrito"):
@@ -144,6 +147,45 @@ class Lectores(unittest.TestCase):
             self.assertEqual((sum(u.endswith("/comprar/") for u in pedidas), len(ofertas)), (0, 1))
             tiendas.recoger_geeknetic(cache, AHORA + timedelta(hours=13))
             self.assertEqual(sum(u.endswith("/comprar/") for u in pedidas), 1)
+
+    def test_geeknetic_reacondicionadas_de_pccomponentes(self):
+        def ficha(*precios, tienda="PC Componentes"):
+            t = "".join(self.geek_oferta(tienda, p, f"{p:.2f}".replace(".", ",")) for p in precios)
+            return tiendas.leer_geeknetic_ficha(t, "RX 9070 XT", "/comparador-precios/x/comprar/")
+        def usadas(ofertas, sabidas=()):
+            return [o["precio"] for o in tiendas.marcar_reacondicionadas(ofertas, sabidas) if o["reacondicionado"]]
+        self.assertEqual(usadas(ficha(1100.99, 1265.96)), [1100.99])
+        self.assertEqual(usadas(ficha(1265.96)), [])
+        self.assertEqual(usadas(ficha(1099.99, 1100.99)), [])  # la nueva, rebajada hasta el precio de la otra
+        self.assertEqual(usadas(ficha(1099.99, 1100.99), {1100.99}), [1100.99])
+        self.assertEqual(usadas(ficha(1100.99), {1100.99}), [1100.99])  # la nueva se ha agotado
+        self.assertEqual(usadas(ficha(900, 1200, tienda="PCBox")), [])
+
+    def test_geeknetic_corrige_y_recuerda_las_reacondicionadas(self):
+        precios = [1100.99, 1265.96]
+        def leer(_, url):
+            return "".join(self.geek_oferta("PC Componentes", p, str(p).replace(".", ",")) for p in precios) if url.endswith("/comprar/") else self.GEEK_LISTA
+        with mock.patch.object(tiendas.Navegador, "leer", leer):
+            _, _, cache = tiendas.recoger_geeknetic({}, AHORA)
+            for o in cache["/comparador-precios/x/comprar/"]["ofertas"]:
+                o["reacondicionado"] = False  # como la guardaba la versión anterior
+            ofertas, _, cache = tiendas.recoger_geeknetic(cache, AHORA + timedelta(hours=2))
+            self.assertEqual([o["reacondicionado"] for o in ofertas], [True, False])
+            precios.pop()
+            ofertas, _, _ = tiendas.recoger_geeknetic(cache, AHORA + timedelta(hours=13))
+            self.assertEqual([(o["precio"], o["reacondicionado"]) for o in ofertas], [(1100.99, True)])
+
+    def test_una_tienda_repetida_en_la_misma_ficha(self):
+        u = "https://ejemplo.es/ficha"
+        geek = [oferta(tienda="PcComponentes", precio=1100.99, url=u, reacondicionado=True), oferta(tienda="PcComponentes", precio=1265.96, url=u),
+                oferta(tienda="PCBox / Beep", precio=1300.0, url=u), oferta(tienda="PCBox / Beep", precio=1310.0, url=u),
+                oferta(tienda="PCBox / Beep", precio=1200.0, url=u, stock=False)]
+        with mock.patch.object(tiendas, "TIENDAS", {"Neobyte": (None, [], 0)}), \
+                mock.patch.object(tiendas, "_mirar", lambda *a: ([oferta(precio=1250.0, tienda="Neobyte")], [])), \
+                mock.patch.object(tiendas, "recoger_geeknetic", lambda *a: (geek, [], {})):
+            ofertas, _, _ = tiendas.recoger_precios(CONFIG)
+        self.assertEqual([(o["tienda"], analisis.total(o), o["reacondicionado"]) for o in ofertas],
+                         [("PcComponentes", 1100.99, True), ("Neobyte", 1255.9, False), ("PcComponentes", 1265.96, False), ("PCBox / Beep", 1300.0, False)])
 
     def test_manda_el_precio_de_la_propia_tienda(self):
         directa = [oferta(tienda="Coolmod", precio=1200.0)]
@@ -262,6 +304,18 @@ class Avisos(unittest.TestCase):
         analisis.marcar_avisados(estado, self.buscar(ofertas=[oferta(precio=740.0, url="https://a")]), AHORA)
         self.assertEqual(self.buscar(ofertas=[oferta(precio=740.0, url="https://a")], estado=estado), [])
         self.assertEqual(len(self.buscar(ofertas=[oferta(precio=700.0, url="https://a")], estado=estado)), 1)
+
+    def test_duda_de_las_reacondicionadas(self):
+        u = "https://ejemplo.es/ficha"
+        usada = oferta(tienda="PcComponentes", precio=630.0, url=u, reacondicionado=True)
+        nueva = oferta(tienda="PcComponentes", precio=740.0, url=u)
+        estado = {}
+        avisos = analisis.buscar_avisos(CONFIG, [usada], [], estado, AHORA)
+        self.assertEqual([(a["precio"], "Nuevo" in a["motivo"]) for a in avisos], [(630.0, False)])
+        analisis.marcar_avisados(estado, avisos, AHORA)
+        # Haber avisado de la reacondicionada no tapa el chollo de la nueva.
+        avisos = analisis.buscar_avisos(CONFIG, [usada, nueva], [], estado, AHORA)
+        self.assertEqual([(a["precio"], "Nuevo" in a["motivo"]) for a in avisos], [(740.0, True)])
 
     def test_sin_stock_no_avisa(self):
         self.assertEqual(self.buscar(ofertas=[oferta(precio=600.0, stock=False)]), [])
@@ -486,6 +540,13 @@ class Redactor(unittest.TestCase):
         self.assertEqual(frase("2026-12-20"), "")
         self.assertEqual(frase("2027-01-07"), "Hoy empieza la campaña: las rebajas de enero.")
         self.assertEqual(frase("2027-01-09", [minimo(1000.0, 10)]), "Día 3 de las rebajas de enero. Desde que empezaron: RX 9070 XT −50 €.")
+
+
+class Lectura(unittest.TestCase):
+    def test_dice_cuando_ha_leido_y_cuantas_cambian(self):
+        self.assertEqual(redactor.lectura({}, AHORA), "Leídos en las tiendas hoy a las 12:00.")
+        self.assertIn("De 15 gráficas que comparo una a una con el último correo, han bajado 3 y han subido 1",
+                      redactor.lectura({"RX 9070": [10, 2, 1], "RTX 5070": [5, 1, 0]}, AHORA))
 
 
 class Noticias(unittest.TestCase):

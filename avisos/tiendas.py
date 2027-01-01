@@ -111,9 +111,9 @@ def _productos_ld(t):
 
 
 def leer_caseking(t):
-    """Tienda alemana con envío a España."""
+    """La web española: la alemana enseña otros precios y otro stock. «Limited» es que quedan pocas."""
     return [_oferta("Caseking", p.get("name", ""), p["offers"].get("price"),
-                    str(p["offers"].get("availability", "")).endswith("InStock"), p.get("url", ""))
+                    str(p["offers"].get("availability", "")).endswith(("InStock", "LimitedAvailability")), p.get("url", ""))
             for p in _productos_ld(t)]
 
 
@@ -229,6 +229,20 @@ def leer_geeknetic_ficha(t, nombre, ruta):
     return [o for o in salida if o]
 
 
+def marcar_reacondicionadas(ofertas, sabidas=()):
+    """Geeknetic da por nuevas las reacondicionadas de PcComponentes, que salen en la misma ficha que la nueva.
+
+    Si la tienda aparece dos veces, la cara es la nueva. sabidas: precios que ya se vio que eran de una
+    reacondicionada, por si la nueva se agota y la otra se queda sola.
+    """
+    suyas = [o for o in ofertas if o["tienda"] == "PcComponentes"]
+    nueva = max((o["precio"] for o in suyas), default=0)
+    for o in suyas:
+        if o["precio"] < nueva * 0.97 or o["precio"] in sabidas:
+            o["reacondicionado"] = True
+    return ofertas
+
+
 def recoger_geeknetic(cache, ahora):
     """Mira la lista de cada modelo y abre solo las fichas más baratas que hayan cambiado.
 
@@ -249,9 +263,11 @@ def recoger_geeknetic(cache, ahora):
             if previa and previa["desde"] == precio and (
                     ahora - datetime.fromisoformat(previa["fecha"])) < timedelta(hours=HORAS_FICHA):
                 nueva[ruta] = previa
+                marcar_reacondicionadas(previa["ofertas"])
             else:
                 try:
-                    filas = leer_geeknetic_ficha(nav.leer(_GEEK + ruta), nombre, ruta)
+                    sabidas = {o["precio"] for o in previa["ofertas"] if o["reacondicionado"]} if previa else ()
+                    filas = marcar_reacondicionadas(leer_geeknetic_ficha(nav.leer(_GEEK + ruta), nombre, ruta), sabidas)
                     nueva[ruta] = {"fecha": ahora.isoformat(timespec="minutes"), "desde": precio, "ofertas": filas}
                 except Exception as e:
                     errores.append(f"{ruta}: {type(e).__name__} {e}"[:200])
@@ -344,7 +360,7 @@ _ALT = "https://www.alternate.es/listing.xhtml?q="
 _RED = "https://www.redcomputer.es/tarjetas-graficas-"
 _LIFE = "https://lifeinformatica.com/"
 _IBER = "https://www.ibertronica.es/componentes/integracion/tarjetas-graficas?page="
-_CK = "https://www.caseking.de/en/pc-components/graphics-cards/"
+_CK = "https://www.caseking.es/componentes/tarjetas-graficas/tarjetas-graficas-"
 _CH = "https://www.chollometro.com/categorias/"
 
 # nombre: (lector, páginas, segundos entre páginas)
@@ -366,8 +382,13 @@ TIENDAS = {
         _LIFE + f"tarjetas-graficas-geforce-rtx-serie-50/nvidia-geforce-rtx-{s}/"
         for s in ("5080", "5070-ti", "5070", "5060-ti")], PAUSA),
     "Ibertrónica": (leer_ibertronica, [_IBER + str(n) for n in (3, 4, 5, 6)], 10),  # su robots.txt pide 10 s
-    "Caseking": (leer_caseking, [_CK + "amd", _CK + "nvidia", _CK + "nvidia?page=2"], PAUSA),
+    "Caseking": (leer_caseking, [_CK + s for s in (
+        "amd/radeon-rx-9070-xt", "amd/radeon-rx-9070", "amd/radeon-rx-9070-gre", "amd/radeon-rx-9060-xt",
+        "nvidia/geforce-rtx-5070-ti", "nvidia/geforce-rtx-5070", "nvidia/geforce-rtx-5080",
+        "nvidia/geforce-rtx-5060-ti")], PAUSA),
 }
+# Lo que cobra cada una por enviar una gráfica a la península. Coolmod no cobra e Ibertrónica no lo dice hasta pagar.
+ENVIOS = {"Alternate": 11.99, "Neobyte": 5.90, "RedComputer": 4.90, "Life Informática": 4.00, "Caseking": 5.20}
 # La primera solo enseña los chollos activos, de cualquier gráfica: es normal que a veces no haya ninguno que sirva.
 CHOLLOS_ULTIMOS = {"Chollometro": (leer_chollometro, [_CH + s for s in ("tarjetas-graficas", "radeon-rx-9070-xt", "radeon-rx-9070")], PAUSA)}
 CHOLLOS_TODOS = {
@@ -400,14 +421,16 @@ def recoger_precios(config, cache=None, ahora=None):
     ofertas, informe = {}, {}
     for nombre, tarea in tareas.items():
         filas, errores = tarea.result()
-        propias = {o["url"]: o for o in filas if creible(o)}
+        propias = {o["url"]: {**o, "envio": ENVIOS.get(nombre, 0)} for o in filas if creible(o)}
         ofertas.update(propias)
         informe[nombre] = _informe(propias.values(), errores)
     leidas = {o["tienda"] for o in ofertas.values()}
     filas, errores, cache = geek.result()
     informe["Geeknetic"] = _informe(filas, errores)
     # De las tiendas ya leídas directamente manda el dato de la propia tienda.
-    ajenas = {(o["tienda"], o["url"]): o for o in filas if creible(o) and o["tienda"] not in leidas}
+    # Si una tienda sale varias veces en una ficha, vale la más barata con stock; las reacondicionadas van aparte.
+    ajenas = {(o["tienda"], o["url"], o["reacondicionado"]): o for o in sorted(filas, key=lambda o: (o["stock"], -o["precio"]))
+              if creible(o) and o["tienda"] not in leidas}
     informe["Geeknetic"]["tiendas"] = sorted({o["tienda"] for o in ajenas.values()})
     todas = list(ofertas.values()) + list(ajenas.values())
     return sorted(todas, key=lambda o: (o["modelo"], o["precio"])), informe, cache

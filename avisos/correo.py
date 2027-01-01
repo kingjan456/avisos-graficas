@@ -78,13 +78,19 @@ def _variacion(m, movs):
     return "igual" if not v or abs(v["dif"]) < 1 else diferencia(v["dif"])
 
 
+def _envio(oferta):
+    if oferta.get("envio"):
+        return "envío incluido"
+    return "más envío" if oferta["tienda"] == "Ibertrónica" else ""  # no lo enseña hasta el momento de pagar
+
+
 def _precios(res, movs, tope):
     filas = _cabecera(("Gráfica", "left"), ("Más barata", "left"), ("Yo la compraría a", "right"))
     for m in res["protagonistas"]:
         nombre = f'<b>{escape(m["modelo"])}</b>' + _pequeno(f'{"~" if m["estimado"] else ""}{m["mejora"]} % más que la tuya · {m["vram"]} GB')
         if m["mejor"]:
             o = m["mejor"]
-            extra = (" · envío incluido" if o.get("envio") else "") + (f" · visto hace {o['horas']} h" if o.get("horas") else "")
+            extra = (f" · {_envio(o)}" if _envio(o) else "") + (f" · visto hace {o['horas']} h" if o.get("horas") else "")
             precio = (f'<b>{euros(m["precio"])}</b> <span style="color:{GRIS};white-space:nowrap">({_variacion(m, movs)})</span>'
                       + _pequeno(enlace(o["url"], o["tienda"]) + extra))
         else:
@@ -127,7 +133,7 @@ def _tema_tiendas(d):
         filas += (f'<tr><td colspan="2" style="padding:12px 0 4px;font-size:14px;line-height:19px;color:{TINTA}">'
                   f'<b>{escape(m["modelo"])}</b> <span style="color:{GRIS}">· {escape(nota)}</span></td></tr>')
         for o in m["por_tienda"][:5]:
-            envio = _pequeno("envío incluido") if o.get("envio") else ""
+            envio = _pequeno(_envio(o)) if _envio(o) else ""
             estilo = "padding-top:6px;padding-bottom:6px;"
             filas += ("<tr>" + _celda(enlace(o["url"], o["tienda"]) + _pequeno(escape(_corto(o["nombre"]))), extra=estilo)
                       + _celda(f'<b style="white-space:nowrap">{euros(total(o))}</b>{envio}', "right", estilo) + "</tr>")
@@ -325,7 +331,7 @@ def correo_diario(res, textos, config, precios, chollos, informe, noticias=()):
                   f'line-height:20px;color:{TINTA}">{escape(t["calendario"])}</div></td></tr>')
     filas += _seccion("Desde el último correo", _cambios(t), f"El anterior salió {escape(t['desde'])}.")
     filas += _seccion("Precios de hoy", _precios(res, t["movimientos"], config["tope"]),
-                      "Nuevas y con stock. Entre paréntesis, lo que cambia desde el último correo. «Yo la compraría a» es tu objetivo o, "
+                      escape(t["lectura"]) + " Nuevas y con stock. Entre paréntesis, lo que cambia desde el último correo. «Yo la compraría a» es tu objetivo o, "
                       "si el mercado está más caro, la media de sus cinco días más baratos del último mes.")
     hace30 = (date.fromisoformat(res["fecha"]) - timedelta(days=30)).isoformat()
     datos = {"res": res, "textos": t, "config": config, "precios": precios, "chollos": chollos, "hace30": hace30}
