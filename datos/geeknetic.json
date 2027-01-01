@@ -1757,6 +1757,84 @@
    }
   ]
  },
+ "/comparador-precios/90yv0lf1-m0na00/comprar/": {
+  "fecha": "2027-01-01T19:17+01:00",
+  "desde": 781.99,
+  "ofertas": [
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition",
+    "precio": 781.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Caseking",
+    "fuente": "Geeknetic",
+    "vendedor": "Caseking",
+    "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition",
+    "precio": 893.1,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Coolmod",
+    "fuente": "Geeknetic",
+    "vendedor": "Coolmod",
+    "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition",
+    "precio": 899.95,
+    "stock": false,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "PcComponentes",
+    "fuente": "Geeknetic",
+    "vendedor": "PcComponentes",
+    "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition",
+    "precio": 899.99,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Alternate",
+    "fuente": "Geeknetic",
+    "vendedor": "Alternate",
+    "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition",
+    "precio": 917.0,
+    "stock": true,
+    "envio": 11.99,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
+   },
+   {
+    "modelo": "RX 9060 XT 16GB",
+    "tienda": "Pixmania",
+    "fuente": "Geeknetic",
+    "vendedor": "Pixmania",
+    "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition",
+    "precio": 1331.87,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.geeknetic.es/comparador-precios/90yv0lf1-m0na00/comprar/"
+   }
+  ]
+ },
  "/comparador-precios/sapphire-nitromas-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-tarjeta-grafica/comprar/": {
   "fecha": "2027-01-01T15:17+01:00",
   "desde": 799.99,
@@ -1848,7 +1926,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/": {
-  "fecha": "2027-01-01T06:17+01:00",
+  "fecha": "2027-01-01T19:17+01:00",
   "desde": 799.99,
   "ofertas": [
    {
@@ -1929,101 +2007,11 @@
     "fuente": "Geeknetic",
     "vendedor": "Senetic",
     "nombre": "Tarjeta Gráfica ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCIe 5.0 doble ventilador",
-    "precio": 1119.94,
+    "precio": 1119.96,
     "stock": true,
-    "envio": 10.65,
+    "envio": 10.64,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/"
-   }
-  ]
- },
- "/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/": {
-  "fecha": "2027-01-01T11:40+01:00",
-  "desde": 799.99,
-  "ofertas": [
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PcComponentes",
-    "fuente": "Geeknetic",
-    "vendedor": "PcComponentes",
-    "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 799.99,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Neobyte",
-    "fuente": "Geeknetic",
-    "vendedor": "Neobyte",
-    "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 884.9,
-    "stock": true,
-    "envio": 5.9,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Coolmod",
-    "fuente": "Geeknetic",
-    "vendedor": "Coolmod",
-    "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 925.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "PowerPlanet",
-    "fuente": "Geeknetic",
-    "vendedor": "PowerPlanet",
-    "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 935.95,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Caseking",
-    "fuente": "Geeknetic",
-    "vendedor": "Caseking",
-    "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 944.2,
-    "stock": false,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Electropolis",
-    "fuente": "Geeknetic",
-    "vendedor": "Electropolis",
-    "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 1029.07,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Pixmania",
-    "fuente": "Geeknetic",
-    "vendedor": "Pixmania",
-    "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6",
-    "precio": 1062.42,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6/comprar/"
    }
   ]
  },

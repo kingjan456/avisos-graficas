@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:20+01:00",
+ "actualizado": "2027-01-01T19:17+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -111,8 +111,8 @@
     },
     {
      "tienda": "RedComputer",
-     "precio": 1193.89,
-     "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6"
+     "precio": 1178.9,
+     "nombre": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6"
     },
     {
      "tienda": "Neobyte",
@@ -130,14 +130,14 @@
      "nombre": "XFX SWIFT AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6"
     },
     {
-     "tienda": "Ibertrónica",
-     "precio": 1328.04,
-     "nombre": "PowerColor RX 9070 XT 16GB Hellhound 16Gb GDDR6"
-    },
-    {
      "tienda": "Coolmod",
      "precio": 1330.95,
      "nombre": "Tarjeta Gráfica ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6"
+    },
+    {
+     "tienda": "Ibertrónica",
+     "precio": 1365.29,
+     "nombre": "PowerColor RX 9070 XT Reaper 16Gb GDDR6"
     },
     {
      "tienda": "Pixmania",
@@ -570,7 +570,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 108,
+   "con_stock": 106,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -683,7 +683,7 @@
     },
     {
      "tienda": "Ibertrónica",
-     "precio": 1184.12,
+     "precio": 1184.07,
      "nombre": "PNY RTX 5070 12Gb GDDR7"
     },
     {
@@ -1018,7 +1018,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asrock-amd-radeon-rx-9060-xt-challenger-16gb-oc-gddr6-pcie-5punto0-displayport-hdmi/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 48,
+   "con_stock": 45,
    "chollo_60d": {
     "id": "2081341",
     "fecha": "2026-11-20T18:37+00:00",
@@ -1122,13 +1122,8 @@
      "nombre": "Tarjeta Gráfica ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCIe 5.0 doble ventilador"
     },
     {
-     "tienda": "Electropolis",
-     "precio": 1029.07,
-     "nombre": "Tarjeta Gráfica Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6"
-    },
-    {
      "tienda": "Senetic",
-     "precio": 1119.94,
+     "precio": 1119.96,
      "nombre": "Tarjeta Gráfica ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCIe 5.0 doble ventilador"
     }
    ],
@@ -1161,7 +1156,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 74,
+   "con_stock": 75,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1257,7 +1252,17 @@
  ],
  "novedades_desde_ayer": {
   "comparables": 499,
-  "bajan": [],
+  "bajan": [
+   {
+    "modelo": "RX 9070 XT",
+    "tienda": "RedComputer",
+    "nombre": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6",
+    "url": "https://www.redcomputer.es/asus-prime-radeon-rx-9070-xt-oc-edition-16gb-gddr6-19963.html",
+    "antes": 1258.9,
+    "ahora": 1178.9,
+    "pct": -0.06354754150448803
+   }
+  ],
   "suben": [
    {
     "modelo": "RTX 5070",
@@ -1394,17 +1399,17 @@
   },
   "Alternate": {
    "ofertas": 115,
-   "con_stock": 77,
+   "con_stock": 78,
    "errores": []
   },
   "Neobyte": {
    "ofertas": 55,
-   "con_stock": 49,
+   "con_stock": 48,
    "errores": []
   },
   "RedComputer": {
    "ofertas": 69,
-   "con_stock": 69,
+   "con_stock": 68,
    "errores": []
   },
   "Life Informática": {
@@ -1423,8 +1428,8 @@
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 183,
-   "con_stock": 165,
+   "ofertas": 182,
+   "con_stock": 163,
    "errores": [],
    "tiendas": [
     "Coolmod",
