@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -79,6 +79,18 @@
     "tienda": "Alternate",
     "fuente": "Alternate",
     "vendedor": "Alternate",
+    "nombre": "ASUS GeForce RTX 5060 Ti DUAL OC 16GB, Tarjeta gráfica",
+    "precio": 909.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.alternate.es/ASUS/GeForce-RTX-5060-Ti-DUAL-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100124310"
+   },
+   {
+    "modelo": "RTX 5060 Ti 16GB",
+    "tienda": "Alternate",
+    "fuente": "Alternate",
+    "vendedor": "Alternate",
     "nombre": "PNY GeForce RTX 5060 Ti OC 16GB, Tarjeta gráfica",
     "precio": 923.0,
     "stock": true,
@@ -97,18 +109,6 @@
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.alternate.es/PNY/GeForce-RTX-5060-Ti-ARGB-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100183089"
-   },
-   {
-    "modelo": "RTX 5060 Ti 16GB",
-    "tienda": "Alternate",
-    "fuente": "Alternate",
-    "vendedor": "Alternate",
-    "nombre": "INNO3D GeForce RTX 5060 Ti TWIN X3 OC 16GB, Tarjeta gráfica",
-    "precio": 933.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.alternate.es/Inno3D/GeForce-RTX-5060-Ti-TWIN-X3-OC-16GB-Tarjeta-gr%C3%A1fica/html/product/100128152"
    },
    {
     "modelo": "RTX 5070",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -562,7 +562,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1887,7 +1887,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2144,7 +2144,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2425,7 +2425,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2540,24 +2540,24 @@
     "tienda": "Life Informática",
     "fuente": "Life Informática",
     "vendedor": "Life Informática",
-    "nombre": "PowerColor Radeon RX 9070 XT Hellhound OC 16GB GDDR6 RDNA4 | Tarjeta Gráfica AMD",
-    "precio": 1209.99,
+    "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 | Tarjeta Gráfica AMD",
+    "precio": 1261.4,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://lifeinformatica.com/tienda/powercolor-radeon-rx-9070-xt-hellhound-oc-16gb-gddr6-rdna4-tarjeta-grafica-amd/"
+    "url": "https://lifeinformatica.com/tienda/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-tarjeta-grafica-amd/"
    },
    {
     "modelo": "RX 9070 XT",
     "tienda": "Life Informática",
     "fuente": "Life Informática",
     "vendedor": "Life Informática",
-    "nombre": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 | Tarjeta Gráfica AMD",
-    "precio": 1253.26,
+    "nombre": "PowerColor Radeon RX 9070 XT Hellhound Reva 16GB GD6 - Gráfica",
+    "precio": 1270.49,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
-    "url": "https://lifeinformatica.com/tienda/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-tarjeta-grafica-amd/"
+    "url": "https://lifeinformatica.com/tienda/powercolor-radeon-rx-9070-xt-hellhound-reva-16gb-gd6-grafica/"
    },
    {
     "modelo": "RX 9070",
@@ -2634,7 +2634,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2027-01-01T08:02+01:00",
+  "fecha": "2027-01-01T09:50+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
