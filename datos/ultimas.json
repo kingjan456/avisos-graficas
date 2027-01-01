@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2027-01-01T02:27+01:00",
+  "fecha": "2027-01-01T04:29+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -281,7 +281,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2027-01-01T02:27+01:00",
+  "fecha": "2027-01-01T04:29+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -562,7 +562,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2027-01-01T02:27+01:00",
+  "fecha": "2027-01-01T04:29+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1887,7 +1887,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2027-01-01T02:27+01:00",
+  "fecha": "2027-01-01T04:29+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2014,24 +2014,24 @@
     "tienda": "Caseking",
     "fuente": "Caseking",
     "vendedor": "Caseking",
-    "nombre": "Zotac Gaming GeForce RTX 5070 Twin Edge OC, 12288 MB GDDR7",
-    "precio": 999.0,
-    "stock": true,
-    "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12288-mb-gddr7/GCZT-301.html"
-   },
-   {
-    "modelo": "RTX 5070",
-    "tienda": "Caseking",
-    "fuente": "Caseking",
-    "vendedor": "Caseking",
     "nombre": "Gainward GeForce RTX 5070 Python III, 12288 MB GDDR7",
     "precio": 999.0,
     "stock": true,
     "envio": 0.0,
     "reacondicionado": false,
     "url": "https://www.caseking.de/en/gainward-geforce-rtx-5070-python-iii-12288-mb-gddr7/GCGW-143.html"
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Caseking",
+    "fuente": "Caseking",
+    "vendedor": "Caseking",
+    "nombre": "Zotac Gaming GeForce RTX 5070 Twin Edge OC, 12288 MB GDDR7",
+    "precio": 999.0,
+    "stock": true,
+    "envio": 0.0,
+    "reacondicionado": false,
+    "url": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12288-mb-gddr7/GCZT-301.html"
    },
    {
     "modelo": "RX 9070 XT",
@@ -2144,7 +2144,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2027-01-01T02:27+01:00",
+  "fecha": "2027-01-01T04:29+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2425,7 +2425,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2027-01-01T02:27+01:00",
+  "fecha": "2027-01-01T04:29+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2634,7 +2634,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2027-01-01T02:27+01:00",
+  "fecha": "2027-01-01T04:29+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
