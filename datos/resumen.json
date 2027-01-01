@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:05+01:00",
+ "actualizado": "2027-01-01T22:54+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -207,7 +207,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/sapphire-nitro-mas-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 36,
+   "con_stock": 34,
    "chollo_60d": {
     "id": "2123596",
     "fecha": "2026-12-19T18:16+00:00",
@@ -1404,12 +1404,12 @@
   },
   "Neobyte": {
    "ofertas": 55,
-   "con_stock": 48,
+   "con_stock": 47,
    "errores": []
   },
   "RedComputer": {
    "ofertas": 69,
-   "con_stock": 68,
+   "con_stock": 67,
    "errores": []
   },
   "Life Informática": {
