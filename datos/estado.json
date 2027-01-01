@@ -1,5 +1,5 @@
 {
- "ultimo_completo": "2027-01-01T22:54+01:00",
+ "ultimo_completo": "2027-01-01T23:05+01:00",
  "ultimo_intento": "2027-01-01T08:02+01:00",
  "ultimo_correo": "2027-01-01",
  "ultimo_historico": "2027-01-01T21:05+01:00",
@@ -13,5 +13,20 @@
   "RX 9060 XT 16GB": 749.99,
   "RTX 5060 Ti 16GB": 822.36
  },
- "correo_anterior": "2027-01-01T08:02+01:00"
+ "correo_anterior": "2027-01-01T23:05+01:00",
+ "limites": {
+  "RX 9070 XT": 855,
+  "RX 9070": 800,
+  "RTX 5070 Ti": 1000,
+  "RTX 5070": 735,
+  "RX 9070 GRE": 530,
+  "RTX 5080": 1050,
+  "RX 9060 XT 16GB": 420,
+  "RTX 5060 Ti 16GB": 420
+ },
+ "consejo": "esperar|RX 9070|RX 9070",
+ "noticias_enviadas": [
+  "https://elchapuzasinformatico.com/2026/12/precios-gpu-sube-europa-2026/",
+  "https://hardzone.es/noticias/tarjetas-graficas/asus-rectifica-anuncio-tarjetas-graficas-ces-2027/"
+ ]
 }
