@@ -213,7 +213,7 @@ class Bloqueos(unittest.TestCase):
     def test_el_pie_distingue_bloqueada_de_vacia(self):
         cuerpo = diario([oferta()], informe={"Coolmod": {"ofertas": 0, "errores": ["403"]}, "Mydealz": {"ofertas": 0, "errores": []},
                                              "Neobyte": {"ofertas": 5, "errores": []}})[3]
-        self.assertIn("Coolmod: <b>no me ha dejado leer precios</b>", cuerpo)
+        self.assertIn("Coolmod: <b>no he podido leer sus precios</b>", cuerpo)
         self.assertIn("Mydealz: leída, hoy no tiene ninguna oferta", cuerpo)
         self.assertIn("He leído Neobyte.", cuerpo)
 
@@ -541,6 +541,18 @@ class Noticias(unittest.TestCase):
         cuerpo = diario([oferta()], titulares=noticias.elegir([es]))[3]
         self.assertIn("Noticias nuevas", cuerpo)
         self.assertNotIn("Noticias nuevas", diario([oferta()])[3])
+
+
+class WebsQueCambian(unittest.TestCase):
+    """Si una web cambia de formato tiene que salir un error, no un cero que parece normal."""
+
+    def test_chollos(self):
+        with self.assertRaises(ValueError):
+            tiendas.leer_chollometro("<html>otra cosa</html>")
+
+    def test_tiendas(self):
+        self.assertTrue(tiendas._informe([], [])["errores"])
+        self.assertEqual(tiendas._informe([oferta()], [])["errores"], [])
 
 
 class DosDias(unittest.TestCase):

@@ -296,7 +296,10 @@ def leer_chollometro(t, web="https://www.chollometro.com/ofertas/", pais="ES"):
     Mydealz y Dealabs usan el mismo sistema. De ellas solo valen Amazon y PcComponentes, que suelen enviar a España.
     """
     salida = {}
-    for m in re.finditer(r"data-vue3='([^']*ThreadMainListItemNormalizer[^']*)'", t):
+    hilos = list(re.finditer(r"data-vue3='([^']*ThreadMainListItemNormalizer[^']*)'", t))
+    if not hilos:
+        raise ValueError("no trae ningún chollo de nada: puede que la web haya cambiado")
+    for m in hilos:
         try:
             h = json.loads(html.unescape(m.group(1)))["props"]["thread"]
         except (ValueError, KeyError):
@@ -365,7 +368,8 @@ TIENDAS = {
     "Ibertrónica": (leer_ibertronica, [_IBER + str(n) for n in (3, 4, 5, 6)], 10),  # su robots.txt pide 10 s
     "Caseking": (leer_caseking, [_CK + "amd", _CK + "nvidia", _CK + "nvidia?page=2"], PAUSA),
 }
-CHOLLOS_ULTIMOS = {"Chollometro": (leer_chollometro, [_CH + "tarjetas-graficas"], PAUSA)}
+# La primera solo enseña los chollos activos, de cualquier gráfica: es normal que a veces no haya ninguno que sirva.
+CHOLLOS_ULTIMOS = {"Chollometro": (leer_chollometro, [_CH + s for s in ("tarjetas-graficas", "radeon-rx-9070-xt", "radeon-rx-9070")], PAUSA)}
 CHOLLOS_TODOS = {
     "Chollometro": (leer_chollometro, [_CH + "tarjetas-graficas"] + [_CH + s for s in (
         "radeon-rx-9070-xt", "radeon-rx-9070", "rtx-5070-ti", "rtx-5070")], PAUSA),
@@ -410,6 +414,8 @@ def recoger_precios(config, cache=None, ahora=None):
 
 
 def _informe(filas, errores):
+    if not filas and not errores:  # una tienda sin ninguna gráfica no es normal: mejor decirlo que callarlo
+        errores = ["no trae ninguna gráfica: puede que la web haya cambiado"]
     return {"ofertas": len(filas), "con_stock": sum(o["stock"] for o in filas), "errores": errores}
 
 

@@ -306,9 +306,9 @@ def _fuentes(informe):
         elif not i["errores"]:
             partes.append(f"{escape(n)}: leída, hoy no tiene ninguna oferta que sirva.")
         elif i.get("via"):
-            partes.append(f'{escape(n)}: no me ha dejado leer, uso los precios que da {escape(i["via"])}.')
+            partes.append(f'{escape(n)}: no he podido leerla, uso los precios que da {escape(i["via"])}.')
         else:
-            partes.append(f"{escape(n)}: <b>no me ha dejado leer precios</b>" + (f", uso los de hace {i['horas']} h." if i.get("horas") else "."))
+            partes.append(f"{escape(n)}: <b>no he podido leer sus precios</b>" + (f", uso los de hace {i['horas']} h." if i.get("horas") else "."))
     return " ".join(partes)
 
 
