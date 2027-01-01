@@ -1,36 +1,37 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "parrafos": [
-  "Hoy no compraría. Esperaría al menos a ver las rebajas de enero y pondría el límite en 850 euros por una RX 9070 en una tienda de confianza. Si aparece, cómprala sin darle muchas vueltas. La RX 9070 XT, a más de 1.000 euros, queda descartada.",
-  "Desde ayer no he visto ninguna bajada y sí algunas subidas: una RX 9070 XT concreta de PcComponentes pasa de 1.099 a 1.227,90, y una RTX 5070 de Asus sube un 20 % en dos tiendas. El mejor precio de la RX 9070 sigue en 929,99.",
-  "En las próximas semanas veo más probable que las Radeon suban, con seguridad media: varios medios hablan de enero, por el coste de la memoria, pero AMD no lo ha confirmado. La consultora TrendForce cree que la memoria se encarecerá más despacio a principios de 2027. No esperaría grandes bajadas pronto.",
-  "Si tu 6750 XT ya no te aguanta, compraría la RX 9070 de PcComponentes a 929,99. Es cara para lo que era, unos 255 euros por encima de tu objetivo, pero rinde un 66 % más que la tuya y evitas el riesgo de la subida.",
-  "Fechas a mirar: el 5 de enero AMD da su conferencia en la feria CES, sin gráficas nuevas confirmadas. Las rebajas arrancan el 7, muchas webs la noche del 6, aunque nada garantiza que incluyan gráficas. Si entonces la RX 9070 pasa de 1.000 euros, yo dejaría la compra para más adelante."
+  "Feliz año. Hoy seguiría esperando, al menos hasta las rebajas. Mi candidata sigue siendo la RX 9070: a 850 euros o menos, en tienda de confianza, la compraría. Hoy la más barata está en 929,99. La RX 9070 XT, por encima de los 1.000, ni la miraría.",
+  "Desde ayer, las bajadas no aparecen y lo que sube son varias RTX 5070 concretas, en algún caso un 20 %. El motivo de fondo sigue siendo la memoria, cada vez más cara. Un repaso europeo calcula que las gráficas subieron de media un 59 % entre abril y noviembre.",
+  "Para las próximas semanas veo más fácil que las Radeon suban a que bajen, con seguridad media. Varios medios dicen que AMD encarecerá en enero lo que vende a los fabricantes, sin confirmación oficial. Otra previsión apunta a que la memoria gráfica subirá solo un poco, así que no doy por hecho un salto grande.",
+  "Si tu 6750 XT ya no aguanta, compra la RX 9070 de PcComponentes a 929,99. Pagas 255 euros por encima de tu objetivo, pero ganas un 66 % de potencia y te cubres ante otra subida. No cogería una RTX 5070: cuesta casi lo mismo y da menos.",
+  "Fechas clave: el 5 de enero AMD habla en la feria CES, donde no se esperan gráficas de sobremesa nuevas. Las rebajas empezarían el 7, muchas webs la tarde del 6. Si para el 10 la RX 9070 no ha bajado y ya pasa de 1.000, aparcaría la compra."
  ],
  "modelos": {
-  "RX 9070 XT": "No la compres ahora. Y si algún día la tienda más barata sigue siendo Informaticabarata, ojo: hay reclamaciones por cancelaciones y reembolsos.",
-  "RX 9070": "La que vigilaría estas semanas: es casi tan rápida como la 9070 XT y tiene la misma memoria.",
-  "RTX 5070 Ti": "Muy lejos de tu tope; no la sigas esperando un milagro de rebajas.",
-  "RTX 5070": "Mala compra hoy: cuesta como la RX 9070, rinde menos y se queda en 12 GB.",
-  "RX 9070 GRE": "Solo tendría sentido muy rebajada; ahora la RX 9070 da bastante más por poco más dinero.",
-  "RX 9060 XT 16GB": "Cambiar tu 6750 XT por esta apenas se notaría. No la compraría.",
-  "RTX 5060 Ti 16GB": "La peor relación entre precio y potencia de tu lista. Descartada."
+  "RX 9070 XT": "Ahora no. La oferta más barata es de Informaticabarata, con quejas por cancelaciones y reembolsos que tardan o no llegan; yo no arriesgaría ahí tanto dinero.",
+  "RX 9070": "Sigue siendo la compra sensata de la lista: misma memoria que la XT y un salto claro frente a tu tarjeta.",
+  "RTX 5070 Ti": "Rinde muy poco más que la 9070 XT y se ha disparado; descártala.",
+  "RTX 5070": "Evítala: algunas siguen subiendo y tiene menos memoria y potencia que la RX 9070.",
+  "RX 9070 GRE": "No compensa: por algo más de dinero, la RX 9070 es bastante mejor y tiene más memoria.",
+  "RTX 5080": "Se sale por completo de tu presupuesto.",
+  "RX 9060 XT 16GB": "Demasiado cara para el poco salto que notarías.",
+  "RTX 5060 Ti 16GB": "Pagar esto por una mejora tan pequeña no tiene sentido."
  },
  "noticias": [
   {
-   "titulo": "Las Radeon volverían a subir en enero",
-   "url": "https://www.hd-tecnologia.com/aumento-de-las-radeon-enero-2027/",
-   "resumen": "AMD habría avisado a los fabricantes, sin confirmarlo en público, así que la RX 9070 que miras podría encarecerse pronto."
+   "titulo": "AMD prepararía otra subida de las Radeon a comienzos de 2027",
+   "url": "https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027",
+   "resumen": "No está confirmado, pero si llega, la RX 9070 que vigilas podría encarecerse en las próximas semanas."
   },
   {
-   "titulo": "La memoria se encarecería más despacio a principios de 2027",
-   "url": "https://www.b2bnn.com/2026/12/dram-contract-prices-1q27-nand-decline/",
-   "resumen": "Es una previsión sobre memoria en general: apunta a menos presión, no a que las gráficas vayan a bajar pronto."
+   "titulo": "Las gráficas se han encarecido mucho en Europa en pocos meses",
+   "url": "https://elchapuzasinformatico.com/2026/12/precios-gpu-sube-europa-2026/",
+   "resumen": "Explica por qué lo que ves hoy está tan lejos de tu precio objetivo: la subida es general, no de una tienda."
   },
   {
-   "titulo": "Las rebajas de enero empezarían el día 7",
-   "url": "https://okdiario.com/tecnologia/rebajas-enero-tecnologia-que-suele-bajar-21469636",
-   "resumen": "Es tu siguiente ocasión para cazar una oferta, con muchas webs adelantando descuentos la tarde anterior."
+   "titulo": "ASUS retira su promesa de gráficas nuevas para la feria CES",
+   "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+   "resumen": "No esperes un modelo nuevo la semana que viene que abarate los actuales."
   }
  ]
 }
