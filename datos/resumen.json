@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T11:40+01:00",
+ "actualizado": "2027-01-01T13:28+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -1161,7 +1161,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 76,
+   "con_stock": 75,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1418,8 +1418,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 72,
-   "con_stock": 61,
+   "ofertas": 71,
+   "con_stock": 60,
    "errores": []
   },
   "Geeknetic": {
@@ -1438,7 +1438,7 @@
    ]
   },
   "Chollometro": {
-   "ofertas": 96,
+   "ofertas": 103,
    "errores": []
   },
   "Mydealz": {
