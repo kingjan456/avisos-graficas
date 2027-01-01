@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:39+01:00",
+ "actualizado": "2027-01-01T02:27+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -135,24 +135,24 @@
      "nombre": "PowerColor RX 9070 XT 16GB Hellhound 16Gb GDDR6"
     },
     {
-     "tienda": "Electropolis",
-     "precio": 1374.48,
-     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
-    },
-    {
      "tienda": "Coolmod",
      "precio": 1397.95,
-     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
-    },
-    {
-     "tienda": "Senetic",
-     "precio": 1457.82,
      "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
     },
     {
      "tienda": "Pixmania",
      "precio": 1532.57,
      "nombre": "ASRock Radeon RX 9070 XT Steel Legend Dark 16GB GDDR6 - Tarjeta gráfica"
+    },
+    {
+     "tienda": "Electropolis",
+     "precio": 1532.99,
+     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
+    },
+    {
+     "tienda": "Senetic",
+     "precio": 1554.92,
+     "nombre": "Tarjeta Gráfica ASRock Radeon RX 9070 XT Steel Legend OC 16GB GDDR6"
     }
    ],
    "ultimos_30_dias": {
@@ -468,23 +468,13 @@
      "nombre": "PNY GeForce RTX 5070 Ti OC, Tarjeta gráfica"
     },
     {
-     "tienda": "PCBox / Beep",
-     "precio": 1597.01,
-     "nombre": "PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
-    },
-    {
      "tienda": "Coolmod",
      "precio": 1599.95,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     },
     {
-     "tienda": "Pixmania",
-     "precio": 1614.99,
-     "nombre": "PNY GeForce RTX 5070 Ti OC"
-    },
-    {
      "tienda": "PowerPlanet",
-     "precio": 1628.95,
+     "precio": 1624.95,
      "nombre": "PNY GeForce RTX 5070 Ti OC Triple Fan 16GB GDDR7 DLSS4 | Tarjeta Gráfica Nvidia"
     },
     {
@@ -496,6 +486,11 @@
      "tienda": "Caseking",
      "precio": 1699.0,
      "nombre": "ZOTAC GAMING GeForce RTX 5070 Ti Solid SFF OC, 16384 MB GDDR7"
+    },
+    {
+     "tienda": "Pixmania",
+     "precio": 1756.88,
+     "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     },
     {
      "tienda": "PcComponentes",
@@ -570,7 +565,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/i3d-12gb-d7-rtx-5070-twin-x2-oc-tarjeta-grafica/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 108,
+   "con_stock": 106,
    "chollo_60d": {
     "id": "2092014",
     "fecha": "2026-11-26T19:25+00:00",
@@ -632,11 +627,6 @@
      "nombre": "I3D 12GB D7 RTX 5070 TWIN X2 OC, Tarjeta gráfica"
     },
     {
-     "tienda": "Coolmod",
-     "precio": 949.95,
-     "nombre": "Zotac GAMING GeForce RTX 5070 Twin Edge OC 12 GB GDDR7 Reflex 2 RTX AI DLSS4"
-    },
-    {
      "tienda": "Alternate",
      "precio": 957.0,
      "nombre": "ASUS GeForce RTX 5070 DUAL OC, Tarjeta gráfica"
@@ -669,6 +659,11 @@
     {
      "tienda": "PowerPlanet",
      "precio": 1081.95,
+     "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4"
+    },
+    {
+     "tienda": "Coolmod",
+     "precio": 1098.95,
      "nombre": "Tarjeta Gráfica INNO3D GeForce RTX 5070 TWIN X2 12GB GDDR7 DLSS4"
     },
     {
@@ -824,7 +819,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 62,
+   "con_stock": 61,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -947,8 +942,8 @@
     },
     {
      "tienda": "Caseking",
-     "precio": 2399.0,
-     "nombre": "GIGABYTE AORUS GeForce RTX 5080 Infinity 16G Graphics Card, 16384 MB GDDR7"
+     "precio": 2299.0,
+     "nombre": "INNO3D GeForce RTX 5080 iChill X3, 16384 MB GDDR7"
     },
     {
      "tienda": "Electropolis",
@@ -1210,7 +1205,7 @@
     },
     {
      "tienda": "PcComponentes",
-     "precio": 990.07,
+     "precio": 994.51,
      "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
     },
     {
@@ -1230,7 +1225,7 @@
     },
     {
      "tienda": "Pixmania",
-     "precio": 1115.37,
+     "precio": 1112.85,
      "nombre": "INNO3D GeForce RTX 5060 Ti 16GB TWIN X2"
     }
    ],
@@ -1246,7 +1241,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 486,
+  "comparables": 489,
   "bajan": [],
   "suben": [
    {
@@ -1266,6 +1261,15 @@
     "antes": 998.89,
     "ahora": 1198.99,
     "pct": 0.20032235781717708
+   },
+   {
+    "modelo": "RTX 5070",
+    "tienda": "Coolmod",
+    "nombre": "Zotac GAMING GeForce RTX 5070 Twin Edge OC 12 GB GDDR7 Reflex 2 RTX AI DLSS4",
+    "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12-gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/",
+    "antes": 949.95,
+    "ahora": 1113.95,
+    "pct": 0.17264066529817357
    },
    {
     "modelo": "RTX 5070",
@@ -1399,13 +1403,13 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 72,
-   "con_stock": 61,
+   "ofertas": 69,
+   "con_stock": 58,
    "errores": []
   },
   "Geeknetic": {
-   "ofertas": 187,
-   "con_stock": 167,
+   "ofertas": 185,
+   "con_stock": 164,
    "errores": [],
    "tiendas": [
     "Coolmod",
@@ -1419,7 +1423,7 @@
    ]
   },
   "Chollometro": {
-   "ofertas": 103,
+   "ofertas": 96,
    "errores": []
   },
   "Mydealz": {
