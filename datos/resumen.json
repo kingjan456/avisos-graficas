@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T06:17+01:00",
+ "actualizado": "2027-01-01T08:02+01:00",
  "veredicto": {
   "tipo": "esperar",
   "titular": "Espera si puedes: están en lo más caro del año",
@@ -514,7 +514,7 @@
     },
     {
      "tienda": "Senetic",
-     "precio": 1826.45,
+     "precio": 1827.34,
      "nombre": "Tarjeta Gráfica MSI GeForce RTX 5070 Ti VENTUS 3X OC 16GB GDDR7 DLSS4"
     }
    ],
@@ -829,7 +829,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 61,
+   "con_stock": 62,
    "chollo_60d": {
     "id": "2103727",
     "fecha": "2026-12-04T23:24+00:00",
@@ -1156,7 +1156,7 @@
     "url": "https://www.geeknetic.es/comparador-precios/inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-reflex-2-rtx-ai-dlss4/comprar/"
    },
    "reacondicionada": null,
-   "con_stock": 76,
+   "con_stock": 77,
    "chollo_60d": null,
    "chollo_anio": null,
    "posicion": null,
@@ -1251,7 +1251,7 @@
   }
  ],
  "novedades_desde_ayer": {
-  "comparables": 489,
+  "comparables": 490,
   "bajan": [],
   "suben": [
    {
@@ -1413,8 +1413,8 @@
    "errores": []
   },
   "Caseking": {
-   "ofertas": 69,
-   "con_stock": 58,
+   "ofertas": 71,
+   "con_stock": 60,
    "errores": []
   },
   "Geeknetic": {
