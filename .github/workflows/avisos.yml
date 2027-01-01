@@ -7,7 +7,7 @@ on:
     - cron: "7,22,37,52 * * * *"
   push:
     # También se ejecuta al cambiar este archivo o los objetivos de config.json. Si el mensaje del commit lleva
-    # [correo], el correo diario sale ya. Con [prueba] sale un aviso de chollo inventado.
+    # [correo], el correo diario sale ya. Con [prueba] sale un aviso de chollo inventado, para ver que llega.
     branches: [main]
     paths: [".github/workflows/avisos.yml", "config.json"]
   workflow_dispatch:
