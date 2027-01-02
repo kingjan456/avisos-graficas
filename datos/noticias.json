@@ -16,6 +16,14 @@
   "extracto": "The DRAM shortage and the very nature of the graphics card business mean that buyers will likely never be able to purchase their GPU of choice at the company’s MSRP, but that didn’t stop one customer from forking over $1,369.99 CAD (around $948.10) for an RTX 5070, with the order placed on Amazon…"
  },
  {
+  "fecha": "2027-01-01",
+  "medio": "TechPowerUp",
+  "idioma": "en",
+  "titulo": "ASUS Teases a New Triple-Fan Graphics Card for CES 2027",
+  "url": "https://www.techpowerup.com/356316/asus-teases-a-new-triple-fan-graphics-card-for-ces-2027",
+  "extracto": "ASUS has just hinted at a mysterious new triple-fan graphics card in its latest CES 2027 teaser. The poster went up on the ROG China Weibo account on January 1, but it only carries regular ASUS branding. ROG has its own version, but that one doesn't seem to show a graphics card at all. Next to the…"
+ },
+ {
   "fecha": "2026-12-31",
   "medio": "Wccftech",
   "idioma": "en",
@@ -238,21 +246,5 @@
   "titulo": "Comparativa de las GeForce RTX 50 con rendimiento, consumo y resolución ideal",
   "url": "https://www.muycomputer.com/2026/12/25/comparativa-completa-de-las-geforce-rtx-50-con-rendimiento-consumo-y-resolucion-ideal/",
   "extracto": "La familia GeForce RTX 50 ya está casi completa. Solo está pendiente el lanzamiento de la GeForce RTX 5060, una tarjeta gráfica de gama media que llegará en algún momento del mes de mayo, y que se convertirá en la sucesora de la GeForce RTX 4060. Durante los últimos meses hemos ido publicado…"
- },
- {
-  "fecha": "2026-12-22",
-  "medio": "TechPowerUp",
-  "idioma": "en",
-  "titulo": "MSI's Doctor Doom RTX 5070 Listed in the US for $939.99",
-  "url": "https://www.techpowerup.com/356027/msis-doctor-doom-rtx-5070-listed-in-the-us-for-usd-939-99",
-  "extracto": "The MSI GeForce RTX 5070 12G Doctor Doom Edition OC is now available at Newegg and MSI's own store for $939.99. When we covered the Taiwan launch earlier, MSI hadn't shared the price or its plans for other regions. Now, Marvel fans in the US can get their hands on this special edition RTX 5070,…"
- },
- {
-  "fecha": "2026-12-22",
-  "medio": "ComputerBase",
-  "idioma": "de",
-  "titulo": "Grafikkarten-Treiber im Test: So viel schneller ist die Arc B580 geworden",
-  "url": "https://www.computerbase.de/artikel/grafikkarten/arc-b580-treiber-test.100780/",
-  "extracto": "Die Arc-B-Serie ist Intels aktuelle Grafikkarten-Generation. Anhand der Arc B580 haben wir uns die Treiberentwicklung seit dem Launch angesehen. Was hat sich innerhalb von zwei Jahren seit dem Produktstart getan? Spoiler: ziemlich viel!"
  }
 ]
