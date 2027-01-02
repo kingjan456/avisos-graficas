@@ -1,6 +1,6 @@
 {
  "Alternate": {
-  "fecha": "2027-01-02T03:40+01:00",
+  "fecha": "2027-01-02T05:37+01:00",
   "ofertas": [
    {
     "modelo": "RX 9070 GRE",
@@ -269,7 +269,7 @@
   ]
  },
  "Neobyte": {
-  "fecha": "2027-01-02T03:40+01:00",
+  "fecha": "2027-01-02T05:37+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -538,7 +538,7 @@
   ]
  },
  "Geeknetic": {
-  "fecha": "2027-01-02T03:40+01:00",
+  "fecha": "2027-01-02T05:37+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -1935,7 +1935,7 @@
   ]
  },
  "RedComputer": {
-  "fecha": "2027-01-02T03:40+01:00",
+  "fecha": "2027-01-02T05:37+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2158,12 +2158,12 @@
     "tienda": "RedComputer",
     "fuente": "RedComputer",
     "vendedor": "RedComputer",
-    "nombre": "Inno3D GeForce RTX 5070 Ti X3 16GB GDDR7 DLSS4",
+    "nombre": "Inno3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4",
     "precio": 1668.9,
     "stock": true,
     "envio": 4.9,
     "reacondicionado": false,
-    "url": "https://www.redcomputer.es/inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4-20121.html"
+    "url": "https://www.redcomputer.es/inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4-20119.html"
    },
    {
     "modelo": "RTX 5080",
@@ -2204,7 +2204,7 @@
   ]
  },
  "Life Informática": {
-  "fecha": "2027-01-02T03:40+01:00",
+  "fecha": "2027-01-02T05:37+01:00",
   "ofertas": [
    {
     "modelo": "RTX 5060 Ti 16GB",
@@ -2413,7 +2413,7 @@
   ]
  },
  "Ibertrónica": {
-  "fecha": "2027-01-02T03:40+01:00",
+  "fecha": "2027-01-02T05:37+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
@@ -2634,7 +2634,7 @@
   ]
  },
  "Caseking": {
-  "fecha": "2027-01-02T03:40+01:00",
+  "fecha": "2027-01-02T05:37+01:00",
   "ofertas": [
    {
     "modelo": "RX 9060 XT 16GB",
