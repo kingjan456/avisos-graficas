@@ -1746,7 +1746,7 @@
   ]
  },
  "/comparador-precios/90yv0lf1-m0na00/comprar/": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-02T07:25+01:00",
   "desde": 781.99,
   "ofertas": [
    {
@@ -1914,7 +1914,7 @@
   ]
  },
  "/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/": {
-  "fecha": "2027-01-01T19:17+01:00",
+  "fecha": "2027-01-02T07:25+01:00",
   "desde": 799.99,
   "ofertas": [
    {
@@ -1962,18 +1962,6 @@
     "precio": 912.95,
     "stock": true,
     "envio": 0.0,
-    "reacondicionado": false,
-    "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/"
-   },
-   {
-    "modelo": "RX 9060 XT 16GB",
-    "tienda": "Neobyte",
-    "fuente": "Geeknetic",
-    "vendedor": "Neobyte",
-    "nombre": "Tarjeta Gráfica ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCIe 5.0 doble ventilador",
-    "precio": 938.9,
-    "stock": true,
-    "envio": 5.9,
     "reacondicionado": false,
     "url": "https://www.geeknetic.es/comparador-precios/tarjeta-grafica-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pcie-5punto0-doble-ventilador/comprar/"
    },
