@@ -1,7 +1,7 @@
 {
- "ultimo_completo": "2027-01-02T07:25+01:00",
- "ultimo_intento": "2027-01-01T08:02+01:00",
- "ultimo_correo": "2027-01-01",
+ "ultimo_completo": "2027-01-02T08:12+01:00",
+ "ultimo_intento": "2027-01-02T08:12+01:00",
+ "ultimo_correo": "2027-01-02",
  "ultimo_historico": "2027-01-02T03:40+01:00",
  "mercado": {
   "RX 9070 XT": 1072.13,
@@ -13,7 +13,7 @@
   "RX 9060 XT 16GB": 749.99,
   "RTX 5060 Ti 16GB": 822.36
  },
- "correo_anterior": "2027-01-01T23:05+01:00",
+ "correo_anterior": "2027-01-02T08:12+01:00",
  "limites": {
   "RX 9070 XT": 855,
   "RX 9070": 800,
